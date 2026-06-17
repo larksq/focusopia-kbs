@@ -1,0 +1,45 @@
+---
+doc_type: source
+venue: CVPR 2026
+paper_index: 1466
+---
+
+# 1466. Direction-aware 3D Large Multimodal Models
+
+## Provenance
+
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Direction-aware_3D_Large_Multimodal_Models_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Liu_Direction-aware_3D_Large_Multimodal_Models_CVPR_2026_paper.pdf
+- Authors: Liu, Quan, Xuan, Weihao, Wang, Junjue, Yokoya, Naoto, Shao, Ling, Lu, Shijian
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/1466 - Direction-aware 3D Large Multimodal Models]]
+
+## Concepts
+
+- [[concepts/3d-large-multimodal-models|3D Large Multimodal Models]]
+- [[concepts/3d-spatial-reasoning|3D Spatial Reasoning]]
+- [[concepts/multimodal-large-language-models|Multimodal Large Language Models]]
+- [[concepts/spatial-reasoning|Spatial Reasoning]]
+
+## Abstract
+
+3D large multimodal models (3D LMMs) rely heavily on ego poses for enabling directional
+question-answering and spatial reasoning. However, most existing point cloud benchmarks contain rich
+directional queries but lack the corresponding ego poses, making them inherently ill-posed in 3D
+large multimodal modelling. In this work, we redefine a new and rigorous paradigm that enables
+direction-aware 3D LMMs by identifying and supplementing ego poses into point cloud benchmarks and
+transforming the corresponding point cloud data according to the identified ego poses. We enable
+direction-aware 3D LMMs with two novel designs. The first is PoseRecover, a fully automatic pose
+recovery pipeline that matches questions with ego poses from RGB-D video extrinsics via
+object-frustum intersection and visibility check with Z-buffers. The second is PoseAlign that
+transforms the point cloud data to be aligned with the identified ego poses instead of either
+injecting ego poses into textual prompts or introducing pose-encoded features in the projection
+layers. Extensive experiments show that our designs yield consistent improvements across multiple 3D
+LMM backbones such as LL3DA, LL3DA-SONATA, Chat-Scene, and 3D-LLAVA, improving ScanRefer mIoU by
+30.0% and Scan2Cap LLM-as-judge accuracy by 11.7%. In addition, our approach is simple, generic, and
+training-efficient, requiring only instruction tuning while establishing a strong baseline for
+direction-aware 3D-LMMs.
+

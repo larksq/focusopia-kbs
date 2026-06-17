@@ -1,0 +1,54 @@
+---
+doc_type: short
+full_text: sources/1271 - ProVox - Personalization and Proactive Planning for Situated Human-Robot Collaboration.md
+---
+
+# 1271. ProVox: Personalization and Proactive Planning for Situated Human-Robot Collaboration
+
+**Source type:** ICRA 2026 accepted arXiv paper
+**Paper title:** ProVox: Personalization and Proactive Planning for Situated Human-Robot Collaboration
+**Venue:** ICRA 2026
+**Source links:**
+- arXiv: http://arxiv.org/abs/2506.12248v1
+- PDF: https://arxiv.org/pdf/2506.12248v1
+
+## Abstract-backed summary
+
+Collaborative robots must quickly adapt to their partner's intent and preferences to proactively
+identify helpful actions. This is especially true in situated settings where human partners can
+continually teach robots new high-level behaviors, visual concepts, and physical skills (e.g.,
+through demonstration), growing the robot's capabilities as the human-robot pair work together to
+accomplish diverse tasks. In this work, we argue that robots should be able to infer their partner's
+goals from early interactions and use this information to proactively plan behaviors ahead of
+explicit instructions from the user. Building from the strong commonsense priors and steerability of
+large language models, we introduce ProVox ("Proactive Voice"), a novel framework that enables
+robots to efficiently personalize and adapt to individual collaborators. We design a meta-prompting
+protocol that empowers users to communicate their distinct preferences, intent, and expected robot
+behaviors ahead of starting a physical interaction. ProVox then uses the personalized prompt to
+condition a proactive language model task planner that anticipates a user's intent from the current
+interaction context and robot capabilities to suggest helpful actions; in doing so, we alleviate
+user burden, minimizing the amount of time partners spend explicitly instructing and supervising the
+robot. We evaluate ProVox through user studies grounded in household manipulation tasks (e.g.,
+assembling lunch bags) that measure the efficiency of the collaboration, as well as features such as
+perceived helpfulness, ease of use, and reliability. Our analysis suggests that both meta-prompting
+and proactivity are critical, resulting in 38.7% faster task completion times and 31.9% less user
+burden relative to non-active baselines. Supplementary material, code, and videos can be found at
+https://provox-2025.github.io.
+
+## Key concepts
+
+- [[concepts/planning-that|Planning That]]
+- [[concepts/robot-collaboration|Robot Collaboration]]
+- [[concepts/robot-interaction|Robot Interaction]]
+- [[concepts/robot-manipulation|Robot Manipulation]]
+
+## Source note
+
+- [[sources/1271 - ProVox - Personalization and Proactive Planning for Situated Human-Robot Collaboration]]
+
+## Notes
+
+- The paper is an accepted ICRA 2026 contribution.
+- arXiv PDF URLs are preserved for provenance; PDFs were not bulk-downloaded for this KB. Official PaperCept accepted papers without an arXiv title match were skipped.
+- Authors: Jennifer Grannen, Siddharth Karamcheti, Blake Wulfe, Dorsa Sadigh
+

@@ -1,0 +1,51 @@
+---
+doc_type: short
+full_text: sources/0886 - SliderEdit - Continuous Image Editing with Fine-Grained Instruction Control.md
+---
+
+# 0886. SliderEdit: Continuous Image Editing with Fine-Grained Instruction Control
+
+**Source type:** CVPR 2026 accepted paper
+**Paper title:** SliderEdit: Continuous Image Editing with Fine-Grained Instruction Control
+**Venue:** CVPR 2026
+**Source links:**
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Zarei_SliderEdit_Continuous_Image_Editing_with_Fine-Grained_Instruction_Control_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Zarei_SliderEdit_Continuous_Image_Editing_with_Fine-Grained_Instruction_Control_CVPR_2026_paper.pdf
+
+## Abstract-backed summary
+
+Instruction-based image editing models have recently achieved impressive performance, enabling
+complex edits to an input image from a multi-instruction prompt. However, these models apply each
+instruction in the prompt with a fixed strength, limiting the user's ability to precisely and
+continuously control the intensity of individual edits. We introduce SliderEdit, a framework for
+continuous image editing with fine-grained, interpretable instruction control. Given a multi-part
+edit instruction, SliderEdit disentangles the individual instructions and exposes each as a globally
+trained slider, allowing smooth adjustment of its strength. Unlike prior works that introduced
+slider-based attribute controls in text-to-image generation, typically requiring separate training
+or fine-tuning for each attribute or concept, our method learns a single set of low-rank adaptation
+matrices that generalize across diverse edits, attributes, and compositional instructions. This
+enables continuous interpolation along individual edit dimensions while preserving both spatial
+locality and global semantic consistency. We apply SliderEdit to state-of-the-art editing models,
+including FLUX-Kontext and Qwen-Image-Edit, and observe substantial improvements in edit
+controllability, visual consistency, and user steerability. We are the first to explore and propose
+a framework for continuous, fine-grained instruction control in image editing models. Our results
+pave the way for interactive, instruction-driven image manipulation with continuous and
+compositional control.
+
+## Key concepts
+
+- [[concepts/image-editing|Image Editing]]
+- [[concepts/instruction-based-image-editing|Instruction-Based Image Editing]]
+- [[concepts/text-guided-image-editing|Text-Guided Image Editing]]
+- [[concepts/text-to-image-generation|Text-to-Image Generation]]
+
+## Source note
+
+- [[sources/0886 - SliderEdit - Continuous Image Editing with Fine-Grained Instruction Control]]
+
+## Notes
+
+- The paper is an accepted CVPR 2026 contribution.
+- The local PDF was not downloaded; the CVF PDF URL is preserved for provenance.
+- Authors: Zarei, Arman, Basu, Samyadeep, Pournemat, Mobina, Nag, Sayan, Rossi, Ryan A., Feizi, Soheil
+

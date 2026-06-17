@@ -1,0 +1,41 @@
+---
+doc_type: source
+venue: CVPR 2026
+paper_index: 1484
+---
+
+# 1484. GeoRelight: Learning Joint Geometrical Relighting and Reconstruction with Flexible Multi-Modal Diffusion Transformers
+
+## Provenance
+
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Xue_GeoRelight_Learning_Joint_Geometrical_Relighting_and_Reconstruction_with_Flexible_Multi-Modal_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Xue_GeoRelight_Learning_Joint_Geometrical_Relighting_and_Reconstruction_with_Flexible_Multi-Modal_CVPR_2026_paper.pdf
+- Authors: Xue, Yuxuan, Liang, Ruofan, Zakharov, Egor, Bagautdinov, Timur, Cao, Chen, Nam, Giljoo, Saito, Shunsuke, Pons-Moll, Gerard, Romero, Javier
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/1484 - GeoRelight - Learning Joint Geometrical Relighting and Reconstruction with Flexible Multi-Modal Diffusion Transformers]]
+
+## Concepts
+
+- [[concepts/3d-reconstruction|3D Reconstruction]]
+- [[concepts/diffusion-models|Diffusion Models]]
+- [[concepts/diffusion-transformers|Diffusion Transformers]]
+- [[concepts/dynamic-scene-reconstruction|Dynamic Scene Reconstruction]]
+
+## Abstract
+
+Relighting a person from a single photo is an attractive but ill-posed task, as a 2D image
+ambiguously entangles 3D geometry, intrinsic appearance, and illumination. Current methods either
+use sequential pipelines that suffer from error accumulation, or they do not explicitly leverage 3D
+geometry during relighting, which limits physical consistency. Since relighting and estimation of 3D
+geometry are mutually beneficial tasks, we propose a unified Multi-Modal Diffusion Transformer (DiT)
+that jointly solves for both: GeoRelight. We make this possible through two key technical
+contributions: isotropic NDC-Orthographic Depth (iNOD), a distortion-free 3D representation
+compatible with latent diffusion models; and a strategic mixed-data training method that combines
+synthetic and auto-labeled real data. By solving geometry and relighting jointly, GeoRelight
+achieves state-of-the-art results in photorealistic relighting with physically-consistent shadows,
+as well as high-fidelity 3D reconstruction and intrinsic estimation from a single image. Project
+page: https://yuxuan-xue.com/georelight
+

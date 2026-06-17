@@ -1,0 +1,47 @@
+---
+doc_type: source
+venue: CVPR 2026
+paper_index: 729
+---
+
+# 0729. VideoWeaver: Multimodal Multi-View Video-to-Video Transfer for Embodied Agents
+
+## Provenance
+
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Eskandar_VideoWeaver_Multimodal_Multi-View_Video-to-Video_Transfer_for_Embodied_Agents_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Eskandar_VideoWeaver_Multimodal_Multi-View_Video-to-Video_Transfer_for_Embodied_Agents_CVPR_2026_paper.pdf
+- Authors: Eskandar, George, Shen, Fengyi, Altillawi, Mohammad, Chen, Dong, Bai, Yang, Yang, Liudi, Liu, Ziyuan
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/0729 - VideoWeaver - Multimodal Multi-View Video-to-Video Transfer for Embodied Agents]]
+
+## Concepts
+
+- [[concepts/cross-view-correspondence|Cross-View Correspondence]]
+- [[concepts/embodied-ai|Embodied AI]]
+- [[concepts/multi-view-clustering|Multi-View Clustering]]
+- [[concepts/multi-view-reconstruction|Multi-View Reconstruction]]
+
+## Abstract
+
+Recent progress in video-to-video (V2V) translation has enabled realistic resimulation of embodied
+AI demonstrations, a capability that allows pretrained robot policies to be transferable to new
+environments without additional data collection. However, prior works can only operate on a single
+view at a time, while embodied AI tasks are commonly captured from multiple synchronized cameras to
+support policy learning. Naively applying single-view models independently to each camera leads to
+inconsistent appearance across views, and standard transformer architectures do not scale to
+multi-view settings due to the quadratic cost of cross-view attention. We present VideoWeaver, the
+first multimodal multi-view V2V translation framework. VideoWeaver is initially trained as a
+single-view flow-based V2V model. To achieve an extension to the multi-view regime, we propose to
+ground all views in a shared 4D latent space derived from a feed-forward spatial foundation model,
+namely, Pi3. This encourages view-consistent appearance even under wide baselines and dynamic camera
+motion. To scale beyond a fixed number of cameras, we train views at distinct diffusion timesteps,
+enabling the model to learn both joint and conditional view distributions. This in turn allows
+autoregressive synthesis of new viewpoints conditioned on existing ones. Experiments show superior
+or similar performance to the state-of-the-art on the single-view translation benchmarks and, for
+the first time, physically and stylistically consistent multi-view translations, including
+challenging egocentric and heterogeneous-camera setups central to world randomization for robot
+learning.
+

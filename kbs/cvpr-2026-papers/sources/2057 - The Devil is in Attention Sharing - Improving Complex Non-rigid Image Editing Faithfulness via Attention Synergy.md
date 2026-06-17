@@ -1,0 +1,42 @@
+---
+doc_type: source
+venue: CVPR 2026
+paper_index: 2057
+---
+
+# 2057. The Devil is in Attention Sharing: Improving Complex Non-rigid Image Editing Faithfulness via Attention Synergy
+
+## Provenance
+
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Chen_The_Devil_is_in_Attention_Sharing_Improving_Complex_Non-rigid_Image_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Chen_The_Devil_is_in_Attention_Sharing_Improving_Complex_Non-rigid_Image_CVPR_2026_paper.pdf
+- Authors: Chen, Zhuo, Wei, Fanyue, Xu, Runze, Li, Jingjing, Duan, Lixin, Yao, Angela, Li, Wen
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/2057 - The Devil is in Attention Sharing - Improving Complex Non-rigid Image Editing Faithfulness via Attention Synergy]]
+
+## Concepts
+
+- [[concepts/diffusion-models|Diffusion Models]]
+- [[concepts/image-editing|Image Editing]]
+- [[concepts/instruction-based-image-editing|Instruction-Based Image Editing]]
+- [[concepts/video-diffusion-models|Video Diffusion Models]]
+
+## Abstract
+
+Training-free image editing with large diffusion models has become practical, yet faithfully
+performing complex non-rigid edits (e.g., pose or shape changes) remains highly challenging. We
+identify a key underlying cause: attention collapse in existing attention sharing mechanisms, where
+either positional embeddings or semantic features dominate visual content retrieval, leading to
+over-editing or under-editing.To address this issue, we introduce SynPS, a method that
+Synergistically leveragesPositional embeddings and Semantic information for faithful non-rigid image
+editing. We first propose an editing measurement that quantifies the required editing magnitude at
+each denoising step. Based on this measurement, we design an attention synergy pipeline that
+dynamically modulates the influence of positional embeddings, enabling SynPS to balance semantic
+modifications and fidelity preservation.By adaptively integrating positional and semantic cues,
+SynPS effectively avoids both over- and under-editing. Extensive experiments on public and newly
+curated benchmarks demonstrate the superior performance and faithfulness of our approach. Our code
+will be publicly released.
+

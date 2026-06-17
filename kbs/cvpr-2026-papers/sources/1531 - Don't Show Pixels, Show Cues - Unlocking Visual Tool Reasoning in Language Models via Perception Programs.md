@@ -1,0 +1,45 @@
+---
+doc_type: source
+venue: CVPR 2026
+paper_index: 1531
+---
+
+# 1531. Don't Show Pixels, Show Cues: Unlocking Visual Tool Reasoning in Language Models via Perception Programs
+
+## Provenance
+
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Janjua_Dont_Show_Pixels_Show_Cues_Unlocking_Visual_Tool_Reasoning_in_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Janjua_Dont_Show_Pixels_Show_Cues_Unlocking_Visual_Tool_Reasoning_in_CVPR_2026_paper.pdf
+- Authors: Janjua, Muhammad Kamran, Silva, Hugo, Niu, Di, Rashidi, Bahador
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/1531 - Don't Show Pixels, Show Cues - Unlocking Visual Tool Reasoning in Language Models via Perception Programs]]
+
+## Concepts
+
+- [[concepts/large-vision-language-models|Large Vision-Language Models]]
+- [[concepts/multimodal-large-language-models|Multimodal Large Language Models]]
+- [[concepts/vision-language-models|Vision-Language Models]]
+- [[concepts/visual-reasoning|Visual Reasoning]]
+
+## Abstract
+
+Multimodal language models (MLLMs) are increasingly paired with vision tools (e.g., depth, flow,
+correspondence) to enhance visual reasoning. However, despite access to these tool-generated visual
+cues, MLLMs often fail to benefit fully from them. Existing approaches typically feed raw tool
+outputs into the model, but these dense, pixel-level representations are misaligned with the
+language-native reasoning strengths of LLMs, leading to weak perception due to reliance on language
+priors. We argue that, in problems where vision tools can provide the necessary visual cues, the
+bottleneck is not more tool calls or larger MLLMs, it is how tool outputs are represented. We
+introduce Perception Programs (P^2), a training-free, model-agnostic method that rewrites tool
+outputs into compact, structured, language-native summaries that MLLMs can directly parse and reason
+over. Across six perception-centric tasks in BLINK, P^2 consistently yields large improvements over
+base models and raw tool-augmented baselines. With GPT-5 Mini as the base model, P^2 raises its
+accuracy from 41.35% to 86.47% on multi-view reasoning, from 52.42 to 81.45 on relative depth, and
+achieves a 19.66 overall average gain across tasks, setting new state-of-the-art results. Even on
+smaller MLLMs, e.g., InternVL3.5-4B and Qwen3VL-4B, we observe 21-25 absolute gains from P^2 across
+tasks when comparing to image-based tool variants, surpassing prior agentic, supervised, and
+RL-based tool-use methods, without any training or model modifications.
+

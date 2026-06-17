@@ -1,0 +1,46 @@
+---
+doc_type: source
+venue: CVPR 2026
+paper_index: 3428
+---
+
+# 3428. IsoCLIP: Decomposing CLIP Projectors for Efficient Intra-modal Alignment
+
+## Provenance
+
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Magistri_IsoCLIP_Decomposing_CLIP_Projectors_for_Efficient_Intra-modal_Alignment_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Magistri_IsoCLIP_Decomposing_CLIP_Projectors_for_Efficient_Intra-modal_Alignment_CVPR_2026_paper.pdf
+- Authors: Magistri, Simone, Goswami, Dipam, Mistretta, Marco, Twardowski, Bartłomiej, van de Weijer, Joost, Bagdanov, Andrew D.
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/3428 - IsoCLIP - Decomposing CLIP Projectors for Efficient Intra-modal Alignment]]
+
+## Concepts
+
+- [[concepts/large-vision-language-models|Large Vision-Language Models]]
+- [[concepts/preference-learning|Preference Learning]]
+- [[concepts/preference-optimization|Preference Optimization]]
+- [[concepts/vision-language-models|Vision-Language Models]]
+
+## Abstract
+
+Vision-Language Models like CLIP are extensively used for inter-modal tasks which involve both
+visual and text modalities. However, when the individual modality encoders are applied to inherently
+intra-modal tasks like image-to-image retrieval, their performance suffers from the intra-modal
+misalignment. In this paper we study intra-modal misalignment in CLIP with a focus on the role of
+the projectors that map pre-projection image and text embeddings into the shared embedding space. By
+analyzing the form of the cosine similarity applied to projected features, and its interaction with
+the contrastive CLIP loss, we show that there is an inter-modal operator responsible for aligning
+the two modalities during training, and a second, intra-modal operator that only enforces
+intra-modal normalization but does nothing to promote intra-modal alignment. Via spectral analysis
+of the inter-modal operator, we identify an approximately isotropic subspace in which the two
+modalities are well-aligned, as well as anisotropic directions specific to each modality. We
+demonstrate that this aligned subspace can be directly obtained from the projector weights and that
+removing the anisotropic directions improves intra-modal alignment. Our experiments on intra-modal
+retrieval and classification benchmarks show that our training-free method reduces intra-modal
+misalignment, greatly lowers latency, and outperforms existing approaches across multiple
+pre-trained CLIP-like models. The code is publicly available at:
+https://github.com/simomagi/IsoCLIP.
+

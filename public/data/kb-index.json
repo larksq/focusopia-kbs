@@ -1,0 +1,273 @@
+{
+  "generatedAt": "2026-06-17T12:10:28.017Z",
+  "repo": {
+    "owner": "larksq",
+    "name": "focusopia-kbs",
+    "branch": "main",
+    "url": "https://github.com/larksq/focusopia-kbs",
+    "rawBase": "https://raw.githubusercontent.com/larksq/focusopia-kbs/main"
+  },
+  "totals": {
+    "kbs": 5,
+    "notes": 13242,
+    "bytes": 46725598,
+    "graphNodes": 13242,
+    "graphEdges": 55180
+  },
+  "kbs": [
+    {
+      "slug": "cvpr-2026-papers",
+      "title": "CVPR 2026 Papers",
+      "path": "kbs/cvpr-2026-papers",
+      "noteCount": 8404,
+      "bytes": 23231052,
+      "folders": [
+        {
+          "name": ".",
+          "noteCount": 2
+        },
+        {
+          "name": "concepts",
+          "noteCount": 264
+        },
+        {
+          "name": "sources",
+          "noteCount": 4069
+        },
+        {
+          "name": "summaries",
+          "noteCount": 4069
+        }
+      ],
+      "graph": {
+        "graphDir": "cvpr-2026-papers",
+        "nodes": 8404,
+        "edges": 37214,
+        "communities": 20,
+        "htmlWritten": false,
+        "godNodes": [
+          "`Knowledge Base Index` - 4332 edges",
+          "`Vision-Language Models` - 1659 edges",
+          "`Large Vision-Language Models` - 1308 edges",
+          "`Multimodal Large Language Models` - 1296 edges",
+          "`Diffusion Models` - 1249 edges",
+          "`Video Generation` - 957 edges",
+          "`Text-to-Image Generation` - 715 edges",
+          "`Dynamic Scene Reconstruction` - 461 edges",
+          "`3D Gaussian Splatting` - 444 edges",
+          "`Video Diffusion Models` - 419 edges"
+        ],
+        "reportPath": "graphify/cvpr-2026-papers/GRAPH_REPORT.md",
+        "graphPath": "graphify/cvpr-2026-papers/graph.json"
+      }
+    },
+    {
+      "slug": "focusopia",
+      "title": "Focusopia",
+      "path": "kbs/focusopia",
+      "noteCount": 1687,
+      "bytes": 14000257,
+      "folders": [
+        {
+          "name": ".",
+          "noteCount": 2
+        },
+        {
+          "name": "concepts",
+          "noteCount": 603
+        },
+        {
+          "name": "raw",
+          "noteCount": 136
+        },
+        {
+          "name": "sources",
+          "noteCount": 235
+        },
+        {
+          "name": "summaries",
+          "noteCount": 236
+        },
+        {
+          "name": "wiki",
+          "noteCount": 2
+        },
+        {
+          "name": "wiki/concepts",
+          "noteCount": 202
+        },
+        {
+          "name": "wiki/sources",
+          "noteCount": 136
+        },
+        {
+          "name": "wiki/summaries",
+          "noteCount": 135
+        }
+      ],
+      "graph": {
+        "graphDir": "kb-graphify-out",
+        "nodes": 1687,
+        "edges": 3557,
+        "communities": 775,
+        "htmlWritten": true,
+        "godNodes": [
+          "`Program Synthesis` - 421 edges",
+          "`Compositional Reasoning` - 172 edges",
+          "`Reusable abstractions that improve reasoning, planning, and generalization` - 97 edges",
+          "`Reinforcement Learning` - 65 edges",
+          "`Symbolic-Neural Hybrids` - 56 edges",
+          "`Verification` - 55 edges",
+          "`AI Agents That Plan, Act, and Iterate on Tasks Using Model-Driven Feedback` - 49 edges",
+          "`Multi-Agent Systems` - 47 edges",
+          "`Hybrid Symbolic-Numeric Methods` - 45 edges",
+          "`LLMs Plus Symbolic Structure for Verifiable, Controllable, Executable Reasoning` - 45 edges"
+        ],
+        "reportPath": "graphify/kb-graphify-out/GRAPH_REPORT.md",
+        "graphPath": "graphify/kb-graphify-out/graph.json"
+      }
+    },
+    {
+      "slug": "iclr-2026-papers",
+      "title": "ICLR 2026 Papers",
+      "path": "kbs/iclr-2026-papers",
+      "noteCount": 22,
+      "bytes": 2189235,
+      "folders": [
+        {
+          "name": "raw",
+          "noteCount": 5
+        },
+        {
+          "name": "wiki",
+          "noteCount": 2
+        },
+        {
+          "name": "wiki/concepts",
+          "noteCount": 6
+        },
+        {
+          "name": "wiki/sources",
+          "noteCount": 5
+        },
+        {
+          "name": "wiki/summaries",
+          "noteCount": 4
+        }
+      ],
+      "graph": {
+        "graphDir": "iclr-2026-papers",
+        "nodes": 22,
+        "edges": 0,
+        "communities": 22,
+        "htmlWritten": false,
+        "godNodes": [
+          "`ICLR 2026 accepted papers lightweight source library shard 0001` - 0 edges",
+          "`ICLR 2026 accepted papers lightweight source library shard 0002` - 0 edges",
+          "`ICLR 2026 accepted papers lightweight source library shard 0003` - 0 edges",
+          "`ICLR 2026 accepted papers lightweight source library shard 0004` - 0 edges",
+          "`ICLR 2026 accepted papers lightweight source library shard 0005` - 0 edges",
+          "`Benchmarks and Evaluation for AI Systems` - 0 edges",
+          "`Generative Models` - 0 edges",
+          "`LLM Reasoning, Alignment, and Safety` - 0 edges",
+          "`Mechanistic Interpretability` - 0 edges",
+          "`Reinforcement Learning for Adaptation and Control` - 0 edges"
+        ],
+        "reportPath": "graphify/iclr-2026-papers/GRAPH_REPORT.md",
+        "graphPath": "graphify/iclr-2026-papers/graph.json"
+      }
+    },
+    {
+      "slug": "icra-2026-papers",
+      "title": "ICRA 2026 Papers",
+      "path": "kbs/icra-2026-papers",
+      "noteCount": 2835,
+      "bytes": 6965100,
+      "folders": [
+        {
+          "name": ".",
+          "noteCount": 2
+        },
+        {
+          "name": "concepts",
+          "noteCount": 251
+        },
+        {
+          "name": "sources",
+          "noteCount": 1291
+        },
+        {
+          "name": "summaries",
+          "noteCount": 1291
+        }
+      ],
+      "graph": {
+        "graphDir": "icra-2026-papers",
+        "nodes": 2835,
+        "edges": 13637,
+        "communities": 18,
+        "htmlWritten": true,
+        "godNodes": [
+          "`Knowledge Base Index` - 1542 edges",
+          "`Contact Rich Manipulation Tasks` - 203 edges",
+          "`Robotic Manipulation` - 181 edges",
+          "`Autonomous Driving` - 179 edges",
+          "`Manipulation Tasks` - 176 edges",
+          "`Multi Robot Systems` - 173 edges",
+          "`Address This` - 164 edges",
+          "`Multi Robot` - 146 edges",
+          "`Robot Manipulation` - 145 edges",
+          "`Address These` - 140 edges"
+        ],
+        "reportPath": "graphify/icra-2026-papers/GRAPH_REPORT.md",
+        "graphPath": "graphify/icra-2026-papers/graph.json"
+      }
+    },
+    {
+      "slug": "iros-2026-papers",
+      "title": "IROS 2026 Papers",
+      "path": "kbs/iros-2026-papers",
+      "noteCount": 294,
+      "bytes": 339954,
+      "folders": [
+        {
+          "name": ".",
+          "noteCount": 2
+        },
+        {
+          "name": "concepts",
+          "noteCount": 198
+        },
+        {
+          "name": "sources",
+          "noteCount": 47
+        },
+        {
+          "name": "summaries",
+          "noteCount": 47
+        }
+      ],
+      "graph": {
+        "graphDir": "iros-2026-papers",
+        "nodes": 294,
+        "edges": 772,
+        "communities": 13,
+        "htmlWritten": true,
+        "godNodes": [
+          "`Knowledge Base Index` - 245 edges",
+          "`0042. Self-adapting Robotic Agents through Online Continual Reinforcement Learning with World Model Feedback` - 16 edges",
+          "`Address This` - 15 edges",
+          "`0009. Refinement of Accelerated Demonstrations via Incremental Iterative Reference Learning Control for Fast Contact-Rich Imitation Learning` - 14 edges",
+          "`0028. Sim-to-reality adaptation for Deep Reinforcement Learning applied to an underwater docking application` - 14 edges",
+          "`0036. LAR-MoE: Latent-Aligned Routing for Mixture of Experts in Robotic Imitation Learning` - 14 edges",
+          "`Autonomous Driving While End` - 13 edges",
+          "`Autonomous Driving While` - 13 edges",
+          "`0007. PrefMoE: Robust Preference Modeling with Mixture-of-Experts Reward Learning` - 12 edges",
+          "`0008. Toward Safe Autonomous Robotic Endovascular Interventions using World Models` - 12 edges"
+        ],
+        "reportPath": "graphify/iros-2026-papers/GRAPH_REPORT.md",
+        "graphPath": "graphify/iros-2026-papers/graph.json"
+      }
+    }
+  ]
+}

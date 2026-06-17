@@ -1,0 +1,42 @@
+---
+doc_type: source
+venue: CVPR 2026
+paper_index: 1356
+---
+
+# 1356. PolarGuide-GSDR: 3D Gaussian Splatting Driven by Polarization Priors and Deferred Reflection for Real-World Reflective Scenes
+
+## Provenance
+
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Shan_PolarGuide-GSDR_3D_Gaussian_Splatting_Driven_by_Polarization_Priors_and_Deferred_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Shan_PolarGuide-GSDR_3D_Gaussian_Splatting_Driven_by_Polarization_Priors_and_Deferred_CVPR_2026_paper.pdf
+- Authors: Shan, Derui, Qiao, Qian, Lu, Hao, Du, Tao, Lu, Peng
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/1356 - PolarGuide-GSDR - 3D Gaussian Splatting Driven by Polarization Priors and Deferred Reflection for Real-World Reflective Scenes]]
+
+## Concepts
+
+- [[concepts/3d-gaussian-splatting|3D Gaussian Splatting]]
+- [[concepts/3d-reconstruction|3D Reconstruction]]
+- [[concepts/gaussian-splatting|Gaussian Splatting]]
+- [[concepts/novel-view-synthesis|Novel View Synthesis]]
+
+## Abstract
+
+Polarization-aware Neural Radiance Fields (NeRF) enables novel view synthesis of specular scenes but
+suffers from slow training, inefficient rendering, and material/viewpoint assumptions. 3D Gaussian
+Splatting (3DGS) supports real-time rendering but struggles with reflection reconstruction due to
+reflection-geometry entanglement. We propose PolarGuide-GSDR, a polarization-guided framework that
+leverages polarization information to separate specular reflections for guided reconstruction, and
+builds bidirectional iterative optimization between polarization and 3DGS: it first uses 3DGS
+geometric priors to disambiguate polarization, then uses refined polarization normal to guide 3DGS
+normals and Spherical Harmonics representations, achieving high-fidelity reflection separation and
+full-scene reconstruction without restrictive material assumptions. Experiments on public and
+self-collected datasets show that PolarGuide-GSDR achieves state-of-the-art performance in specular
+reconstruction, normal estimation, and novel view synthesis, while maintaining real-time rendering.
+To our knowledge, this is the first framework embedding polarization priors into 3DGS optimization,
+offering superior interpretability and real-time performance for complex reflective scenes.
+

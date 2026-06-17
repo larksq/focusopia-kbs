@@ -1,0 +1,40 @@
+---
+doc_type: source
+venue: ICRA 2026
+paper_index: 153
+---
+
+# 0153. Phase-Aware Policy Learning for Skateboard Riding of Quadruped Robots Via Feature-Wise Linear Modulation
+
+## Provenance
+
+- arXiv: http://arxiv.org/abs/2602.09370v2
+- PDF: https://arxiv.org/pdf/2602.09370v2
+- Authors: Minsung Yoon, Jeil Jeong, Sung-Eui Yoon
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/0153 - Phase-Aware Policy Learning for Skateboard Riding of Quadruped Robots Via Feature-Wise Linear Modulation]]
+
+## Concepts
+
+- [[concepts/address-these-challenges|Address These Challenges]]
+- [[concepts/aware-policy|Aware Policy]]
+- [[concepts/policy-that|Policy That]]
+- [[concepts/quadruped-robots|Quadruped Robots]]
+
+## Abstract
+
+Skateboards offer a compact and efficient means of transportation as a type of personal mobility
+device. However, controlling them with legged robots poses several challenges for policy learning
+due to perception-driven interactions and multi-modal control objectives across distinct
+skateboarding phases. To address these challenges, we introduce Phase-Aware Policy Learning (PAPL),
+a reinforcement-learning framework tailored for skateboarding with quadruped robots. PAPL leverages
+the cyclic nature of skateboarding by integrating phase-conditioned Feature-wise Linear Modulation
+layers into actor and critic networks, enabling a unified policy that captures phase-dependent
+behaviors while sharing robot-specific knowledge across phases. Our evaluations in simulation
+validate command-tracking accuracy and conduct ablation studies quantifying each component's
+contribution. We also compare locomotion efficiency against leg and wheel-leg baselines and show
+real-world transferability.
+

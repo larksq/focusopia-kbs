@@ -1,0 +1,49 @@
+---
+doc_type: short
+full_text: sources/2860 - CoRoGS - Contextual Gaussian Splatting for Robust Large-Deviation View Synthesis.md
+---
+
+# 2860. CoRoGS: Contextual Gaussian Splatting for Robust Large-Deviation View Synthesis
+
+**Source type:** CVPR 2026 accepted paper
+**Paper title:** CoRoGS: Contextual Gaussian Splatting for Robust Large-Deviation View Synthesis
+**Venue:** CVPR 2026
+**Source links:**
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Ma_CoRoGS_Contextual_Gaussian_Splatting_for_Robust_Large-Deviation_View_Synthesis_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Ma_CoRoGS_Contextual_Gaussian_Splatting_for_Robust_Large-Deviation_View_Synthesis_CVPR_2026_paper.pdf
+
+## Abstract-backed summary
+
+Novel view synthesis (NVS) under large view deviations remains an underexplored challenge for 3D
+Gaussian Splatting (3DGS). In urban scenes with limited training coverage, models often fail to
+maintain geometric consistency when extrapolating to unseen viewpoints, resulting in severe
+distortions and degraded rendering quality. We introduce Context-Aware Gaussian Splatting (CoRoGS),
+a Context-aware framework for Robust large-deviation novel view synthesis (LD-NVS) that embeds
+contextual reasoning into 3DGS. Instead of treating Gaussians as independent primitives, CoRoGS
+adopts a contextual formulation that explicitly models inter-Gaussian dependencies. This
+representation is implemented by constructing a 3D Gaussian graph, which propagates relational
+geometry and semantics via message passing, resulting in context-aware Gaussian updates. To further
+maintain structural consistency under substantial view deviation, we incorporate a progressive graph
+expansion strategy that adaptively grows and prunes Gaussians, leading to more coherent and complete
+scene reconstructions. Extensive experiments demonstrate that CoRoGS outperforms state-of-the-art
+3DGS-based methods, producing higher-quality results. We highlight that CoRoGS robustly handles a
+wide range of view shifts, including lateral deviations (e.g., lane-level offsets) and cross-level
+transitions such as from ground-level driving views to elevated perspectives.
+
+## Key concepts
+
+- [[concepts/3d-gaussian-splatting|3D Gaussian Splatting]]
+- [[concepts/gaussian-splatting|Gaussian Splatting]]
+- [[concepts/multi-view-diffusion-models|Multi-View Diffusion Models]]
+- [[concepts/novel-view-synthesis|Novel View Synthesis]]
+
+## Source note
+
+- [[sources/2860 - CoRoGS - Contextual Gaussian Splatting for Robust Large-Deviation View Synthesis]]
+
+## Notes
+
+- The paper is an accepted CVPR 2026 contribution.
+- The local PDF was not downloaded; the CVF PDF URL is preserved for provenance.
+- Authors: Ma, Xin, Lu, Peng, Chen, Yisong, Pan, Chengwei, Li, Sheng
+

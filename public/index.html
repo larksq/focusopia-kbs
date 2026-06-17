@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Focusopia KB Chat</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="sidebar" aria-label="Knowledge bases">
+        <div class="brand">
+          <h1>Focusopia KB Chat</h1>
+          <a id="repoLink" href="https://github.com/larksq/focusopia-kbs">GitHub</a>
+        </div>
+        <div class="metric-grid">
+          <div>
+            <span id="kbCount">0</span>
+            <label>KBs</label>
+          </div>
+          <div>
+            <span id="noteCount">0</span>
+            <label>Notes</label>
+          </div>
+          <div>
+            <span id="edgeCount">0</span>
+            <label>Edges</label>
+          </div>
+          <div>
+            <span id="nodeCount">0</span>
+            <label>Nodes</label>
+          </div>
+        </div>
+        <div id="kbList" class="kb-list"></div>
+      </section>
+
+      <section class="chat-panel" aria-label="Chat">
+        <div id="messages" class="messages"></div>
+        <form id="chatForm" class="composer">
+          <div class="provider-row">
+            <select id="provider" aria-label="Provider">
+              <option value="deterministic">Deterministic</option>
+              <option value="gemini">Gemini</option>
+              <option value="openai">OpenAI-compatible</option>
+            </select>
+            <input id="model" type="text" value="gemini-2.5-flash" aria-label="Model" />
+            <input id="apiKey" type="password" placeholder="API key" aria-label="API key" />
+          </div>
+          <div class="input-row">
+            <textarea id="question" rows="2" placeholder="Ask about notes, KB counts, or graph themes"></textarea>
+            <button type="submit">Ask</button>
+          </div>
+        </form>
+      </section>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,46 @@
+---
+doc_type: source
+venue: CVPR 2026
+paper_index: 3500
+---
+
+# 3500. Diffusion Sampling Path Tells More: An Efficient Plug-and-Play Strategy for Sample Filtering
+
+## Provenance
+
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Diffusion_Sampling_Path_Tells_More_An_Efficient_Plug-and-Play_Strategy_for_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_Diffusion_Sampling_Path_Tells_More_An_Efficient_Plug-and-Play_Strategy_for_CVPR_2026_paper.pdf
+- Authors: Wang, Sixian, Tang, Zhiwei, Chang, Tsung-Hui
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/3500 - Diffusion Sampling Path Tells More - An Efficient Plug-and-Play Strategy for Sample Filtering]]
+
+## Concepts
+
+- [[concepts/diffusion-distillation|Diffusion Distillation]]
+- [[concepts/diffusion-models|Diffusion Models]]
+- [[concepts/text-to-image-generation|Text-to-Image Generation]]
+
+## Abstract
+
+Diffusion models often exhibit inconsistent sample quality due to stochastic variations inherent in
+their sampling trajectories. Although training-based fine-tuning and inference-time alignment
+techniques aim to improve sample fidelity, they typically necessitate full denoising processes and
+external reward signals. This incurs substantial computational costs, hindering their broader
+applicability. In this work, we unveil an intriguing phenomenon: a previously unobserved yet
+exploitable link between sample quality and characteristics of the denoising trajectory during
+classifier-free guidance (CFG). Specifically, we identify a strong correlation between high-density
+regions of the sample distribution and the Accumulated Score Differences (ASD)--the cumulative
+divergence between conditional and unconditional scores. Leveraging this insight, we introduce
+CFG-Rejection, an efficient, plug-and-play strategy that filters low-quality samples at an early
+stage of the denoising process, crucially without requiring external reward signals or model
+retraining. Importantly, our approach necessitates no modifications to model architectures or
+sampling schedules and maintains full compatibility with existing diffusion frameworks. We validate
+the effectiveness of CFG-Rejection in image generation through extensive experiments, demonstrating
+marked improvements on human preference scores (HPSv2, PickScore) and challenging benchmarks
+(GenEval, DPG-Bench). We anticipate that CFG-Rejection will offer significant advantages for diverse
+generative modalities beyond images, paving the way for more efficient and reliable high-quality
+sample generation.
+

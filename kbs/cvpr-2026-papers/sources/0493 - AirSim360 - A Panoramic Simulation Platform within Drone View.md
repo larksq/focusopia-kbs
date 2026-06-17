@@ -1,0 +1,41 @@
+---
+doc_type: source
+venue: CVPR 2026
+paper_index: 493
+---
+
+# 0493. AirSim360: A Panoramic Simulation Platform within Drone View
+
+## Provenance
+
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Ge_AirSim360_A_Panoramic_Simulation_Platform_within_Drone_View_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Ge_AirSim360_A_Panoramic_Simulation_Platform_within_Drone_View_CVPR_2026_paper.pdf
+- Authors: Ge, Xian, Pan, Yuling, Zhang, Yuhang, Li, Xiang, Zhang, Weijun, Zhang, Dizhe, Wan, Zhaoliang, Lin, Xin, Zhang, Xiangkai, Liang, Juntao, Li, Xiangtai, Jiang, WenJie, Du, Bo, Yang, Ming-Hsuan, Qi, Lu
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/0493 - AirSim360 - A Panoramic Simulation Platform within Drone View]]
+
+## Concepts
+
+- [[concepts/physics-informed-learning|Physics-Informed Learning]]
+- [[concepts/spatial-intelligence|Spatial Intelligence]]
+- [[concepts/spatial-reasoning|Spatial Reasoning]]
+- [[concepts/world-models|World Models]]
+
+## Abstract
+
+The field of 360-degree omnidirectional understanding has been receiving increasing attention for
+advancing spatial intelligence. However, the lack of large-scale and diverse data remains a major
+limitation. In this work, we propose AirSim360, a simulation platform for omnidirectional data from
+aerial viewpoints, enabling wide-ranging scene sampling with drones. Specifically, AirSim360 focuses
+on three key aspects: a render-aligned data and labeling paradigm for pixel-level geometric,
+semantic, and instance-level understanding; an interactive pedestrian-aware system for modeling
+human behavior; and an automated trajectory generation paradigm to support navigation tasks.
+Furthermore, we collect more than 60K panoramic samples and conduct extensive experiments across
+various tasks to demonstrate the effectiveness of our simulator. Unlike existing simulators, our
+work is the first to systematically model the 4D real world under an omnidirectional setting. The
+entire platform, including the toolkit, plugins, and collected datasets, will be made publicly
+available.
+

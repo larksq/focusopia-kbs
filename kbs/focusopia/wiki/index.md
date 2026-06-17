@@ -1,0 +1,357 @@
+---
+# focusopia graphify managed start
+focusopia_clusters:
+  - kgc-2026-06-15-2249
+focusopia_cluster_tags:
+  - focusopia/cluster/verifiable-rewards-2249
+focusopia_graph_run: manual-scholar-digest-2026-06-15
+# focusopia graphify managed end
+tags:
+  - focusopia/cluster/knowledge-base-index-1412
+  - focusopia/cluster/gamification-2218
+  - focusopia/cluster/verifiable-rewards-2249
+---
+
+# Knowledge Base Index
+
+## Documents
+- [[summaries/mu0-trace-world-model]] (short) — μ0 learns scalable embodiment-agnostic robot world models from 3D interaction traces.
+- [[summaries/world-action-pilot]] (short) — World Pilot adds world-action priors to improve zero-shot VLA manipulation.
+- [[summaries/world-model-self-distillation]] (short) — Self-distillation and VLM-guided RL make world models solve tasks without paired videos.
+- [[summaries/flow-reversal-steering]] (short) — Flow Reversal Steering maps reasonable actions to better robot policy modes.
+- [[summaries/genhoi-contact-imitation]] (short) — GenHOI turns one generated video into zero-shot humanoid object interaction.
+- [[summaries/world-models-physical-ai]] (short) — Tutorial unifying world models as the basis for physical AI.
+- [[summaries/ea-wm-manipulation-grounding]] (short) — EA-WM adds event-aware verification to world models for long-horizon robot manipulation.
+- [[summaries/guitrans2act-behaviors]] (short) — Teach VLM turns mobile screen trajectories into reusable operational knowledge
+- [[summaries/g-mapp-reactive-motion]] (short) — GPU-accelerated planning and perception enable faster reactive robot motion in cluttered environments.
+- [[summaries/sparc-spatial-annotations]] (short) — SPARC adds calibrated reliability scores to large-scale robot spatial annotations.
+- [[summaries/action-pretraining-robot-manipulation]] (short) — AEM learns compact history-based robot manipulation representations from vision-action sequences.
+- [[summaries/iterative-visual-self-correction]] (short) — IVT teaches VLMs to iteratively self-correct spatial predictions with visual feedback.
+- [[summaries/modular-serving-multimodal-models]] (short) — M* proposes a modular serving system for composite multimodal models with lower latency and higher throughput.
+- [[summaries/functional-synthesis-embodied-agents]] (short) — FCGraft speeds embodied-agent code synthesis by grafting validated function caches.
+- [[summaries/videomdm-2d-supervision]] (short) — VideoMDM learns 3D human motion priors from 2D poses without 3D labels.
+- [[summaries/omnidirector-camera-cloning]] (short) — OmniDirector encodes camera motion as grid videos for scalable multi-shot cloning.
+- [[summaries/weaver-world-model]] (short) — WEAVER is a fast, consistent multi-view world model for robotic manipulation.
+- [[summaries/preference-flow-navigation]] (short) — FlowPilot combines anchored flow matching and preference learning for sidewalk navigation.
+- [[summaries/vla-recurrent-memory]] (short) — Controlled study showing minimal recurrent memory boosts partially observable VLA manipulation.
+- [[summaries/labvla-lab-grounding]] (short) — LabVLA grounds VLA policies in lab workflows via RoboGenesis and two-stage training.
+- [[summaries/serf-feature-map]] (short) — SERF adds a spatiotemporal feature map to improve long-horizon mobile manipulation.
+- [[summaries/maskwam-prompting]] (short) — MaskWAM unifies mask prompting and prediction to improve WAM robot control.
+- [[summaries/egoengine-dexterous-demos]] (short) — EgoEngine converts egocentric human videos into robot observations and executable dexterous actions.
+- [[summaries/vla-redirection-attacks]] (short) — Introduces command-preserving prompt attacks that redirect VLA robot trajectories.
+- [[summaries/personadrive-vla-agents]] (short) — Retrieval-augmented VLA driving agents that emulate human driving styles in simulation.
+- [[summaries/foresight-navigation-clue-reasoning]] (short) — Iterative VLM reasoning improves open-world mapless navigation.
+- [[summaries/embodisteer-joint-guidance]] (short) — Training-free joint-space guidance improves zero-shot cross-embodiment robot deployment.
+- [[summaries/diffusion-transformer-av-world-action]] (short) — A compact latent DiT world model predicts controllable AV futures better than regression.
+- [[summaries/real-time-autoregressive-policies]] (short) — Autoregressive VLA policies can meet real-time constraints with bounded latency decoding.
+- [[summaries/navwam-goal-navigation]] (short) — NavWAM turns navigation world-model foresight into direct robot control.
+- [[summaries/vladrivebench-cot-action]] (short) — Benchmarks CoT-action relevance and causality in autonomous-driving VLA models.
+- [[summaries/repwam-action-tokenizers]] (short) — RepWAM learns semantic visual-action tokenizers for stronger robot world action modeling.
+- [[summaries/2605-09853-exploration-driven-optimization-for-test-time-large-language-model-reasoning]] (short) — EDO preserves exploration during reasoning RL so test-time sampling remains useful.
+- [[summaries/2604-20328-hybrid-latent-reasoning-with-decoupled-policy-optimization]] (short) — HyLaR interleaves text with continuous visual latents and optimizes them with decoupled policy constraints.
+- [[summaries/2604-20755-v-tabler1-process-supervised-multimodal-table-reasoning-with-critic-guided-polic]] (short) — V-tableR1 trains multimodal table reasoning with critic-guided process rewards.
+- [[summaries/2606-07108-dycon-dynamic-reasoning-control-via-evolving-difficulty-modeling]] (short) — DyCon uses evolving difficulty signals to stop or continue reasoning without extra training.
+- [[summaries/2605-26733-stabilizing-recurrent-dynamics-for-test-time-scalable-latent-reasoning-in-looped]] (short) — STARS regularizes looped language-model dynamics so test-time recurrence scales more reliably.
+- [[summaries/2604-22709-thinking-without-words-efficient-latent-reasoning-with-abstract-chain-of-thought]] (short) — Abstract CoT replaces verbose natural-language reasoning with short reserved-token reasoning sequences.
+- [[summaries/2605-11011-loopus-recasting-pretrained-llms-into-looped-latent-refinement-models]] (short) — LoopUS recasts pretrained LLMs into gated looped latent-refinement models with adaptive exit.
+- [[summaries/2605-30343-unlocking-the-working-memory-of-large-language-models-for-latent-reasoning]] (short) — RiM uses fixed special-token memory blocks to perform latent reasoning without generated thought traces.
+- [[summaries/2606-06447-latent-reasoning-with-normalizing-flows]] (short) — NF-CoT gives continuous thoughts exact-likelihood flow modeling inside an LLM reasoning loop.
+- [[summaries/2606-02248-geometric-latent-reasoning-induces-shorter-generations-in-llms]] (short) — Geometric latent updates shorten generations by replacing early explicit reasoning with continuous embedding-space steps.
+- [[summaries/2605-25745-selective-latent-thinking-adaptive-compression-of-llm-reasoning-chains]] (short) — Selective compression keeps critical CoT explicit while moving redundant reasoning spans into latent form.
+- [[summaries/2604-18486-onevl-one-step-latent-reasoning-and-planning-with-vision-language-explanation]] (short) — OneVL compresses VLA driving reasoning into one-step supervised latent tokens.
+- [[summaries/2604-14768-cotevol-self-evolving-chain-of-thoughts-for-data-synthesis-in-mathematical-reaso]] (short) — Evolutionary search synthesizes diverse, accurate CoT data for math reasoning.
+- [[summaries/2604-12229-hintmr-eliciting-stronger-mathematical-reasoning-in-small-language-models]] (short) — HintMR boosts small-model math reasoning with distilled context-aware hints.
+- [[summaries/manual-source]] (short) — Online 3D VLM for streaming spatial understanding with geometry priors
+- [[summaries/vessel-trajectory-llm-forecasting]] (short) — RLVR-tuned LLMs improve long-horizon vessel trajectory and destination forecasting.
+- [[summaries/reward-state-alignment]] (short) — PAPO aligns rewards and states to improve reasoning RL in diffusion LLMs.
+- [[summaries/avi-bench-omni-mllms]] (short) — AVI-Bench evaluates omni-MLLMs’ audio-visual intelligence across perception to reasoning.
+- [[summaries/caprl-verifiable-rewards]] (short) — CapRL++ replaces SFT with verifiable rewards for stronger dense captioning.
+- [[summaries/skill-grounding-refactoring]] (short) — RECENT grounds reusable skills with localized refactoring for sLM-based control.
+- [[summaries/egoprimo-motion-control]] (short) — EgoPriMo learns interactive humanoid motion priors from egocentric demonstrations.
+- [[summaries/torl-vla-tactile-rl]] (short) — Tactile-guided online RL improves VLA manipulation under shifting contact conditions.
+- [[summaries/complexconstraints-rubrics]] (short) — Expert rubrics improve both RLVR evaluation and training for LLM agents.
+- [[summaries/claw-r1-middleware]] (short) — Claw-R1 provides step-level data middleware for agentic RL workflows.
+- [[summaries/t2-grpo-caregiver-agents]] (short) — T²-GRPO learns caregiver agents with turn-level rewards and safety vetoes.
+- [[summaries/omnigamearena-ue5-benchmark]] (short) — A unified UE5 benchmark and reflection harness for evaluating VLM game agents.
+- [[summaries/ltlf-constraint-injection]] (short) — Injects LTLf constraints into transformer RL policies via DFA-based differentiable loss.
+- [[summaries/perceptive-motion-priors]] (short) — Terrain-aware humanoid control by adapting human motion priors to robot-centric perception.
+- [[summaries/goal-set-hindsight-relabeling]] (short) — GS-HER generalizes HER to query-defined goal sets for offline robot learning.
+- [[summaries/spacevln-spatial-memory-reasoning]] (short) — SpaceVLN adds online spatial memory and reasoning for zero-shot navigation.
+- [[summaries/actprobe-failure-detection]] (short) — ActProbe predicts robot policy failures early using compact action-space signals.
+- [[summaries/dexpie-policy-improvement]] (short) — DexPIE improves dexterous policies from real-world experience with stable post-training.
+- [[summaries/view-level-evidence-id]] (short) — A benchmark for testing whether MLLMs identify the correct camera view.
+- [[summaries/dream-rich-robot-manipulation]] (short) — A unified visuotactile world-action model that boosts contact-rich robot manipulation.
+- [[summaries/counterfactual-trajectory-flows]] (short) — A conservative offline RL method for refining trajectories via counterfactual transport.
+- [[summaries/closed-loop-reading-heuristics]] (short) — Closed-loop distillation turns trace-reading heuristics into better action-chain QA.
+- [[summaries/curriculum-superbike-racing-rl]] (short) — Self-paced curriculum RL improves superbike racing control in simulation.
+- [[summaries/structured-driving-retrieval]] (short) — STRIVE-D calibrates rule-based and semantic retrieval for driving event search.
+- [[summaries/ct-vam-vision-action-model]] (short) — CT-VAM is a compact vision-action policy for fast, task-conditioned robot control.
+- [[summaries/video-llm-interventions]] (short) — Introduces Ego-MC-Bench and Ego-CoMist for proactive video LLM mistake correction.
+- [[summaries/gear-vla-geometry-actions]] (short) — Geometry-aware VLA framework that improves robotic manipulation generalization.
+- [[summaries/deep-koopman-control]] (short) — Deep Koopman operators enable safe receding-horizon predictive control for AV motion planning.
+- [[summaries/latent-based-robotic-manipulation]] (short) — A two-stage latent diffusion policy improves robotic manipulation via shaped latent spaces.
+- [[summaries/motionwam-world-action-models]] (short) — Real-time humanoid WAM for unified whole-body loco-manipulation from egocentric vision.
+- [[summaries/echo-memory-action-worlds]] (short) — Controlled benchmark shows memory design, not replay fidelity, drives return performance.
+- [[summaries/wild-streaming-video]] (short) — A streaming VLM stack for proactive interaction, memory, and low-latency video understanding.
+- [[summaries/end-using-reinforcement-learning]] (short) — Hierarchical DRL maps AUV sensor inputs to thruster control for navigation.
+- [[summaries/diffusion-behavior-discovery]] (short) — A diffusion-policy framework that discovers and repairs rare robot behaviors.
+- [[summaries/imac-motion-contact-images]] (short) — iMaC encodes actions as images to improve embodied world modeling and control.
+- [[summaries/crossing-intention-vlm]] (short) — VLM fine-tuning improves egocentric pedestrian crossing-intention prediction.
+- [[summaries/fibertune-visual-residuals]] (short) — FiberTune preserves visual residuals during VLA fine-tuning to boost generalization.
+- [[summaries/dynamic-vlm-preferences]] (short) — A benchmark for testing VLMs on dynamic human preferences in-context.
+- [[summaries/attention-guided-safety-filter]] (short) — A training-free safety filter uses VLA attention heads to localize targets in real time.
+- [[summaries/recovla-reward-compilation]] (short) — ReCoVLA compiles VLM-guided rewards to recover VLA policies from failures.
+- [[summaries/aha-wam-context-routing]] (short) — AHA-WAM decouples world planning and action execution for faster robot control.
+- [[summaries/oasis-humanoid-loco-manipulation]] (short) — Simulation-driven humanoid loco-manipulation with stronger zero-shot transfer
+- [[summaries/simple-loco-manipulation]] (short) — A scalable humanoid simulation benchmark for loco-manipulation training and evaluation.
+- [[summaries/prediction-over-reconstruction-latents]] (short) — Temporal predictive structure matters more than reconstruction for action-relevant latents.
+- [[summaries/ir-sim-skill-native-simulator]] (short) — IR-SIM is a YAML-driven simulator for rapid robotic navigation prototyping and benchmarking.
+- [[summaries/clasp-skill-composition]] (short) — CLASP combines VLM-guided skill selection with task-parameterized robot skill composition.
+- [[summaries/memoryvla-temporal-memory]] (short) — A temporal VLA framework that adds memory retrieval and future imagination for robot control.
+- [[summaries/videomae-v2-accident-anticipation]] (short) — VideoMAE-v2 enables zero-shot frame-level traffic accident anticipation.
+- [[summaries/pre-imagined-milestone-recovery]] (short) — B2FF recovers VLA failures by selecting pre-imagined future milestones.
+- [[summaries/synthicl-synthetic-imitation]] (short) — SynthICL trains scalable ICIL policies from RGB-only synthetic data.
+- [[summaries/omega-eva]] (short) — ω-EVA adds a latent envision-verify-act loop for embodied action generation.
+- [[summaries/intentnav-spatial-object-nav]] (short) — IntentNav learns human-like object navigation from demonstrations and grounded candidates.
+- [[summaries/human-in-the-loop-behavior-cloning]] (short) — A human-in-the-loop online behavior cloning framework for autonomous driving.
+- [[summaries/regil-single-demo-imitation]] (short) — ReGIL uses one demo as external memory to improve robot imitation learning.
+- [[summaries/c3ache-chunk-cache]] (short) — Training-free cross-chunk caching speeds WAM inference up to 2.5×.
+- [[summaries/light-wam-state-fusion]] (short) — Light-WAM is a compact WAM that fuses state layers to predict action chunks efficiently.
+- [[summaries/motionvla-geometric-motion]] (short) — MotionVLA turns past video into motion-consistent tokens for better VLA control.
+- [[summaries/temporal-block-diffusion-vla]] (short) — TBD-VLA adds temporal block diffusion for faster, coherent discrete VLA action generation.
+- [[summaries/blue-driving-vla]] (short) — A lightweight gate makes VLA driving language use efficient and more accurate.
+- [[summaries/diversified-experience-scaling]] (short) — SyVLA scales VLA models with diversified experience for better robustness and generalization.
+- [[summaries/video2sim2real-dexterous-skills]] (short) — Framework that turns a single human video into sim-to-real dexterous robot skills.
+- [[summaries/probeact-failure-recovery]] (short) — Training-free runtime recovery for VLA failures using probes and CBFs.
+- [[summaries/spatialworld-reasoning-benchmark]] (short) — SpatialWorld benchmarks interactive spatial reasoning for multimodal agents in real-world tasks.
+- [[summaries/volo-orchestrator]] (short) — VoLoAgent orchestrates robots for open-vocabulary long-horizon manipulation.
+- [[summaries/latent-video-world-models]] (short) — Mirage stores 3D scene memory directly in diffusion latents for faster video world models.
+- [[summaries/drivereward-vision-language-reward]] (short) — DriveReward introduces a counterfactual driving dataset and a specialized VLM reward model.
+- [[summaries/vla-cpp-runtime]] (short) — vla.cpp unifies VLA inference in portable C++ across diverse robot hardware.
+- [[summaries/so-101-recovery-analysis]] (short) — A real-world SO-101 benchmark for VLA robustness, failures, and recovery.
+- [[summaries/embodied-trajectory-coupled-vlas]] (short) — A three-stage recipe bridges VLMs to robust VLAs using embodied ETC data.
+- [[summaries/cosmos-3-world-models]] (short) — Omnimodal world models unify text, vision, video, audio, and actions for Physical AI.
+- [[summaries/beyond-vla-world-models]] (short) — Argues robotics needs richer data, embodiment, world-model, and reward interfaces beyond VLA scaling.
+- [[summaries/fde-role-shift]] (short) — Explains FDE as the emerging AI enterprise delivery role reshaping ToB work and org design.
+- [[summaries/clover-value-ranking]] (short) — CLOVER trains proposal generators and scorers to improve autonomous driving planning.
+- [[summaries/adaptive-counterfactual-vla]] (short) — CF-VLA adds self-reflective counterfactual reasoning to autonomous-driving VLA models.
+- [[summaries/ai-agents-autonomy-and-verification-source-243ac352778]] (short) — Proposes a multi-layer framework for authenticating autonomous AI agents amid deepfakes.
+- [[summaries/ai-agents-autonomy-and-verification-source-22c411d3f62]] (short) — Weekly robotics roundup highlighting Digit's deadlift policy learning and related robot autonomy demos.
+- [[summaries/ai-agents-autonomy-and-verification-source-21c54d43fb4]] (short) — A teacher channels a robotics life into an ENIAC replica project with students.
+- [[summaries/ai-agents-autonomy-and-verification-source-1fe241c37b7]] (short) — UnityMAS-O frames multi-agent LLM workflows as trainable RL units with role-level credit assignment.
+- [[summaries/ai-agents-autonomy-and-verification-source-1fc82890ad2]] (short) — A framework for traceable, explainable AI lineage in regulated decision systems.
+- [[summaries/ai-agents-autonomy-and-verification-source-1d9300e8dde]] (short) — RSS-captured mention of an MIT Sloan piece on agentic AI.
+- [[summaries/ai-agents-autonomy-and-verification-source-17cd37ec05a]] (short) — Argues the foundation-model era is giving way to open-weight inference infrastructure.
+- [[summaries/ai-agents-autonomy-and-verification-source-1140bc66da4]] (short) — Introduces CUDAnalyst for attributing feedback signals to planning in self-evolving LLM agents.
+- [[summaries/ai-agents-autonomy-and-verification-source-0bfdb4329cf]] (short) — TechCrunch item linking ClickUp layoffs to AI-driven work changes.
+- [[summaries/ai-agents-autonomy-and-verification-source-0b9b0ef355d]] (short) — MiniMax-M2 uses agent-native RL and verifiable trajectories for agentic performance.
+- [[summaries/ai-agents-autonomy-and-verification-source-0a6547f07b1]] (short) — Spot gains Gemini-powered embodied reasoning for industrial inspection.
+- [[summaries/ai-agents-autonomy-and-verification-source-06a194dbead]] (short) — Separates policy-gradient failure into completion and optimality gaps.
+- [[summaries/ai-agents-autonomy-and-verification-source-04ac77375f2]] (short) — Azhnyuk frames drone autonomy as a coming battlefield inflection in Ukraine.
+
+## Concepts
+- [[concepts/trace-extracted-supervision]] — Auto-derived trace supervision from video for scalable robot pretraining.
+- [[concepts/3d-interaction-traces]] — Compact 3D motion paths capturing salient physical interactions.
+- [[concepts/vlm-guided-task-autolabeling]] — Using a VLM to generate tasks and solutions from unlabeled scenes
+- [[concepts/demonstrator-executor-distillation]] — A two-stage setup that distills rich demonstrated behavior into a simpler executor.
+- [[concepts/generated-video-imitation]] — Using generated videos as imitation targets for robot control
+- [[concepts/contact-aware-manipulation]] — Manipulation driven by contact cues to make robot interaction physically feasible.
+- [[concepts/physical-ai]] — AI systems that predict, plan, and act under real-world constraints.
+- [[concepts/implicit-world-models]] — World models encoded implicitly inside learned representations.
+- [[concepts/explicit-world-models]] — Predictive models with structured state dynamics for rollout and planning.
+- [[concepts/task-specification-grounding]] — Aligning model predictions with task-defined success conditions
+- [[concepts/event-aware-world-models]] — World models that predict and verify task-relevant events, not just visuals.
+- [[concepts/procedural-reference-guidance]] — Procedural reference guidance turns demos into text instructions for agents.
+- [[concepts/operation-semantics-prediction]] — Predicting the meaning of GUI actions from visual screen trajectories
+- [[concepts/perception-planning-coupling]] — Tight integration of perception and planning for faster reactive robot motion.
+- [[concepts/gpu-accelerated-robot-planning]] — Robot planning that uses GPUs to speed up perception and motion generation.
+- [[concepts/interaction-aware-benchmarking]] — Benchmarking object interaction localization in robot demonstrations.
+- [[concepts/reliability-calibration]] — Estimating how trustworthy an annotation is, not just its label.
+- [[concepts/action-conditioned-state-evolution]] — How actions shape the next observed state over time in manipulation.
+- [[concepts/vision-action-history]] — A temporal sequence of observations and actions used to infer robot state.
+- [[concepts/visual-self-correction]] — Models that inspect their own visual outputs and revise predictions.
+- [[concepts/walk-graph-abstraction]] — A graph-based serving abstraction for traversing composite multimodal models.
+- [[concepts/modular-multimodal-serving]] — Graph-based serving of heterogeneous multimodal model components.
+- [[concepts/functional-cache-grafting]] — A code-policy synthesis method that grafts cached functions for faster, safer generation.
+- [[concepts/2d-supervision-for-3d-motion-generation]] — Training 3D motion models from accurate 2D pose signals instead of 3D labels
+- [[concepts/hierarchical-prompt-expansion]] — A layered prompt method that merges camera and content control signals.
+- [[concepts/camera-grid-representation]] — A visual camera-parameter format that encodes motion as grid videos.
+- [[concepts/world-model-tradeoffs]] — Tradeoffs in world models span fidelity, consistency, efficiency, and representational style.
+- [[concepts/flow-matching-world-models]] — World models trained with flow-matching to predict future latent dynamics.
+- [[concepts/multi-view-world-models]] — World models that use multiple views to better infer future dynamics
+- [[concepts/human-preference-alignment]] — Aligns robot policies to human judgments beyond imitation alone.
+- [[concepts/anchored-flow-matching]] — Flow-matching robot policies trained to preserve multimodal action modes
+- [[concepts/working-memory-in-language-models]] — Mechanisms that preserve intermediate state for later reasoning or action.
+- [[concepts/recurrent-memory]] — A compact latent state that carries task-relevant history across timesteps.
+- [[concepts/laboratory-workflow-grounding]] — Grounding robotic policies in structured scientific lab protocols and workflows.
+- [[concepts/robot-body-and-environment-mapping]] — A shared latent map that tracks robot body and environment over time.
+- [[concepts/spatiotemporal-representation]] — Latent maps that encode scene and robot state for long-horizon control.
+- [[concepts/command-preserving-redirection]] — Stealthy prompts that look benign but redirect the outcome.
+- [[concepts/trajectory-level-attacks]] — Attacks that redirect a system's final outcome across a full rollout.
+- [[concepts/style-conditioned-agents]] — Agents whose behavior changes based on an explicit style prompt or database
+- [[concepts/recurrent-reasoning]] — Looped state updates that refine decisions across timesteps or critiques
+- [[concepts/inference-time-guidance]] — Deployment-time steering that shapes model outputs without retraining
+- [[concepts/joint-space-guidance]] — Inference-time motion adjustment in joint space to enforce robot constraints.
+- [[concepts/autonomous-driving-prediction]] — Predicting future driving scenes and trajectories from vehicle context and actions
+- [[concepts/distributional-scene-prediction]] — Predicting scene distributions instead of a single blurry future.
+- [[concepts/perception-distortion-tradeoff]] — The tradeoff between low error and realistic output quality.
+- [[concepts/reasoning-efficiency]] — Methods that maximize quality under token, latency, or compute budgets.
+- [[concepts/asynchronous-policy-execution]] — Execution that decouples action generation from synchronous control loops.
+- [[concepts/latency-bounded-decoding]] — Decoding constrained to meet deadlines in embodied-agent policy generation.
+- [[concepts/interventional-reasoning-evaluation]] — Evaluation that tests whether reasoning actually changes decisions, not just matches them.
+- [[concepts/reasoning-causality-gap]] — A gap between plausible reasoning and reasoning that truly drives action.
+- [[concepts/semantic-visual-action-tokenization]] — Tokens that encode visual content and control semantics for action and camera reasoning.
+- [[concepts/chain-of-thought-compression]] — Compressing verbose reasoning traces into compact representations for faster inference.
+- [[concepts/latent-reasoning]] — Reasoning performed in compact internal representations instead of explicit text.
+- [[concepts/reasoning-trajectory-search]] — Search over complete intermediate reasoning paths, not just final answers.
+- [[concepts/evolutionary-data-synthesis]] — Using evolutionary search to generate and refine synthetic training data.
+- [[concepts/synthetic-reasoning-data]] — Training data that teaches models intermediate reasoning processes.
+- [[concepts/test-time-compute-control]] — Controlling how much inference compute a system spends, per task or step
+- [[concepts/chain-of-thought-reasoning]] — Textual intermediate reasoning used for solving, training, and evaluation.
+- [[concepts/mathematical-reasoning]] — Structured problem solving through verifiable intermediate mathematical steps.
+- [[concepts/geometry-adaptive-token-compression]] — Compression that adapts token reduction to preserve geometry cues
+- [[concepts/incremental-geometry-priors]] — Geometry cues injected over time to improve streaming 3D understanding.
+- [[concepts/state-trajectory-alignment]] — Alignment between training updates and the model’s actual generated states.
+- [[concepts/audio-visual-intelligence]] — The ability to perceive, understand, and reason over audio and visual inputs together.
+- [[concepts/caption-utility-evaluation]] — Evaluating captions by how well they support downstream question answering
+- [[concepts/verifiable-rewards]] — Rewards computed from objectively checkable outcomes for model training
+- [[concepts/refactoring-centric-skill-grounding]] — Skill transfer by editing execution bindings while preserving control structure
+- [[concepts/egocentric-motion-priors]] — First-person human motion models that generate robot-ready behavior from egocentric context.
+- [[concepts/intervention-censored-credit-assignment]] — A critic design that avoids rewarding actions after human intervention.
+- [[concepts/llm-judge-calibration]] — Iteratively tuning LLM judges so rubric scores match expert judgment.
+- [[concepts/rubric-based-evaluation]] — Evaluation using human-authored rubrics instead of narrow scripted checks.
+- [[concepts/step-level-agent-data-modeling]] — Represent agent interactions as structured step records for analysis and training
+- [[concepts/agent-trace-data-middleware]] — Middleware that turns agent traces into inspectable, trainable data assets
+- [[concepts/environment-grounded-rewards]] — Rewards derived directly from environment state changes and transitions.
+- [[concepts/turn-level-credit-assignment]] — Assign credit to the exact interaction turn that changed the outcome.
+- [[concepts/improvement-dynamics-evaluation]] — Evaluating agents by how they improve across multiple reflection rounds.
+- [[concepts/neurosymbolic-ai]] — Neurosymbolic AI combines symbolic constraints with learned models.
+- [[concepts/deterministic-finite-automata]] — A DFA is a finite-state machine that recognizes a regular language.
+- [[concepts/ltlf]] — Temporal logic for specifying properties over complete finite traces.
+- [[concepts/terrain-conformal-reference-synthesis]] — Terrain-aware synthesis that converts human motion clips into feasible robot references.
+- [[concepts/queryable-goals]] — Goal definitions specified by queries at inference time, not fixed goal states.
+- [[concepts/hindsight-relabelling]] — A robot RL method that relabels experience with achieved future goals.
+- [[concepts/stagewise-closed-loop-navigation]] — Navigation that repeatedly plans, executes, and verifies each stage.
+- [[concepts/task-guided-spatial-reasoning]] — Navigation reasoning that grounds task progress in spatial cues and iterative planning.
+- [[concepts/spatial-cognitive-memory]] — Hierarchical spatial memory for tracking explored areas, landmarks, and progress.
+- [[concepts/action-space-monitoring]] — Monitoring robot policies via emitted actions to detect emerging failure.
+- [[concepts/optimality-conditioned-policy-learning]] — Policy learning that weights data by a continuous measure of optimality.
+- [[concepts/post-training-for-robot-policies]] — Refining trained robot policies with deployment experience and alignment signals
+- [[concepts/view-level-visual-grounding]] — Identifying which view supports an answer in multi-view vision tasks.
+- [[concepts/evidence-source-identification]] — Identifying the specific evidence a model used to reach an answer.
+- [[concepts/tactile-sensing-in-robot-control]] — Touch signals that improve robot control in contact-rich manipulation.
+- [[concepts/visuotactile-fusion]] — Fusion of vision and touch to improve robot perception and action
+- [[concepts/trajectory-level-preference-supervision]] — Preference supervision built from pairwise comparisons at trajectory level
+- [[concepts/conservative-trajectory-refinement]] — Data-constrained trajectory improvement that refines behavior without unsafe extrapolation.
+- [[concepts/embodied-trace-reasoning]] — Reading interaction traces to infer hidden state, action logic, and next steps.
+- [[concepts/closed-loop-distillation]] — Training-time expert loops compress guidance into reusable inference-time artifacts.
+- [[concepts/two-wheeled-vehicle-control]] — Control of vehicles that must balance while steering, accelerating, and stabilizing.
+- [[concepts/self-paced-curriculum-reinforcement-learning]] — Adaptive RL curricula that adjust task difficulty from agent performance.
+- [[concepts/mistake-correction-benchmarking]] — Benchmarks that test whether models correct mistakes during task execution
+- [[concepts/reactive-task-guidance]] — Real-time corrective guidance that intervenes during ongoing tasks to prevent mistakes.
+- [[concepts/embodiment-canonicalization]] — A representation strategy that isolates robot-specific differences for portable skills.
+- [[concepts/geometry-aware-action-representations]] — Action encodings that preserve 3D structure and control-relevant semantics
+- [[concepts/learning-predictive-control]] — Learning predictive control learns foresight-driven feedback policies for closed-loop action.
+- [[concepts/koopman-operators]] — Koopman operators lift nonlinear dynamics into a linear observable space.
+- [[concepts/world-model-memory-evaluation]] — How well a world model preserves scene state across revisits and long rollouts.
+- [[concepts/streaming-deployment-harness]] — A plug-and-play layer that turns any VLM into a streaming system.
+- [[concepts/streaming-video-understanding]] — Streaming video understanding processes live video with low-latency, proactive responses.
+- [[concepts/sample-efficient-robot-reinforcement-learning]] — Methods that learn robot skills with minimal real or simulated experience.
+- [[concepts/hierarchical-reinforcement-learning]] — A control strategy that decomposes tasks into layered policies with different roles
+- [[concepts/diffusion-policy-search-repair]] — A workflow for discovering, repairing, and executing rare robot behaviors from diffusion policies.
+- [[concepts/guided-behavior-discovery]] — Methods that discover rare valid behaviors beyond dominant demonstrations.
+- [[concepts/image-as-action-control]] — Use images to encode actions or camera motion as controllable visual signals.
+- [[concepts/traffic-intention-prediction]] — Predicting road-user intent to cross using visual and contextual cues
+- [[concepts/egocentric-vision]] — First-person visual data capturing what an observer sees and attends to.
+- [[concepts/vision-language-models]] — Multimodal models that reason over visual scenes and actions from language
+- [[concepts/probe-filtered-representation-alignment]] — Aligning representations after removing action-predictive directions
+- [[concepts/action-fiber-preservation]] — Preserving visual structure along action-equivalent state manifolds
+- [[concepts/multimodal-benchmarking]] — Evaluating AI across multiple modalities, contexts, and evidence sources.
+- [[concepts/in-context-preferences]] — Runtime preferences that steer behavior immediately without retraining.
+- [[concepts/dynamic-human-preferences]] — User-specific preferences that can change at inference time.
+- [[concepts/dynamic-obstacle-safety]] — Keeping robots safe as obstacles move during execution.
+- [[concepts/attention-head-localization]] — Using attention heads to localize the target a policy intends to reach.
+- [[concepts/observation-guided-context-routing]] — Route task context from observations to the action policy only when needed.
+- [[concepts/teleoperated-robot-data-collection]] — Human-controlled robot demonstrations for learning, evaluation, and transfer
+- [[concepts/humanoid-robot-benchmarking]] — Benchmarking humanoid policies across tasks, environments, and sim-to-real transfer
+- [[concepts/temporal-predictive-structure]] — Latent structure that preserves dynamics needed for prediction and control.
+- [[concepts/declarative-robot-scenarios]] — Robot scenarios defined in structured config rather than custom code.
+- [[concepts/skill-native-simulation]] — Simulation designed as promptable skills with declarative configuration.
+- [[concepts/task-parameterized-imitation-learning]] — Imitation learning that encodes skills with task-specific parameters for flexible reuse.
+- [[concepts/skill-composition]] — Combining learned robot skills into new behaviors for novel tasks and settings.
+- [[concepts/video-foundation-models]] — Video models can reuse temporal context for prediction and control.
+- [[concepts/weak-supervision-for-video-understanding]] — Training video models from weak, indirect, or synthetic supervision signals
+- [[concepts/temporal-risk-estimation]] — Estimate risk over time for early warning in safety-critical sequences.
+- [[concepts/synthetic-imitation-learning]] — Synthetic imitation learning trains policies from synthetic or translated behavior data.
+- [[concepts/spatial-visual-imitation]] — Imitation that grounds decisions in spatial structure and visual semantics.
+- [[concepts/candidate-level-navigation-interfaces]] — Navigation by choosing among grounded, interpretable action candidates.
+- [[concepts/frontier-based-human-intent-labeling]] — A look-ahead method for labeling human navigation intent from demonstrations.
+- [[concepts/human-in-the-loop-learning]] — Learning that keeps humans in the loop via demonstrations, feedback, or interventions.
+- [[concepts/retrieval-guided-learning]] — Learning that uses retrieval as an active training signal, not just inference context.
+- [[concepts/single-demonstration-learning]] — Learning a task from one demonstration, or one generated example, with minimal supervision.
+- [[concepts/cross-chunk-caching]] — Inference-time reuse of intermediate computation across adjacent chunks.
+- [[concepts/state-fusion-action-decoding]] — Action decoding that fuses multi-layer state features with learned-query pooling.
+- [[concepts/world-action-models]] — WAMs couple future prediction with action to improve closed-loop control and generalization.
+- [[concepts/motion-grounding]] — Motion grounding aligns temporal evidence with physically coherent motion for control.
+- [[concepts/masked-discrete-diffusion]] — Generative decoding over discrete tokens via masking and iterative refinement.
+- [[concepts/temporal-block-action-generation]] — Chunked action generation that preserves temporal order while enabling efficient closed-loop control.
+- [[concepts/frozen-backbone-routing]] — Routing with a frozen backbone using internal signals to choose behavior or compute
+- [[concepts/selective-language-activation]] — Routing language only when it improves VLA prediction and control
+- [[concepts/distribution-shift-robustness]] — Robustness to deployment mismatch across data, embodiment, and environment shift.
+- [[concepts/intention-decoupling]] — Separating intent from execution details to improve control robustness.
+- [[concepts/diversified-experience-training]] — Training on varied experiences to improve robustness and discover new behaviors.
+- [[concepts/perception-recalibration-for-robot-control]] — Adjusting robot state estimates from noisy real-world perception before control
+- [[concepts/object-centric-skill-anchoring]] — Using object-state keyframes to anchor and refine robot skill execution
+- [[concepts/runtime-safety-filters]] — Inference-time layers that minimally intervene to keep policies safer.
+- [[concepts/control-barrier-functions]] — A control filter that minimally adjusts actions to keep behavior safe.
+- [[concepts/simulator-agnostic-benchmarking]] — Shared-protocol evaluation across simulators to compare agents robustly and reproducibly.
+- [[concepts/interactive-spatial-reasoning]] — Perception-action spatial problem solving through iterative observation and refinement.
+- [[concepts/physical-orchestration]] — Physical orchestration is live, interruptible control of embodied agents in changing worlds.
+- [[concepts/latent-space-warping]] — Warping latent features directly to synthesize new views without RGB decoding.
+- [[concepts/latent-spatial-memory]] — Latent spatial memory keeps 3D scene state in latent form for efficient embodied reasoning.
+- [[concepts/counterfactual-driving-data]] — Driving scenarios synthesized to expose failures and edge cases.
+- [[concepts/vision-language-reward-models]] — Multimodal models that score, critique, and compile rewards from vision-language context
+- [[concepts/hardware-efficient-robot-inference]] — Design robot inference to be fast, compact, and deployable on real hardware.
+- [[concepts/portable-robot-inference-runtimes]] — Robot inference runtimes that run policies across hardware with portable efficiency
+- [[concepts/recovery-aware-evaluation]] — Evaluation that measures how systems detect, correct, and recover from failures.
+- [[concepts/failure-and-recovery-analysis]] — Evaluates failures, detection, recovery, and disturbance resilience in embodied systems.
+- [[concepts/staged-vlm-to-vla-bridging]] — A staged curriculum for turning pretrained VLMs and world models into robust VLAs.
+- [[concepts/embodied-trajectory-coupled-data]] — Embodied trajectory-coupled data aligns scenes, motion, and language for control learning.
+- [[concepts/mixture-of-transformers-architectures]] — Transformer backbone that unifies modalities, prompts, and predictions.
+- [[concepts/omnimodal-world-models]] — Unified models that perceive, remember, predict, and act across modalities.
+- [[concepts/cross-embodiment-retargeting]] — Translating behavior across bodies while preserving intent and feasibility.
+- [[concepts/unstructured-behavior-autolabeling]] — Methods that auto-extract usable supervision from raw behavior traces.
+- [[concepts/ai-business-models]] — AI business models monetize outcomes, not just software access.
+- [[concepts/fde-role]] — An enterprise AI role that deploys models into real workflows and ownership
+- [[concepts/ai-as-labor]] — AI should be treated as deployable labor, not just a software tool.
+- [[concepts/action-language-alignment]] — Action language should be readable, revisable, and causally tied to control.
+- [[concepts/counterfactual-reasoning]] — Imagined outcomes help policies self-correct actions before execution.
+- [[concepts/emergent-behavior-in-robot-swarms]] — Simple robots produce coordinated group behavior without central control.
+- [[concepts/whole-body-control]] — Coordinated full-body robot control that balances motion, force, contact, and stability.
+- [[concepts/simulation-to-real-transfer]] — Using simulation to bridge robot policies from virtual training to real-world deployment
+- [[concepts/maker-education]] — Learning through hands-on building, projects, and real-world creation.
+- [[concepts/mentorship-in-technical-learning]] — Learning grows faster when mentors share access, time, and encouragement.
+- [[concepts/regulatory-ai-governance]] — Governance for AI systems that are auditable, trustworthy, and operationally controlled
+- [[concepts/ai-lineage]] — AI lineage is the auditable provenance of AI decisions, data, and actions.
+- [[concepts/agentic-ai]] — AI systems that plan, act, and adapt through goal-directed tool use.
+- [[concepts/inference-as-infrastructure]] — AI value shifts to the runtimes that serve, route, and optimize models.
+- [[concepts/sovereign-ai]] — AI deployment model prioritizing national or organizational control over infrastructure.
+- [[concepts/open-weight-models]] — Open-weight models expose weights for local control, adaptation, and governance.
+- [[concepts/feedback-conditioned-planning]] — Planning that revises actions using critique, memory, imagination, and verification.
+- [[concepts/verifiable-agent-trajectories]] — Trajectories that can be replayed, verified, ranked, and improved from evidence
+- [[concepts/agent-native-rl]] — RL for long-horizon agents, trajectories, and verifiable task outcomes
+- [[concepts/robotic-inspection]] — Robotic inspection uses robots to detect hazards and assess industrial environments autonomously.
+- [[concepts/embodied-ai]] — Embodied AI grounds intelligence in sensing, acting, and adapting in the physical world.
+- [[concepts/cumulative-damage-dynamics]] — Long-horizon choices where small actions accumulate into large delayed harm.
+- [[concepts/long-horizon-agent-evaluation]] — Long-horizon evaluation checks whether agents stay effective across the full trajectory.
+- [[concepts/autonomy]] — Autonomy is the capacity to sense, decide, act, and adapt with limited human intervention.
+- [[concepts/dual-use-ai]] — AI systems repurposed for both civilian and military uses.
+- [[concepts/drone-warfare]] — Warfare shaped by drones, autonomy, and rapidly evolving countermeasures.
+- [[concepts/closed-loop-evaluation]] — Evaluating autonomous systems by testing their actions inside interactive environments.
+- [[concepts/operational-design-domain]] — The bounded conditions under which an autonomous system is designed to operate safely.
+- [[concepts/autonomous-driving-safety-case]] — A structured evidence package arguing an autonomous driving system is acceptably safe.
+- [[concepts/ai-agent-safety]] — Safety discipline for autonomous AI systems that plan, act, adapt, and affect the world.
+- [[concepts/world-models-for-driving]] — Learned driving simulators that expand scenario coverage but cannot certify safety alone.
+- [[concepts/autonomous-trucking]] — Autonomous trucking applies self-driving systems to bounded freight corridors.
+
+## Explorations

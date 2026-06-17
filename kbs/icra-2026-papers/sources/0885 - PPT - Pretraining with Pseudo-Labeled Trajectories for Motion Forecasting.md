@@ -1,0 +1,40 @@
+---
+doc_type: source
+venue: ICRA 2026
+paper_index: 885
+---
+
+# 0885. PPT: Pretraining with Pseudo-Labeled Trajectories for Motion Forecasting
+
+## Provenance
+
+- arXiv: http://arxiv.org/abs/2412.06491v3
+- PDF: https://arxiv.org/pdf/2412.06491v3
+- Authors: Yihong Xu, Yuan Yin, Éloi Zablocki, Tuan-Hung Vu, Alexandre Boulch, Matthieu Cord
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/0885 - PPT - Pretraining with Pseudo-Labeled Trajectories for Motion Forecasting]]
+
+## Concepts
+
+- [[concepts/autonomous-driving|Autonomous Driving]]
+- [[concepts/aware-motion|Aware Motion]]
+- [[concepts/motion-planning|Motion Planning]]
+
+## Abstract
+
+Accurately predicting how agents move in dynamic scenes is essential for safe autonomous driving.
+State-of-the-art motion forecasting models rely on datasets with manually annotated or
+post-processed trajectories. However, building these datasets is costly, generally manual, hard to
+scale, and lacks reproducibility. They also introduce domain gaps that limit generalization across
+environments. We introduce PPT (Pretraining with Pseudo-labeled Trajectories), a simple and scalable
+pretraining framework that uses unprocessed and diverse trajectories automatically generated from
+off-the-shelf 3D detectors and tracking. Unlike data annotation pipelines aiming for clean,
+single-label annotations, PPT is a pretraining framework embracing off-the-shelf trajectories as
+useful signals for learning robust representations. With optional finetuning on a small amount of
+labeled data, models pretrained with PPT achieve strong performance across standard benchmarks,
+particularly in low-data regimes, and in cross-domain, end-to-end, and multi-class settings. PPT is
+easy to implement and improves generalization in motion forecasting.
+

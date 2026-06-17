@@ -1,0 +1,7114 @@
+[
+  {
+    "id": 0,
+    "label": "Reinforcement Learning",
+    "cohesion": 0.03,
+    "nodes": [
+      "note_000b5417b500137d",
+      "note_002e6c19f82ef2a8",
+      "note_00fe75bdb64d0f0e",
+      "note_029da87043b96dc8",
+      "note_032fadce1f497787",
+      "note_048516ff1d396d4e",
+      "note_06bc02f830155bed",
+      "note_0b0d87f163b769f5",
+      "note_0b529f6a6661e8a7",
+      "note_0bc0c2884c76ed42",
+      "note_0d4031363983ad50",
+      "note_0d6c38df2b51c331",
+      "note_0e8c0d75c226ff6c",
+      "note_10a0f9d1cbfff90c",
+      "note_13bc33766c8c3ee0",
+      "note_13ecac798df74e48",
+      "note_152d59913937906c",
+      "note_19024a495866d780",
+      "note_197f0d44960125bb",
+      "note_19ac784ca8b15cd7",
+      "note_1c95746704beb3f0",
+      "note_1cafc233482b220e",
+      "note_1d9adb000e91f8a7",
+      "note_1d9ca3a1f42e583b",
+      "note_1ddf189a2e282c31",
+      "note_1eef531821972fcf",
+      "note_2176093a0b866c0d",
+      "note_21d657530327811b",
+      "note_2233536e9a75ed66",
+      "note_238d624a3bc44e92",
+      "note_25233fca29e5efcd",
+      "note_26e7d5f4c351e90c",
+      "note_278687ab23210a80",
+      "note_29418fe5908213f9",
+      "note_299a6982c3679e50",
+      "note_2ae1b0e4877e2ad9",
+      "note_2b252aaa8841e59d",
+      "note_2b4ad6183b8343be",
+      "note_2b8a7ebe7f2c81f2",
+      "note_2c4c4f47af228274",
+      "note_2ced444ead80c888",
+      "note_2d61f5dd8c910e0f",
+      "note_2dd127781f408f46",
+      "note_2fac70b1b24d792c",
+      "note_33dde75b92a87d2c",
+      "note_37e35ad2b2d56a13",
+      "note_38dfe55a6e5ec30e",
+      "note_3b4d18edfaf4d10a",
+      "note_3c1d5ef694227a61",
+      "note_3d5fa3e1fa3024df",
+      "note_402d6fa54c31af30",
+      "note_4037560bc94ffe99",
+      "note_41d6fbb2ab448757",
+      "note_43031f80d103279c",
+      "note_43af5b858c81da60",
+      "note_441a84927f80d9f8",
+      "note_44332b480996f4dc",
+      "note_44a6ddfe3433f35c",
+      "note_476674f6b9911785",
+      "note_47934082f81f3d7a",
+      "note_4878e447c50d5e2c",
+      "note_48e37cede8830bfc",
+      "note_4a38a39762fba8fa",
+      "note_4a8d07b6200be5a6",
+      "note_4d1520a02425be62",
+      "note_4d1d279fa390e611",
+      "note_4dff371916b8db64",
+      "note_4eec7af0470b3646",
+      "note_5246d9cac4ef284a",
+      "note_564a0e05a3656b4a",
+      "note_5978c25978edb43c",
+      "note_59e8b931391b95df",
+      "note_5a81908ece7e4b7b",
+      "note_5b2d3ea1f41d5f2b",
+      "note_5b7dbc2e6632f35e",
+      "note_62747c549ba1366e",
+      "note_65fe599f7a9095e1",
+      "note_67f5192f27d2aa71",
+      "note_6813ffd8ff3565ad",
+      "note_68b061b9d0d7b732",
+      "note_69c9f86019a19561",
+      "note_69e1edd9e7c323ef",
+      "note_6ad008ab2a1acd1e",
+      "note_6be57bc49a1f7c43",
+      "note_6db6a2c302aea076",
+      "note_715866bb0dd08051",
+      "note_730118947644e464",
+      "note_7417250d8627bde0",
+      "note_772b9d1bb874e4a0",
+      "note_77a7db9aef239e6f",
+      "note_7819aaea7e193040",
+      "note_78bf6823a2a65895",
+      "note_795358e9125adea1",
+      "note_79bfbb4ee1025ab7",
+      "note_79f5bdccae11a350",
+      "note_7d3e159ede3f8be7",
+      "note_80410786f2744543",
+      "note_80e4933f7316cc30",
+      "note_818bd10560f26333",
+      "note_82563b4f1c0dc592",
+      "note_83578737fe1e1c9e",
+      "note_844b7fb57eab9ab6",
+      "note_855e5e4e09da2e45",
+      "note_899300f0d9150ec4",
+      "note_8d26b6b672a92706",
+      "note_8d4e31c721b83ff0",
+      "note_8ff5a00f446885a2",
+      "note_920ed1d43b788389",
+      "note_939575b97a9a2eb2",
+      "note_93a130304ee642c9",
+      "note_93f5f6530766ffeb",
+      "note_9e1c01cd4e471652",
+      "note_a217ae3f50c95fa7",
+      "note_a2253e2820f434f0",
+      "note_a2a0a50ef6b674b6",
+      "note_a33e2a1c68297816",
+      "note_a4755edecc076462",
+      "note_a63c92e655107dc4",
+      "note_a6b13968655f1c12",
+      "note_a83a0ceda9fa2b61",
+      "note_ac348207d39afd60",
+      "note_aca01ff76d006793",
+      "note_acc49140d2e0c591",
+      "note_acd7bab80b9ba383",
+      "note_ae5a161e13885fdb",
+      "note_af31fe8b796630cd",
+      "note_af970228c36fed71",
+      "note_b07b24f88415fd2d",
+      "note_b117798901774902",
+      "note_b167011e0bb8a1fb",
+      "note_b3463da20783a3b8",
+      "note_b6e3d9deb6d8196a",
+      "note_b8fc5752450d75f6",
+      "note_bd29f4abd9176eb2",
+      "note_c01ad0223c3fca9d",
+      "note_c2e9b86bcada81ce",
+      "note_c2eba06661b51e79",
+      "note_c33ba14d5f7eab7d",
+      "note_c401347c0ca29579",
+      "note_c5870289f420df2b",
+      "note_c86dd0d14e12b273",
+      "note_c87bc6f6e744addd",
+      "note_cabe0d3a799db290",
+      "note_ceb70d3a54eccaad",
+      "note_ceccb114fc75b423",
+      "note_d0557a7dd8277c30",
+      "note_d134fce819faefe1",
+      "note_d23778d935fe40c4",
+      "note_d25dc35e0f4fdd67",
+      "note_d2853b119131a648",
+      "note_d2d9ac64be61eaa8",
+      "note_d7d920d63b49efe6",
+      "note_d853f182fef8d506",
+      "note_da1d531b637da85b",
+      "note_db674dcdee1d977d",
+      "note_dbbffe06dfda1dca",
+      "note_dc29e9541cbbb869",
+      "note_ddedfedefcb84074",
+      "note_e08560f736f1e109",
+      "note_e4dda9f62d72b21f",
+      "note_e5905ff411ad65e0",
+      "note_e5dc98a2d2c21c99",
+      "note_e6971956f604c5fe",
+      "note_e6c19d68de3360e0",
+      "note_e80064d00fe850e7",
+      "note_e86459622936105d",
+      "note_e87e1f558cf60fca",
+      "note_ea1f74e40151e446",
+      "note_ec05e01a08e66265",
+      "note_ec64ca835e081b49",
+      "note_ed14b0d0e534c4be",
+      "note_ede592d5006101de",
+      "note_ef3979c3fabe3e4a",
+      "note_f44ce1daa6fc139b",
+      "note_f633984b44cea4d2",
+      "note_f808931266ca1668",
+      "note_f8c3f853d38274c3",
+      "note_f8e9586763d0326b",
+      "note_f99a72bcbe677e1b",
+      "note_fa3797f51cdcc9ee",
+      "note_fbd0ce2bb3f88bc5",
+      "note_fca119d66a3662f6",
+      "note_fde8ca8ba836d722",
+      "note_fe2697848c62ef09",
+      "note_fe81eb173b752398",
+      "note_ff41b97567510e4b",
+      "note_ff8c5a93f50714c6"
+    ]
+  },
+  {
+    "id": 1,
+    "label": "Program Synthesis",
+    "cohesion": 0.05,
+    "nodes": [
+      "note_02107310980a56be",
+      "note_0211f0eeb3d99dee",
+      "note_051ba76add1b257a",
+      "note_070874c041296d4d",
+      "note_085405ea87e4a673",
+      "note_094eadf8fa4cc7c7",
+      "note_131b8fe1a9c27742",
+      "note_16406a8ac3aea139",
+      "note_16a800002c261dfa",
+      "note_1d20fdd497dd5152",
+      "note_1d9f822036d40c0f",
+      "note_21560a5598545af3",
+      "note_21e525c8442899ea",
+      "note_2333faef08be27a4",
+      "note_238a74155cb2e330",
+      "note_24460d0dcd347649",
+      "note_27235acc61437531",
+      "note_2799c70400298ad6",
+      "note_27e077f58b67bf3c",
+      "note_28a14250c1021147",
+      "note_2a11ef53a8d1963a",
+      "note_2b9f1728bf227ed0",
+      "note_2c4a678c9e98d73a",
+      "note_35a7e834c093383d",
+      "note_35d40558bf07a6da",
+      "note_38af5f2a1c4f7827",
+      "note_40307fb238e0d5f5",
+      "note_43b493c26661ca59",
+      "note_43c16be9d21fca1e",
+      "note_4608609e437383bf",
+      "note_4986b80f8586de0b",
+      "note_4de88a2107c2188a",
+      "note_4e4fbc715f4235fc",
+      "note_51909ee3eec24363",
+      "note_529681a96720f7f2",
+      "note_52a69d85d40f2a45",
+      "note_57e70629e53deaab",
+      "note_59c8201b29b69f9b",
+      "note_5b266a8e341d7a79",
+      "note_5ecdfa38cf887816",
+      "note_5f0294b581482089",
+      "note_6041149e2117a8d2",
+      "note_62a7cdbff5000a30",
+      "note_62b3dfbd7daffff2",
+      "note_62f465e8ec56032c",
+      "note_649fb637ddd1d0c7",
+      "note_66acf42c853035bf",
+      "note_688b42070d9dff78",
+      "note_6a8159c51a705fb9",
+      "note_6d28182235e68da6",
+      "note_6d3cca5c7e0cbf06",
+      "note_6db3b337d3c5335b",
+      "note_6e0ca645c21e5396",
+      "note_6e8613c9eafed487",
+      "note_6f9aa2c39e194511",
+      "note_72d7c133b2e49464",
+      "note_753d938d25bf3d53",
+      "note_76cd1003c3c719fc",
+      "note_7989b7b305f9aebe",
+      "note_7b36d21621ec5356",
+      "note_7b63743aa75a32fa",
+      "note_7c54b13de6b51888",
+      "note_7f43b27d0fdf6a64",
+      "note_836d10ce2855e8a2",
+      "note_85827d65f9df8f4d",
+      "note_8a698b35f3d9f048",
+      "note_8ba2595733beaa36",
+      "note_8e036ef0069f2373",
+      "note_8f34251bcdb6b645",
+      "note_90a4b6a0e93c4ad5",
+      "note_9177470acea74093",
+      "note_9680441d6acb94b5",
+      "note_971424374e2c4ddc",
+      "note_98fa58fda3f51bb6",
+      "note_993fd864d973d23a",
+      "note_99bbbf953730e8b0",
+      "note_9a106f13426c1626",
+      "note_9aa5f0f98fed89aa",
+      "note_9af029eb11e7a682",
+      "note_9bab8715124d236d",
+      "note_9cdc5a67d9f8d105",
+      "note_9d79a85919268fab",
+      "note_a186d3b35f8064f4",
+      "note_a3629579d25f4000",
+      "note_a3ec01b0ccf24ac8",
+      "note_a732e5135e6c6a5f",
+      "note_aa30bad41de739c9",
+      "note_ac86449ba700ade3",
+      "note_ad64ebd61c7d3008",
+      "note_af526978822b946c",
+      "note_b065c08dd663ab45",
+      "note_b1f8853b0a452ce7",
+      "note_b7d828da24674446",
+      "note_b8107d9618ec2ae9",
+      "note_b9ecbd26be236136",
+      "note_be496862adb8fc15",
+      "note_c1f51bfda9a22bbf",
+      "note_c6ae84ea9546e615",
+      "note_c78ee4f70369e875",
+      "note_cbdbb3116dfcea20",
+      "note_d01428d36b9bbe36",
+      "note_d594af0d7f09eb79",
+      "note_d5e2c0e090d422be",
+      "note_d800ff22099e0712",
+      "note_d83c70a3b4851381",
+      "note_db4e5867b3a82d93",
+      "note_de16f5ce3414d0d1",
+      "note_deb8a53b768cfa9c",
+      "note_debf634def6fc479",
+      "note_e1475094bc0e7cad",
+      "note_e1a19698f0e83a27",
+      "note_e1c6345ffc28b7d9",
+      "note_e400257844cf4b49",
+      "note_e6f2fe9599b07657",
+      "note_e712b98574b8adb7",
+      "note_e7561bbb83a3c42b",
+      "note_ea737e315c8e8a2e",
+      "note_f137b8e33811b98d",
+      "note_f4aeec95b3585b08",
+      "note_f4f3faab83c4290d",
+      "note_f52b2e63a1e23cab",
+      "note_f5ceda1777178626",
+      "note_f6041996a7475ebf",
+      "note_f9849a7b6da55d29",
+      "note_f9b270415a518364",
+      "note_fcde27a7e198b318",
+      "note_fdf137fa38330b3b",
+      "note_fe5f1c24508c9ca1"
+    ]
+  },
+  {
+    "id": 2,
+    "label": "Compositional Reasoning",
+    "cohesion": 0.09,
+    "nodes": [
+      "note_0174278c186d746c",
+      "note_03b60b1e7ac45874",
+      "note_0559dd920bfebd42",
+      "note_0a15ffa7532e8b74",
+      "note_0c60b68f6fcbf54b",
+      "note_115f832e71b78204",
+      "note_152cb8adf909fc21",
+      "note_17ec61f418ec6598",
+      "note_17faaff8d4d45af7",
+      "note_19bcf0252797813a",
+      "note_1b2c0d9b488e0e22",
+      "note_1c7bb25c8302a22c",
+      "note_1cf27418087949bb",
+      "note_1eb6d26ace908df5",
+      "note_22b38cbdf4070417",
+      "note_22e65b36c17a5e2f",
+      "note_23599e289c47d5ce",
+      "note_2636f0314be94de1",
+      "note_280f8abf2321c73a",
+      "note_2ab793b8d34895bf",
+      "note_2aee0a493d774979",
+      "note_2d3840069ed01cb0",
+      "note_2d7c4daedce55d49",
+      "note_2e99390f83ee073f",
+      "note_2f1f42aed5ca258f",
+      "note_3155c18dc2bfff2c",
+      "note_415f50c65f0eff91",
+      "note_420b58ddebc07d9a",
+      "note_4480d2029dc1b76a",
+      "note_44a4946391e113ad",
+      "note_4e853ef3f31e5bfa",
+      "note_515d0cbde0915feb",
+      "note_5462d67fff9caebb",
+      "note_5845d358b09f6eb1",
+      "note_5953b03cad29b709",
+      "note_59eb84a14d732f69",
+      "note_5a6590e84f278992",
+      "note_5b04c7b749f4ff82",
+      "note_5cdf5e7974853b7f",
+      "note_5d4f9fc777c5616a",
+      "note_5d57d83959277f98",
+      "note_5db05d851ec23a86",
+      "note_5eb9c5c19ca65a02",
+      "note_60aaee3f61087955",
+      "note_614c906e708682c5",
+      "note_652272b1ec8851a7",
+      "note_66f69c7694af5b7a",
+      "note_678ffbdcdea81066",
+      "note_681f2cdd3eb68298",
+      "note_7261b069841ed8a5",
+      "note_79453b707f325ecb",
+      "note_7a99ffc2c62150ab",
+      "note_80cc2c46a3805d7b",
+      "note_82b50972e9bd6cb5",
+      "note_84b2a0a5eb08c5ec",
+      "note_8a8443be3d9a02df",
+      "note_8ad9924d4fb87b64",
+      "note_9191d90d858adab6",
+      "note_92359421d56cac1d",
+      "note_9c16a0808c7b33d1",
+      "note_9f2656bb232580b1",
+      "note_9f375e9d3d867c36",
+      "note_a261d4ba3a5df204",
+      "note_a649b65b3019ba81",
+      "note_a93c08b81244e498",
+      "note_ab06ebde0630d7a7",
+      "note_ae464fd0bd9cbd4c",
+      "note_ae51d167f0bf09a9",
+      "note_aeb4bc06e702dd16",
+      "note_b36fc9ce42af3e2f",
+      "note_b5adb38dfff83c7f",
+      "note_bce4da363449b305",
+      "note_c50762adb4438f66",
+      "note_ce18aa65035933db",
+      "note_cf29fefb47e66037",
+      "note_d08b6335235fd309",
+      "note_d1f47986d649e0fa",
+      "note_d5e3714978633699",
+      "note_d9838e2ff64466e2",
+      "note_df1c68cd826cef44",
+      "note_e0c1794a845dbe2d",
+      "note_e27481b4f95f7331",
+      "note_e70c94d6d2c0276b",
+      "note_e79f29acc41be65a",
+      "note_eadfbb97c7690fcf",
+      "note_eae74537a793afff",
+      "note_ee854d334b316bec",
+      "note_f1b2e55eeedb2778",
+      "note_f31ab864a22f9fb9",
+      "note_f90cb1aa24b6c800",
+      "note_f9c5e83f311f2c9a",
+      "note_fb93247e78417300",
+      "note_fc7c2b8649c99367",
+      "note_fd9c92cf6392ff37",
+      "note_ff940bc735a23026",
+      "note_ffd585c9b45a31a2"
+    ]
+  },
+  {
+    "id": 3,
+    "label": "Robust Optimization",
+    "cohesion": 0.05,
+    "nodes": [
+      "note_0247eb40a0362dec",
+      "note_08533b3ac151f751",
+      "note_08c1bff1ce02e941",
+      "note_0a1dadc2cf3955e5",
+      "note_1553911c2f08b5bf",
+      "note_16a467db1449f36f",
+      "note_1c3d07c4226d075a",
+      "note_224058aa32bbd809",
+      "note_25c9b7ce04856c20",
+      "note_2724d2cb32cb0b2a",
+      "note_2b4549c20b3e7d73",
+      "note_3006838aa410f050",
+      "note_301a4af314ca0df7",
+      "note_329356cc45dee02b",
+      "note_3558421e313d1486",
+      "note_3b7b2192c87ea66b",
+      "note_3d63bfea1b6dc122",
+      "note_4025f418a2b55b73",
+      "note_448c03dafc407eea",
+      "note_4599c9b4946f39d9",
+      "note_46c00520287f9ee5",
+      "note_4834c82b38417ed8",
+      "note_5679bb3718b7adf4",
+      "note_567d2eac44347448",
+      "note_58adac3c502e6012",
+      "note_5a57a74192815683",
+      "note_5e2edd54d73b662f",
+      "note_63f53942d0c751c7",
+      "note_666826d01ac59257",
+      "note_66d16da1749971c7",
+      "note_66fd597f4bebb19f",
+      "note_6905eced4f8791b5",
+      "note_6a81758432756223",
+      "note_6e14621b550b08ac",
+      "note_70e18fef50d78771",
+      "note_75f1d568b873f043",
+      "note_79a6284504ef032c",
+      "note_79da658615def2f9",
+      "note_7b509d758e3b88e4",
+      "note_81a17e027a76ec3d",
+      "note_8c60b6ac20b66ca4",
+      "note_91bc59159756f3c3",
+      "note_95ff650778a143ba",
+      "note_9945c1dff3e1f60e",
+      "note_9ed72f8b103ad2b3",
+      "note_a1e3e1c995d3961d",
+      "note_a20f5a2bef5f6238",
+      "note_acfb7f0a4836b6d7",
+      "note_ad7b373e9c7a7a63",
+      "note_aea4ec4c40d7ecd6",
+      "note_b4172d6896e994c7",
+      "note_baf98c39bec406d0",
+      "note_be0db93ae9aaf116",
+      "note_c07dc081d6efe86b",
+      "note_c124ff16fd8e9300",
+      "note_c2492cdd1c934551",
+      "note_c2e81ebfa0aee865",
+      "note_c60551b8a5278829",
+      "note_c704f1866a2c3e4f",
+      "note_c93b3c819aec90cd",
+      "note_cbe3bf8243c41753",
+      "note_cf36d24b473c186c",
+      "note_d38b8bee34bee09e",
+      "note_d3dd7dbb1c037588",
+      "note_d54b664c42cb5cb3",
+      "note_d82b2d466607e7c7",
+      "note_d9a963a02f226f12",
+      "note_d9cfbdeaf5c183a1",
+      "note_dcfffd3a005b2bb8",
+      "note_e1b8688e583567b7",
+      "note_e78b1c8aa1465e74",
+      "note_e79954356f575624",
+      "note_ec01ae71d33cd3bc",
+      "note_f1ea6f87310d0c3f",
+      "note_fcbffcb8fcb2ab3d"
+    ]
+  },
+  {
+    "id": 4,
+    "label": "Probabilistic Program Synthesis",
+    "cohesion": 0.08,
+    "nodes": [
+      "note_0197bb2598d2f6c5",
+      "note_01f4e10837bf7e4c",
+      "note_0770ddc0862b4d17",
+      "note_0cbc5d87d3d3df19",
+      "note_16cde305cbe8830e",
+      "note_1bb5d51397de9afe",
+      "note_1d37572cd1559182",
+      "note_2096c3502effb6d0",
+      "note_2b74bff6f52b41d1",
+      "note_2d9e7ce5c4ea24be",
+      "note_351a7e01df69dc70",
+      "note_352d22321181715c",
+      "note_39d0464687943914",
+      "note_45172c233b704ce2",
+      "note_45ff9bdd8eaf6ce8",
+      "note_4a6d2cdb6eca2205",
+      "note_4b109a2063f28c96",
+      "note_4d8a49693a289ac6",
+      "note_5148990381d0d0e3",
+      "note_5cdbfbb3eee5ac4f",
+      "note_5f0d16d007a38126",
+      "note_61b41b47b4ab9639",
+      "note_61e83779ccf57a04",
+      "note_64b2f51d30594930",
+      "note_675a1bc5190ecef7",
+      "note_6932203e6cc1e5b7",
+      "note_6d8ee9b83bb107dc",
+      "note_712d050e1ac7a2ca",
+      "note_793ec1dc4c604473",
+      "note_79b0b1851e863fb8",
+      "note_7bdd1ba2046d9d0d",
+      "note_7fa9cd2367df1ed9",
+      "note_7fb6f835b89e261c",
+      "note_80152789b4d44c75",
+      "note_8e73aef1d40c4cfe",
+      "note_8fb15920bfde11a1",
+      "note_92b019b383bb296e",
+      "note_9771b4ecaac12b15",
+      "note_988ef3d0f0771526",
+      "note_9c056f1e7e0190ed",
+      "note_9e4f394945194746",
+      "note_9f10ac32fe9fdd0c",
+      "note_a0200dd8dd33a0c0",
+      "note_a2690fba7750ca11",
+      "note_a4582561d9e943c5",
+      "note_aa31704faae04ad2",
+      "note_c110ba542d3cfa13",
+      "note_c458940d56c05364",
+      "note_c72514e8a984aaad",
+      "note_d335165185fc93b1",
+      "note_d7f0c2f4a63ba712",
+      "note_d91c1cd023fa617b",
+      "note_ddc2fd42bc330417",
+      "note_e12d52944502ddc5",
+      "note_e3808e07d8a6be5e",
+      "note_e7209815232a5a74",
+      "note_e7de282d04352022",
+      "note_eb0f8f8513d290b9",
+      "note_eb7ac878a8575abf",
+      "note_ede9fb1aae6c70dc",
+      "note_f32213e61766dd64",
+      "note_f455c6e46e45647a",
+      "note_f476c1b070739ffa",
+      "note_f7317edbc4f0027d",
+      "note_faf5a4948314eee5",
+      "note_fd247b839aa8fea1"
+    ]
+  },
+  {
+    "id": 5,
+    "label": "AI Agents That Plan, Act, and Iterate on Tasks Using Model-Driven Feedback",
+    "cohesion": 0.08,
+    "nodes": [
+      "note_008b53e8937a96aa",
+      "note_06f5ca3a92fc36a1",
+      "note_0e33d84dab434b4d",
+      "note_1439346ee85a015d",
+      "note_15f5a5f474740fd8",
+      "note_18928478dcec6dc6",
+      "note_1aa2fec25393affc",
+      "note_251f234abed5d592",
+      "note_2b0ccd1a7f142ec0",
+      "note_3b05067ce020ded6",
+      "note_3b2ccb2a6da9da2f",
+      "note_3fda0db795194561",
+      "note_498391c03fe226be",
+      "note_4f0378ccab1047fe",
+      "note_4f967378479870af",
+      "note_549c83f43f3f7759",
+      "note_5873cf00c9c2fc77",
+      "note_5c4d22aa32b19f59",
+      "note_5c6a18f82bfaeb57",
+      "note_63cd1010f334e730",
+      "note_665df23f598a6b21",
+      "note_66abc1ab81101315",
+      "note_6f32286985742d0a",
+      "note_7d78a2cf6c7c0ede",
+      "note_832115cee9128120",
+      "note_8668a92a19575684",
+      "note_8db2baa26e43c118",
+      "note_8dbec544a9042136",
+      "note_901d5b27d4741e8e",
+      "note_940c1d525c433fa3",
+      "note_955559898fc7df31",
+      "note_961a287db01959cd",
+      "note_96e3531f2127e011",
+      "note_98a96dbc90770148",
+      "note_9cc5dcc9934e0b6c",
+      "note_9f0b3948e860baca",
+      "note_9face916126c27a2",
+      "note_a1aff415dfee6c5c",
+      "note_a1eb1e71a940c544",
+      "note_aa5bf1a83e5f6606",
+      "note_ad96c7e158eed194",
+      "note_b0c98de922174abd",
+      "note_b596a681ba3d08c3",
+      "note_b8fc48e5bda398e4",
+      "note_c593a300ee4a43b1",
+      "note_c79bd2589f0f9f61",
+      "note_c7e9277c60ac764d",
+      "note_c89c1f642333d96f",
+      "note_cc519a190540517c",
+      "note_cc952fda05f41002",
+      "note_cdd8078887fa28b2",
+      "note_d213ee884c3b4895",
+      "note_d21f64916a6705f5",
+      "note_d8cb4b7a32e6149b",
+      "note_d9e863b225d18164",
+      "note_dea7a8e467b38be4",
+      "note_e74ea8f8a947fe92",
+      "note_eea46d5e15f3b371",
+      "note_f6937dd8f2601b43"
+    ]
+  },
+  {
+    "id": 6,
+    "label": "Neural Models Guided by Symbolic Structure for Reliable Compositional Reasoning",
+    "cohesion": 0.13,
+    "nodes": [
+      "note_03aa5b26d2ccec2a",
+      "note_0c116f80dbb01afe",
+      "note_110839a22bc6bba1",
+      "note_19cff48122253417",
+      "note_1ee94714950723df",
+      "note_22168f946e8970e9",
+      "note_28003da0ce716708",
+      "note_28442744112396ff",
+      "note_34c6067ad07653ae",
+      "note_3536cc7fa8800709",
+      "note_4509d9df7ec29dc8",
+      "note_50f0b93b1806c43c",
+      "note_5409884be6ff05d2",
+      "note_5a158f8795f00ddb",
+      "note_5de06eb7cd5e515a",
+      "note_6073e01e420941b2",
+      "note_6cff639581b0c18b",
+      "note_6d0edcace1f0f79f",
+      "note_6dbaa20665836780",
+      "note_70086becd549752d",
+      "note_753b25b83ad63b84",
+      "note_76939fcc4ac59b0d",
+      "note_76aa3fe772e2a129",
+      "note_7714d970346e9e32",
+      "note_784986ccef412c03",
+      "note_86ba07afdfe1fda1",
+      "note_88bfa18c196314ef",
+      "note_890c21cc07592144",
+      "note_8dd44b5e1d658047",
+      "note_93364edf4ef86711",
+      "note_95a7bf5253a7fc6a",
+      "note_9a02806cdaa4e69a",
+      "note_9a111a9faf698129",
+      "note_9d9099b75d53199a",
+      "note_9e7fdff86a64fc9f",
+      "note_a2da6c391eacbddb",
+      "note_a45849b93caa0da7",
+      "note_aa061f90108303eb",
+      "note_ad3e531375672bbb",
+      "note_b5192044f89a1cf9",
+      "note_baff1af2e9aa785d",
+      "note_c7e76e07cdb1ac74",
+      "note_caa06c710e3769d0",
+      "note_cd47df03c451f8c1",
+      "note_dede9325d704c908",
+      "note_ec3bd97878f350e3",
+      "note_ec7ae0773bf52f6e",
+      "note_f539c0f02bb18ca9",
+      "note_f80c4b6322ad7bfe",
+      "note_fbfd9729cae27efd",
+      "note_fdc958da83937eb2"
+    ]
+  },
+  {
+    "id": 7,
+    "label": "LLM Hybrid Reasoning",
+    "cohesion": 0.12,
+    "nodes": [
+      "note_01477f2c79efd0f1",
+      "note_03cf9c1d9ecca633",
+      "note_06e4b545e335e78d",
+      "note_14a2be0ec070dd1f",
+      "note_2ae54ea2ffaf2c5d",
+      "note_49f0ec6c70b75718",
+      "note_4ef85074e3e6c1f6",
+      "note_54534d7ff773c4f3",
+      "note_58f0e25ea636f3c7",
+      "note_6332b90c51f64ecd",
+      "note_639f735486273a83",
+      "note_6465b3dc328b03ee",
+      "note_757391f30b4e110d",
+      "note_785c28d422ea336b",
+      "note_7c60e8036645b30c",
+      "note_7ce7d2d552b9f3d0",
+      "note_7d40424a4d432580",
+      "note_800751808e73bb2d",
+      "note_837fcbb076fddb3a",
+      "note_8485ba7920984824",
+      "note_866763b882b9cb46",
+      "note_870762eee7b762ba",
+      "note_8ac8a59f9ce60394",
+      "note_8b7de3494dace879",
+      "note_8c9b27f2dd8704ae",
+      "note_911e600dfa60e139",
+      "note_99b4519bfde5dbcd",
+      "note_9e9b0b4769719a7e",
+      "note_9fac2adebd5b8358",
+      "note_a224dd46ed36a580",
+      "note_a25c13c784562ce2",
+      "note_a30808761808fbf2",
+      "note_a4fdb3f1daf6e271",
+      "note_a62378b26c3d4a62",
+      "note_a63f5cbc8bb80138",
+      "note_a8691ec54b6233b9",
+      "note_b40e1f18cda9a2c6",
+      "note_b8b2aca24a0228d4",
+      "note_ba1ea6906c930959",
+      "note_bdbaca58fd9228d1",
+      "note_be8987b2da312148",
+      "note_c257be93dc337dec",
+      "note_d3b01d26974d0611",
+      "note_d7a955330ce85221",
+      "note_d9273e8849880f1f",
+      "note_d931b0abea94e3d6",
+      "note_e988ba2b6a26e707",
+      "note_f399b8fe6fe624bd",
+      "note_f3bb4025a1b7bcac",
+      "note_f687ae938064a2db"
+    ]
+  },
+  {
+    "id": 8,
+    "label": "Verification",
+    "cohesion": 0.11,
+    "nodes": [
+      "note_0170396984498e60",
+      "note_024b772d7b6f705e",
+      "note_03b24de9f181a6a6",
+      "note_07f3198605734901",
+      "note_0a9a1a690869241d",
+      "note_0c89448710a6fce9",
+      "note_1cf06b0ed9537d96",
+      "note_2180091085b95ad2",
+      "note_28189103a1277c22",
+      "note_2bbce2b898208551",
+      "note_2e40ab5c2d08ab14",
+      "note_366d67acb864b307",
+      "note_3d9e80f3c908ca7c",
+      "note_3e896f606a9a1804",
+      "note_424534e1ee229787",
+      "note_4a5d0e0de450577b",
+      "note_5500ea333708b7f3",
+      "note_557b8d2070d2a5ea",
+      "note_59a3247d6b15707c",
+      "note_66558d595a5e25b1",
+      "note_677e98ee59139e3d",
+      "note_6d2700cd3a1c0ceb",
+      "note_6e406dfe16f1e878",
+      "note_6fbad5128a9ee4e4",
+      "note_7538fd5c026b6875",
+      "note_7b3cba9772250234",
+      "note_7e0e146f23c59c24",
+      "note_8731eaa00ce250da",
+      "note_89c265dd72fe675b",
+      "note_91c8637a410c19f2",
+      "note_997a1f8c404125fd",
+      "note_9a3201be049d57db",
+      "note_9ac8b3731277c483",
+      "note_af5225eb7146b5ba",
+      "note_b2af65726e871866",
+      "note_b6c68f6b051709a7",
+      "note_c241adecb7a17826",
+      "note_c61e14d3f58bfe2b",
+      "note_c76907f22e7e93f7",
+      "note_d8e164eba456a1da",
+      "note_d9f02513ad641d2c",
+      "note_da94456512e7dfe9",
+      "note_ee46e69b5f32dd01",
+      "note_ef9471695acd0777",
+      "note_f22ce155de7acf84",
+      "note_f2a0b39bd803a73a",
+      "note_ffa1386371f3acde"
+    ]
+  },
+  {
+    "id": 9,
+    "label": "Data-Driven Control",
+    "cohesion": 0.16,
+    "nodes": [
+      "note_037bb59f1cc36638",
+      "note_0b2b981d024541d6",
+      "note_1747fbabeef72d2d",
+      "note_289b78eca068f6d7",
+      "note_2b97426fdcfacf94",
+      "note_3a1057f4a1277007",
+      "note_3bd5c8c9d552d212",
+      "note_3c687cc50c067dbf",
+      "note_3f12445136a2f213",
+      "note_40996729eb315767",
+      "note_48a0aa6994228953",
+      "note_494dc9df3d79016e",
+      "note_558e99a153e2a9bf",
+      "note_5b13739ef1baf87d",
+      "note_5ea0fc014e7d3cb1",
+      "note_6476f0b2b261e006",
+      "note_68da453005312e8d",
+      "note_7e5d2a915294d056",
+      "note_8ea5881e6bb0e3e7",
+      "note_91b07fbe0bea2495",
+      "note_9a653477248cd0e3",
+      "note_b058832adfa2cd82",
+      "note_b703118b3dcb5774",
+      "note_b8ed7558d3e18290",
+      "note_b915dd64c6495f42",
+      "note_bb0088d8537bc6b1",
+      "note_c15c43574ec3c017",
+      "note_c16f4351f28e61f5",
+      "note_c615b9f3511fcafa",
+      "note_cd80fdd56689a832",
+      "note_daa04e31c185fa7d",
+      "note_dfe2bc072025b410",
+      "note_e086e81067030f6b",
+      "note_f0f450cc5f715f87",
+      "note_f243f635d28de806",
+      "note_f3d27a286829026e",
+      "note_f55be358b277cfc2",
+      "note_fb71248f1809f0a3"
+    ]
+  },
+  {
+    "id": 10,
+    "label": "Synthetic Data Generation",
+    "cohesion": 0.14,
+    "nodes": [
+      "note_090a5f0180dbad23",
+      "note_0cc1393983678df9",
+      "note_1859425d22516fe7",
+      "note_28712477a57801fb",
+      "note_30bd36451c4544e0",
+      "note_3533a58793c6b531",
+      "note_3e747b5ddeb87c29",
+      "note_47f9944d10980fe5",
+      "note_480fe8502f9f3c4a",
+      "note_520e8b27c28b5db6",
+      "note_59e3696553031823",
+      "note_72328a4b6c5c4d8e",
+      "note_739b3598be463125",
+      "note_75e94c9952d01f88",
+      "note_7fe8cc32d91cbbf9",
+      "note_81c58ebc330892b4",
+      "note_8d5badac3208e453",
+      "note_9286824d4cac41ca",
+      "note_981409c89c380701",
+      "note_9933fb91631dff1c",
+      "note_9c00642d55236dbe",
+      "note_a7c4b9618a1dd93a",
+      "note_b5a469469276e6ab",
+      "note_b65f57a8c95bfd0d",
+      "note_b6a3e1171f901d9c",
+      "note_d495de3a8c3b17a0",
+      "note_d573b90230499970",
+      "note_d667086fc6551cdc",
+      "note_ef3cabf6f4107b0e",
+      "note_f535fd2293224956",
+      "note_fccb965fb3914430"
+    ]
+  },
+  {
+    "id": 11,
+    "label": "Chain-of-Thought Reasoning",
+    "cohesion": 0.09,
+    "nodes": [
+      "note_005cd078c7b7de0e",
+      "note_152e3576f99ddb0e",
+      "note_29c333f39e571761",
+      "note_2ba0875152f62c62",
+      "note_43aff14ce13665de",
+      "note_4c7174408b875cc9",
+      "note_5a6118ab408c5c55",
+      "note_5c80de83f2db4191",
+      "note_631df8fb8a856596",
+      "note_650bed1d0dcf41a3",
+      "note_7b74df5a6e7f77c9",
+      "note_893703403e76f74b",
+      "note_8ae38c3eb7dfff12",
+      "note_8dacfb2df71b3021",
+      "note_95c91b0f1eb11ba7",
+      "note_97e364ba096b1599",
+      "note_9a2f7128babccd06",
+      "note_c0689eef2aec4f05",
+      "note_c735e9648fac91ac",
+      "note_c80f1d302c2b7302",
+      "note_c8ac030ed6e02823",
+      "note_db13aeef8daeab9d",
+      "note_f098f2125f05fa06",
+      "note_fb571b5f010032b4",
+      "note_ff4f241056315468"
+    ]
+  },
+  {
+    "id": 12,
+    "label": "Behavior-Change Systems",
+    "cohesion": 0.27,
+    "nodes": [
+      "note_044084d255ed977c",
+      "note_088c79f43a317237",
+      "note_15691019d4cb2db5",
+      "note_17ba36453577ecfc",
+      "note_198f8f1cb5a8e002",
+      "note_301ece27ef12df16",
+      "note_3b98fbaabed1f007",
+      "note_3dd867a99dcc6f89",
+      "note_3f4df3dd2fe8843d",
+      "note_52db871886f2f763",
+      "note_7c05b0c10308b715",
+      "note_94d95a56e40882ce",
+      "note_af1fbab51d202066",
+      "note_ba6cd864b335ecd9",
+      "note_bdd0043311bb12bb",
+      "note_c95634b9114d8130",
+      "note_dfbea368d19e3723",
+      "note_e0f8635c4e888301",
+      "note_e26ce94aead2cdfb"
+    ]
+  },
+  {
+    "id": 13,
+    "label": "New Open Source Release",
+    "cohesion": 0.39,
+    "nodes": [
+      "note_06b43d4802393ee2",
+      "note_23e25389ff2ffc09",
+      "note_265daedf3da7a3d1",
+      "note_2903554812b1ac29",
+      "note_29a688faee724f4d",
+      "note_33831fd7f93290f1",
+      "note_3e973311fe924077",
+      "note_4adc32c174105d72",
+      "note_58ada3ce2c77d100",
+      "note_5b308269aced18dd",
+      "note_60d58c6d645a3a46",
+      "note_78b43961a5b6466b",
+      "note_7be7811ac1e63c6d",
+      "note_8b542f31cf05626a",
+      "note_9412e3a625abe9af",
+      "note_98693075cea08bc6",
+      "note_e989bb871d54b86f"
+    ]
+  },
+  {
+    "id": 14,
+    "label": "Stellar Abundance Analysis",
+    "cohesion": 0.35,
+    "nodes": [
+      "note_12069f63323b8c5c",
+      "note_17118de7ede6e132",
+      "note_1998e2317464c278",
+      "note_330ac2a4e4fcc87c",
+      "note_4e56f43039885082",
+      "note_becbed2fca64e48a",
+      "note_d3c53b93fb14ffb1",
+      "note_d752996646f62e6f",
+      "note_e1dc3a0460e644b9",
+      "note_eaf4c9313cad0b36",
+      "note_f1847538288479b6",
+      "note_fa6ffdaccb58b978"
+    ]
+  },
+  {
+    "id": 15,
+    "label": "DESI Photo-z Calibration",
+    "cohesion": 0.33,
+    "nodes": [
+      "note_1da8aff450f1a7e1",
+      "note_4fa58b489726f153",
+      "note_5b651b36803b1eec",
+      "note_643d70a0ff99f805",
+      "note_76f0b6913ec08e7c",
+      "note_789575e70dc47bd3",
+      "note_c0a67a4c55f3d1ca",
+      "note_c9dc9c31298490e7",
+      "note_d7b8c35c655f1054",
+      "note_d85ccaa1c96c9ae1",
+      "note_fe40b7c2c75f5235"
+    ]
+  },
+  {
+    "id": 16,
+    "label": "Higher Ed AI Adoption",
+    "cohesion": 0.7,
+    "nodes": [
+      "note_241006785a801c04",
+      "note_6df01be4c991ece5",
+      "note_9d9e805e7eb8705c",
+      "note_b8a1793789e17dd7",
+      "note_f68da645cebfb9f9"
+    ]
+  },
+  {
+    "id": 17,
+    "label": "Small-x Physics",
+    "cohesion": 0.83,
+    "nodes": [
+      "note_072b3cfb338679b6",
+      "note_496d31b0a801c390",
+      "note_55fec41dd29b5730",
+      "note_88faf75ec0bcee00"
+    ]
+  },
+  {
+    "id": 18,
+    "label": "Resolved Stellar Populations",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6f2e6aeaaf6c7eeb",
+      "note_75894d1f81dc19eb",
+      "note_929faf54e23132e5",
+      "note_b5dd71bb30d135e5"
+    ]
+  },
+  {
+    "id": 19,
+    "label": "Perception-Distortion Tradeoff",
+    "cohesion": 0.83,
+    "nodes": [
+      "note_14e03589791cde2c",
+      "note_16649e75c70839d4",
+      "note_518e6aece758c341",
+      "note_7f4d09b0cd158ea3"
+    ]
+  },
+  {
+    "id": 20,
+    "label": "External Photoevaporation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_659f9f91849966be",
+      "note_b7111af1faff5007",
+      "note_e6d752d9b79fe7d2"
+    ]
+  },
+  {
+    "id": 21,
+    "label": "Geometry-Aware Action Representations",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_0560c7def00a6edb",
+      "note_e6287e97ecf73e05"
+    ]
+  },
+  {
+    "id": 22,
+    "label": "Knowledge Base Index",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b8d322cca13b7303"
+    ]
+  },
+  {
+    "id": 23,
+    "label": "log.md",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6926fe5fc4bdba33"
+    ]
+  },
+  {
+    "id": 24,
+    "label": "HintMR: Eliciting Stronger Mathematical Reasoning in Small Language Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b497e06c0820e988"
+    ]
+  },
+  {
+    "id": 25,
+    "label": "CoTEvol: Self-Evolving Chain-of-Thoughts for Data Synthesis in Mathematical Reasoning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e7052117112bdaa6"
+    ]
+  },
+  {
+    "id": 26,
+    "label": "OneVL: One-Step Latent Reasoning and Planning with Vision-Language Explanation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_87a13b1ac988228d"
+    ]
+  },
+  {
+    "id": 27,
+    "label": "Hybrid Latent Reasoning with Decoupled Policy Optimization",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c01ebec62a16d045"
+    ]
+  },
+  {
+    "id": 28,
+    "label": "V-tableR1: Process-Supervised Multimodal Table Reasoning with Critic-Guided Policy Optimization",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_f0931d8aef388159"
+    ]
+  },
+  {
+    "id": 29,
+    "label": "Thinking Without Words: Efficient Latent Reasoning with Abstract Chain-of-Thought",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_36abd5d0346c685b"
+    ]
+  },
+  {
+    "id": 30,
+    "label": "Exploration-Driven Optimization for Test-Time Large Language Model Reasoning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6106067f6d44be86"
+    ]
+  },
+  {
+    "id": 31,
+    "label": "LoopUS: Recasting Pretrained LLMs into Looped Latent Refinement Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_69a411aa004d62c7"
+    ]
+  },
+  {
+    "id": 32,
+    "label": "Selective Latent Thinking: Adaptive Compression of LLM Reasoning Chains",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3a7859fb084672ab"
+    ]
+  },
+  {
+    "id": 33,
+    "label": "Stabilizing Recurrent Dynamics for Test-Time Scalable Latent Reasoning in Looped Language Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_1ca09a0404481606"
+    ]
+  },
+  {
+    "id": 34,
+    "label": "Unlocking the Working Memory of Large Language Models for Latent Reasoning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_ac130bdaf228dca8"
+    ]
+  },
+  {
+    "id": 35,
+    "label": "Geometric Latent Reasoning Induces Shorter Generations in LLMs",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_bfe64c188d82146b"
+    ]
+  },
+  {
+    "id": 36,
+    "label": "Latent Reasoning with Normalizing Flows",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_0a60d2cd6cf92e9c"
+    ]
+  },
+  {
+    "id": 37,
+    "label": "DyCon: Dynamic Reasoning Control via Evolving Difficulty Modeling",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_4ee59eba9e0468e3"
+    ]
+  },
+  {
+    "id": 38,
+    "label": "Action Pretraining Robot Manipulation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_bd192865b3f4f4ad"
+    ]
+  },
+  {
+    "id": 39,
+    "label": "ActProbe Failure Detection",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a9b50f74410eca6f"
+    ]
+  },
+  {
+    "id": 40,
+    "label": "Adaptive Counterfactual VLA",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b2d2d20347051332"
+    ]
+  },
+  {
+    "id": 41,
+    "label": "AHA WAM Context Routing",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_abdad0de376fbf78"
+    ]
+  },
+  {
+    "id": 42,
+    "label": "Coming Drone War Inflection",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e632bf7faba9e610"
+    ]
+  },
+  {
+    "id": 43,
+    "label": "Completion Vs Optimality Policy",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a62b6f7795410cb2"
+    ]
+  },
+  {
+    "id": 44,
+    "label": "Boston Dynamics Google Deepmind",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_9360673bc897905b"
+    ]
+  },
+  {
+    "id": 45,
+    "label": "Minimax M2 Series Mini",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e4750b0df8976492"
+    ]
+  },
+  {
+    "id": 46,
+    "label": "What Clickup S Mass",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_573657dae8d82587"
+    ]
+  },
+  {
+    "id": 47,
+    "label": "Feedback Plan Decisions Self",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3bfbceace96eab63"
+    ]
+  },
+  {
+    "id": 48,
+    "label": "End Foundation Model Era",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_573ebe4c8d81970f"
+    ]
+  },
+  {
+    "id": 49,
+    "label": "Agentic AI Explained MIT",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_43ee46b83f94aace"
+    ]
+  },
+  {
+    "id": 50,
+    "label": "TRACEABLE EXPLAINABLE AI LINEAGE",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3100411282448ca5"
+    ]
+  },
+  {
+    "id": 51,
+    "label": "Unitymas O General RL",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_60824370b1efc2fe"
+    ]
+  },
+  {
+    "id": 52,
+    "label": "This Roboticist Turned Teacher",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_ff39641319032cda"
+    ]
+  },
+  {
+    "id": 53,
+    "label": "Video Friday Digit Learns",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c0cca1cc7df523ca"
+    ]
+  },
+  {
+    "id": 54,
+    "label": "Authenticating AI Agents World",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e2cadc14a2d7900b"
+    ]
+  },
+  {
+    "id": 55,
+    "label": "NVIDIA Global Robotics Leaders",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3f6414da60339437"
+    ]
+  },
+  {
+    "id": 56,
+    "label": "Attention-Guided Safety Filter",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_933203e9fad0881f"
+    ]
+  },
+  {
+    "id": 57,
+    "label": "AVI-Bench Omni-MLLMs",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_bbd4da3081288acb"
+    ]
+  },
+  {
+    "id": 58,
+    "label": "Beyond VLA World Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_f17da966f7173e87"
+    ]
+  },
+  {
+    "id": 59,
+    "label": "BLUE Driving VLA",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8b281649ba6fb850"
+    ]
+  },
+  {
+    "id": 60,
+    "label": "C3ache Chunk Cache",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_245a3a9c692e1108"
+    ]
+  },
+  {
+    "id": 61,
+    "label": "CapRL++ Verifiable Rewards",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_275b50774b06a5d5"
+    ]
+  },
+  {
+    "id": 62,
+    "label": "CLASP Skill Composition",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_5beed2c020e7ac39"
+    ]
+  },
+  {
+    "id": 63,
+    "label": "Claw-R1 Middleware",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_ce0088d2b290d677"
+    ]
+  },
+  {
+    "id": 64,
+    "label": "Closed-Loop Reading Heuristics",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_7ce972d194003b70"
+    ]
+  },
+  {
+    "id": 65,
+    "label": "Clover Value Ranking",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_802e31e38af27bf1"
+    ]
+  },
+  {
+    "id": 66,
+    "label": "ComplexConstraints Rubrics",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8864440e900e9e1b"
+    ]
+  },
+  {
+    "id": 67,
+    "label": "Cosmos 3 World Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c319bef21851e3d7"
+    ]
+  },
+  {
+    "id": 68,
+    "label": "Counterfactual Trajectory Flows",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b26649e02d8f54b6"
+    ]
+  },
+  {
+    "id": 69,
+    "label": "Crossing Intention VLM",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a01c373efa2ff9d2"
+    ]
+  },
+  {
+    "id": 70,
+    "label": "CT-VAM Vision-Action Model",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_83c8ece476c8eb4b"
+    ]
+  },
+  {
+    "id": 71,
+    "label": "Curriculum Superbike Racing RL",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6442eb6038b20e72"
+    ]
+  },
+  {
+    "id": 72,
+    "label": "Deep Koopman Control",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3d81f0d27fe78b99"
+    ]
+  },
+  {
+    "id": 73,
+    "label": "DexPIE Policy Improvement",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b4d162051333053c"
+    ]
+  },
+  {
+    "id": 74,
+    "label": "Diffusion Behavior Discovery",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a43428235d6e502f"
+    ]
+  },
+  {
+    "id": 75,
+    "label": "Diffusion Transformer AV World-Action",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b88864f28a9e63ef"
+    ]
+  },
+  {
+    "id": 76,
+    "label": "Diversified Experience Scaling",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c5523b030c290731"
+    ]
+  },
+  {
+    "id": 77,
+    "label": "Dream Rich Robot Manipulation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_73f98f1f42d7d9b1"
+    ]
+  },
+  {
+    "id": 78,
+    "label": "DriveReward Vision-Language Reward",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_4a32fe0b41529890"
+    ]
+  },
+  {
+    "id": 79,
+    "label": "Dynamic VLM Preferences",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_f22dc80c24f140fc"
+    ]
+  },
+  {
+    "id": 80,
+    "label": "EA-WM Manipulation Grounding",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3e61ae44af98f045"
+    ]
+  },
+  {
+    "id": 81,
+    "label": "Echo-Memory Action Worlds",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6229d36035832810"
+    ]
+  },
+  {
+    "id": 82,
+    "label": "EgoEngine Dexterous Demos",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_34fba0e341817466"
+    ]
+  },
+  {
+    "id": 83,
+    "label": "EgoPriMo Motion Control",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_310bd169c2c82197"
+    ]
+  },
+  {
+    "id": 84,
+    "label": "Embodied Trajectory-Coupled VLAs",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_227ba3930b0926c2"
+    ]
+  },
+  {
+    "id": 85,
+    "label": "EmbodiSteer Joint Guidance",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_582a4c0fda31e43a"
+    ]
+  },
+  {
+    "id": 86,
+    "label": "End Using Reinforcement Learning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_f25a00c036f8a11c"
+    ]
+  },
+  {
+    "id": 87,
+    "label": "FDE Role Shift",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6482a55afef25a48"
+    ]
+  },
+  {
+    "id": 88,
+    "label": "FiberTune Visual Residuals",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_991d0a02abafdb8d"
+    ]
+  },
+  {
+    "id": 89,
+    "label": "Flow Reversal Steering",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_f6c9a19c5320db0c"
+    ]
+  },
+  {
+    "id": 90,
+    "label": "Foresight Navigation Clue Reasoning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6148e256db679616"
+    ]
+  },
+  {
+    "id": 91,
+    "label": "Functional Synthesis Embodied Agents",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_10d8b112fa493755"
+    ]
+  },
+  {
+    "id": 92,
+    "label": "G-MAPP Reactive Motion",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a22eaffa3fc5c246"
+    ]
+  },
+  {
+    "id": 93,
+    "label": "GEAR-VLA Geometry Actions",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_33f38ab39b21e8dc"
+    ]
+  },
+  {
+    "id": 94,
+    "label": "GenHOI Contact Imitation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_7c073165a422b944"
+    ]
+  },
+  {
+    "id": 95,
+    "label": "Goal-Set Hindsight Relabeling",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_784da9a243c132fe"
+    ]
+  },
+  {
+    "id": 96,
+    "label": "GUITrans2Act Behaviors",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_4cdbb88c57c6b023"
+    ]
+  },
+  {
+    "id": 97,
+    "label": "Human-in-the-Loop Behavior Cloning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_1b7ad2e27f6a111e"
+    ]
+  },
+  {
+    "id": 98,
+    "label": "iMaC Motion Contact Images",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_84aa330238a0062e"
+    ]
+  },
+  {
+    "id": 99,
+    "label": "Micron vs. Sandisk: Which Memory Stock Is the Better Buy Right Now? - The Motley Fool",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_f26fea3eae553cc7"
+    ]
+  },
+  {
+    "id": 100,
+    "label": "IntentNav Spatial Object Nav",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_bbb3faa71e7a4e18"
+    ]
+  },
+  {
+    "id": 101,
+    "label": "IR-SIM Skill-Native Simulator",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c24a8b3919074f2a"
+    ]
+  },
+  {
+    "id": 102,
+    "label": "Iterative Visual Self-Correction",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3fa310f127550d26"
+    ]
+  },
+  {
+    "id": 103,
+    "label": "LabVLA Lab Grounding",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_bf9d755186c50a09"
+    ]
+  },
+  {
+    "id": 104,
+    "label": "Latent Based Robotic Manipulation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_40c1470c1d303225"
+    ]
+  },
+  {
+    "id": 105,
+    "label": "Latent Video World Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_7ac22d1289c238ac"
+    ]
+  },
+  {
+    "id": 106,
+    "label": "Light-WAM State Fusion",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b35b2c2f0b84bb72"
+    ]
+  },
+  {
+    "id": 107,
+    "label": "LTLf Constraint Injection",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_30810ab554b9066c"
+    ]
+  },
+  {
+    "id": 108,
+    "label": "Manual Source",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3006d74fe52e456c"
+    ]
+  },
+  {
+    "id": 109,
+    "label": "MaskWAM Prompting",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_19fba90cee7ea680"
+    ]
+  },
+  {
+    "id": 110,
+    "label": "MemoryVLA++ Temporal Memory",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_05f549c8f67326b7"
+    ]
+  },
+  {
+    "id": 111,
+    "label": "Modular Serving Multimodal Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d14d2b8eb2ae328d"
+    ]
+  },
+  {
+    "id": 112,
+    "label": "MotionVLA Geometric Motion",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_01984e3f917817fa"
+    ]
+  },
+  {
+    "id": 113,
+    "label": "MotionWAM World Action Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_34908c63fdf876cf"
+    ]
+  },
+  {
+    "id": 114,
+    "label": "Mu0 Trace World Model",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_7c06779471e32d42"
+    ]
+  },
+  {
+    "id": 115,
+    "label": "NavWAM Goal Navigation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d576ce220585ed6d"
+    ]
+  },
+  {
+    "id": 116,
+    "label": "OASIS Humanoid Loco-Manipulation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3014b44b5952a4b1"
+    ]
+  },
+  {
+    "id": 117,
+    "label": "Omega EVA",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_15df4e6d39c14018"
+    ]
+  },
+  {
+    "id": 118,
+    "label": "OmniDirector Camera Cloning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_4f6b45e4c22b0134"
+    ]
+  },
+  {
+    "id": 119,
+    "label": "OmniGameArena UE5 Benchmark",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_cfbf7bc7f0f6d960"
+    ]
+  },
+  {
+    "id": 120,
+    "label": "Perceptive Motion Priors",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_5606dc18859ea9b4"
+    ]
+  },
+  {
+    "id": 121,
+    "label": "PersonaDrive VLA Agents",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a48cb41c24e5e788"
+    ]
+  },
+  {
+    "id": 122,
+    "label": "Pre-Imagined Milestone Recovery",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6390ed89cf93a09d"
+    ]
+  },
+  {
+    "id": 123,
+    "label": "Prediction-Over-Reconstruction Latents",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6dfb148e7b9d9487"
+    ]
+  },
+  {
+    "id": 124,
+    "label": "Preference Flow Navigation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e18877b574ca232e"
+    ]
+  },
+  {
+    "id": 125,
+    "label": "ProbeAct Failure Recovery",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3cc18d08f1e35b69"
+    ]
+  },
+  {
+    "id": 126,
+    "label": "Real-Time Autoregressive Policies",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_7332fbd614035acd"
+    ]
+  },
+  {
+    "id": 127,
+    "label": "ReCoVLA Reward Compilation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_594b2c868e2b2bd7"
+    ]
+  },
+  {
+    "id": 128,
+    "label": "ReGIL Single-Demo Imitation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_5778d8831c3e8e05"
+    ]
+  },
+  {
+    "id": 129,
+    "label": "RepWAM Action Tokenizers",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8cc296a61f1f03fd"
+    ]
+  },
+  {
+    "id": 130,
+    "label": "Reward-State Alignment",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_28bf805a6a57d230"
+    ]
+  },
+  {
+    "id": 131,
+    "label": "SERF Feature Map",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_7278a3da685a3e1c"
+    ]
+  },
+  {
+    "id": 132,
+    "label": "SIMPLE Loco-Manipulation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_655b3de383111ab4"
+    ]
+  },
+  {
+    "id": 133,
+    "label": "Skill Grounding Refactoring",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6c6b43895c84b2f7"
+    ]
+  },
+  {
+    "id": 134,
+    "label": "SO-101 Recovery Analysis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_0d05edaf448acb6e"
+    ]
+  },
+  {
+    "id": 135,
+    "label": "SpaceVLN Spatial Memory Reasoning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_596195eaa243b679"
+    ]
+  },
+  {
+    "id": 136,
+    "label": "SPARC Spatial Annotations",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_5384d724fbfc99e5"
+    ]
+  },
+  {
+    "id": 137,
+    "label": "SpatialWorld Reasoning Benchmark",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_91b7e00eb7bb746c"
+    ]
+  },
+  {
+    "id": 138,
+    "label": "Structured Driving Retrieval",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b24121739db83236"
+    ]
+  },
+  {
+    "id": 139,
+    "label": "SynthICL Synthetic Imitation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_5667ab03afb13036"
+    ]
+  },
+  {
+    "id": 140,
+    "label": "T2-GRPO Caregiver Agents",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_33a94100f563cfa2"
+    ]
+  },
+  {
+    "id": 141,
+    "label": "Temporal Block Diffusion VLA",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_53db133bb64ab4ae"
+    ]
+  },
+  {
+    "id": 142,
+    "label": "TORL-VLA Tactile RL",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_5a4d5b8e30ec4865"
+    ]
+  },
+  {
+    "id": 143,
+    "label": "Unifying Stage Robotic Tasks",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_ac6a200b99e09220"
+    ]
+  },
+  {
+    "id": 144,
+    "label": "Vessel Trajectory LLM Forecasting",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_305a61a47a84302a"
+    ]
+  },
+  {
+    "id": 145,
+    "label": "Video LLM Interventions",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_835fce52b0780693"
+    ]
+  },
+  {
+    "id": 146,
+    "label": "Video2Sim2Real Dexterous Skills",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_451384d6fa05df44"
+    ]
+  },
+  {
+    "id": 147,
+    "label": "VideoMAE-v2 Accident Anticipation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_25c064788f5bce16"
+    ]
+  },
+  {
+    "id": 148,
+    "label": "VideoMDM 2D Supervision",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a21e5b1edef66d47"
+    ]
+  },
+  {
+    "id": 149,
+    "label": "View-Level Evidence ID",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_35e82894a6f1df9b"
+    ]
+  },
+  {
+    "id": 150,
+    "label": "VLA.cpp Runtime",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_f87afce8de4a6dfe"
+    ]
+  },
+  {
+    "id": 151,
+    "label": "\u03bcVLA Recurrent Memory",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_9124c085afe76bd9"
+    ]
+  },
+  {
+    "id": 152,
+    "label": "VLA Redirection Attacks",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_4c790831e6d4558a"
+    ]
+  },
+  {
+    "id": 153,
+    "label": "VLADriveBench CoT-Action",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_f4d0df77e1dd5a46"
+    ]
+  },
+  {
+    "id": 154,
+    "label": "VoLo Orchestrator",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_f0bef79090e1730e"
+    ]
+  },
+  {
+    "id": 155,
+    "label": "WEAVER World Model",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_63efb9327ae4d342"
+    ]
+  },
+  {
+    "id": 156,
+    "label": "Wild Streaming Video",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b52739993fd885c6"
+    ]
+  },
+  {
+    "id": 157,
+    "label": "World-Action Pilot",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_138fa0244007f3d4"
+    ]
+  },
+  {
+    "id": 158,
+    "label": "World Model Self-Distillation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_9a73326e25d8bf39"
+    ]
+  },
+  {
+    "id": 159,
+    "label": "World Models Physical AI",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e50438317195ff6e"
+    ]
+  },
+  {
+    "id": 160,
+    "label": "2025 EIC France Workshop",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_383a0565093644e4"
+    ]
+  },
+  {
+    "id": 161,
+    "label": "A2DEPT Program Trees",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_7a40379f1f3d2b2f"
+    ]
+  },
+  {
+    "id": 162,
+    "label": "Abstract Interpretation Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_f8b8edbe12ab44fb"
+    ]
+  },
+  {
+    "id": 163,
+    "label": "Actor-Parametric Schema Co-Evolution",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_96b4f17318095de2"
+    ]
+  },
+  {
+    "id": 164,
+    "label": "AdaptDiff Identity Guidance",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a12eab2d064a0439"
+    ]
+  },
+  {
+    "id": 165,
+    "label": "Adaptive Photonic Switching",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_107dcad45b24a3dc"
+    ]
+  },
+  {
+    "id": 166,
+    "label": "ADRD Bench",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_4d36306d93d50008"
+    ]
+  },
+  {
+    "id": 167,
+    "label": "Adversarial CBF Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c09ef6a48fada495"
+    ]
+  },
+  {
+    "id": 168,
+    "label": "Adversarial Collaboration Theory Building",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a471bfb450ddc992"
+    ]
+  },
+  {
+    "id": 169,
+    "label": "Agent Factories HLS",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_21f6cdf54eeb6860"
+    ]
+  },
+  {
+    "id": 170,
+    "label": "AgentFolio Registry",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_50080e8308292208"
+    ]
+  },
+  {
+    "id": 171,
+    "label": "Agentic Coding Verifier",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_0953578be87f49ac"
+    ]
+  },
+  {
+    "id": 172,
+    "label": "Agentic Epidemiology",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6c3cd7b283942b04"
+    ]
+  },
+  {
+    "id": 173,
+    "label": "AI Codebase Maturity Model",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_bcf239ece8ff0d53"
+    ]
+  },
+  {
+    "id": 174,
+    "label": "AIReSim Cluster Reliability",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_0227da234c1ce374"
+    ]
+  },
+  {
+    "id": 175,
+    "label": "Analog Multi-Antenna Transmitter",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a20f6b095e69701a"
+    ]
+  },
+  {
+    "id": 176,
+    "label": "AnOnMuSk Agent",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6240f9a95c4f5b13"
+    ]
+  },
+  {
+    "id": 177,
+    "label": "ARC Abstraction Atlas",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_0606caed04032acb"
+    ]
+  },
+  {
+    "id": 178,
+    "label": "ARC Autonomous Payments",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_830e7fc90e20d4dc"
+    ]
+  },
+  {
+    "id": 179,
+    "label": "ARC Prize",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_f6562fe25ca92243"
+    ]
+  },
+  {
+    "id": 180,
+    "label": "ASP Formula Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_9f2504e5ae16855e"
+    ]
+  },
+  {
+    "id": 181,
+    "label": "Automated Programming Feedback",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8f85d9af58573ce3"
+    ]
+  },
+  {
+    "id": 182,
+    "label": "Autonomous Factor Investing",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_4cdc7b553ce0bf21"
+    ]
+  },
+  {
+    "id": 183,
+    "label": "Autopoiesis Serving Paradigm",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d9eb222115dbf755"
+    ]
+  },
+  {
+    "id": 184,
+    "label": "AutORAN xApp Development",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_48d26b7fde060d70"
+    ]
+  },
+  {
+    "id": 185,
+    "label": "Autoregressive Synthesis System",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c67e5be791223982"
+    ]
+  },
+  {
+    "id": 186,
+    "label": "B-Rep CAD Grounding",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3d5a74163c918c64"
+    ]
+  },
+  {
+    "id": 187,
+    "label": "Backtest Implementation Risk",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_0f1cb81797e5e1cd"
+    ]
+  },
+  {
+    "id": 188,
+    "label": "Bioinspired123D Modeling",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e12f2ff37fee05ca"
+    ]
+  },
+  {
+    "id": 189,
+    "label": "CaP-X Robot Manipulation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_1a322604eb481b24"
+    ]
+  },
+  {
+    "id": 190,
+    "label": "Carbon-Ammonia Incentive Mechanism",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_52591b4d6aff5f8a"
+    ]
+  },
+  {
+    "id": 191,
+    "label": "ChartVerse Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3b1cd10b500cbe03"
+    ]
+  },
+  {
+    "id": 192,
+    "label": "Chirality Memory Nanotubes",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_0ba4e317344882cc"
+    ]
+  },
+  {
+    "id": 193,
+    "label": "Clarify-First CAD Agents",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_455db116d598bec6"
+    ]
+  },
+  {
+    "id": 194,
+    "label": "Clover RTL Repair",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_67013ffc909a31b2"
+    ]
+  },
+  {
+    "id": 195,
+    "label": "Code World Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_760ccb69789fcba4"
+    ]
+  },
+  {
+    "id": 196,
+    "label": "Coding Agent Drivers",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_0310ec18e636a1eb"
+    ]
+  },
+  {
+    "id": 197,
+    "label": "CODO Dataflow Compiler",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_ee9e7eec1c1fd558"
+    ]
+  },
+  {
+    "id": 198,
+    "label": "Cognitive Discovery Automation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3b6f164511ce810c"
+    ]
+  },
+  {
+    "id": 199,
+    "label": "Common Asset Interventions",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_ffe067e317fb4454"
+    ]
+  },
+  {
+    "id": 200,
+    "label": "Community Notes Effort Aversion",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3893885308e44b37"
+    ]
+  },
+  {
+    "id": 201,
+    "label": "Compiler-In-The-Loop Math",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e5bed3ada2ef13a5"
+    ]
+  },
+  {
+    "id": 202,
+    "label": "Constrained Convex Reachability",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d62214f56b6dc035"
+    ]
+  },
+  {
+    "id": 203,
+    "label": "Controllable Code Completion",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c6fd9dadda976c10"
+    ]
+  },
+  {
+    "id": 204,
+    "label": "Council Verifier Stack",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_06685393fe5a917d"
+    ]
+  },
+  {
+    "id": 205,
+    "label": "Counting LTL Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c5b44df270276e33"
+    ]
+  },
+  {
+    "id": 206,
+    "label": "CUDA Agent RL",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_76f5854986170181"
+    ]
+  },
+  {
+    "id": 207,
+    "label": "Dependent Type Unification",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_15788f6f92174f2e"
+    ]
+  },
+  {
+    "id": 208,
+    "label": "DESI Photo-z Calibration",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_4cb9efb9aa7f866d"
+    ]
+  },
+  {
+    "id": 209,
+    "label": "Differentiable SMIB Control",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_1a61df708bb46586"
+    ]
+  },
+  {
+    "id": 210,
+    "label": "Digital Twin Error Mitigation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_347afc3274a43669"
+    ]
+  },
+  {
+    "id": 211,
+    "label": "Dual Consistency Graphics Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_2b4a8d2efe4836d3"
+    ]
+  },
+  {
+    "id": 212,
+    "label": "E8 Octonionic Unification",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c19500d3f3a7eca5"
+    ]
+  },
+  {
+    "id": 213,
+    "label": "Echelon Trading Agents",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6c5e26acec8ff300"
+    ]
+  },
+  {
+    "id": 214,
+    "label": "Effort-Optimal Controller Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_7eb2d450194289a0"
+    ]
+  },
+  {
+    "id": 215,
+    "label": "Energy Planning Uncertainty",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_88cb10f820b3f930"
+    ]
+  },
+  {
+    "id": 216,
+    "label": "Ens-CGP Geometry",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_230ba60e8f9135c0"
+    ]
+  },
+  {
+    "id": 217,
+    "label": "EqSat Strategy Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_2863fa59bdea358f"
+    ]
+  },
+  {
+    "id": 218,
+    "label": "Error-Tolerant Quantum Discrimination",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8e95730cacc548fe"
+    ]
+  },
+  {
+    "id": 219,
+    "label": "ExecVerify Stepwise Rewards",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_1b7a525e65d2a218"
+    ]
+  },
+  {
+    "id": 220,
+    "label": "Experiment-As-Code Labs",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3de45752d1c7854f"
+    ]
+  },
+  {
+    "id": 221,
+    "label": "FactorMiner Alpha Discovery",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8bb4498754fc98d1"
+    ]
+  },
+  {
+    "id": 222,
+    "label": "Finite Evaluation Reward Hacking",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_64e77a15cde7d8e7"
+    ]
+  },
+  {
+    "id": 223,
+    "label": "FinVault Agent Safety",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_ee846d8f9c363f27"
+    ]
+  },
+  {
+    "id": 224,
+    "label": "First-Order Algorithm Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_aad4fa615f9e3c12"
+    ]
+  },
+  {
+    "id": 225,
+    "label": "Flowr Supply Chain",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_cd975164111f85bd"
+    ]
+  },
+  {
+    "id": 226,
+    "label": "Foundation World Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_91abbff51c11a2bc"
+    ]
+  },
+  {
+    "id": 227,
+    "label": "Free-Electron Light Programming",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_cb30e911034debc2"
+    ]
+  },
+  {
+    "id": 228,
+    "label": "Free-Market Algorithm",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_0d876f61fea6ce94"
+    ]
+  },
+  {
+    "id": 229,
+    "label": "Frontier AI Coordination Gap",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e7b7d82f32667898"
+    ]
+  },
+  {
+    "id": 230,
+    "label": "Functional Programming LLMs",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_0bc74628475cf543"
+    ]
+  },
+  {
+    "id": 231,
+    "label": "Game-Based CHW Training",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_7b2dee4230546c8a"
+    ]
+  },
+  {
+    "id": 232,
+    "label": "Gamified Robotics Guidelines",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_58a8714ed9efcf80"
+    ]
+  },
+  {
+    "id": 233,
+    "label": "Geo-Code Reverse Generation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_67ab853ba214b3e1"
+    ]
+  },
+  {
+    "id": 234,
+    "label": "GIFT Image-to-CAD",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8c56294b6fe98601"
+    ]
+  },
+  {
+    "id": 235,
+    "label": "Google News Harvesting",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_45ca24b6ad3aa3cf"
+    ]
+  },
+  {
+    "id": 236,
+    "label": "GPU-SLS MPC",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_74d5b4ba6363994d"
+    ]
+  },
+  {
+    "id": 237,
+    "label": "Gradient Descent Circuit Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6a0bb76863742aad"
+    ]
+  },
+  {
+    "id": 238,
+    "label": "Graph Measure Barycenters",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_f9498ad6be110092"
+    ]
+  },
+  {
+    "id": 239,
+    "label": "GULP NGC 4449",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_cabdc0650bfc4932"
+    ]
+  },
+  {
+    "id": 240,
+    "label": "Haskell Evariste",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_915a53aeaaed0228"
+    ]
+  },
+  {
+    "id": 241,
+    "label": "HAVEN Testbench Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_f4e5fc75eba1c315"
+    ]
+  },
+  {
+    "id": 242,
+    "label": "Hierarchical Model Reduction",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_7d036c1d85fa561d"
+    ]
+  },
+  {
+    "id": 243,
+    "label": "Hierarchical Planning Abstractions",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_7536d3f7871eb4f1"
+    ]
+  },
+  {
+    "id": 244,
+    "label": "Hierarchical SVG Tokens",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_12bbfe7027f89e15"
+    ]
+  },
+  {
+    "id": 245,
+    "label": "High-Dimensional Threshold Logic",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_43636e06101bea43"
+    ]
+  },
+  {
+    "id": 246,
+    "label": "Higher Ed AI Adoption",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_fb6022ff4455bd46"
+    ]
+  },
+  {
+    "id": 247,
+    "label": "HintPilot Compiler Hints",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_fe2a3e6da7a3823e"
+    ]
+  },
+  {
+    "id": 248,
+    "label": "Hot Rolling Heuristic Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_adca70a3edda5dfb"
+    ]
+  },
+  {
+    "id": 249,
+    "label": "HyPulse Qubit-Oscillator Gates",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a5b83b4ed7ef0454"
+    ]
+  },
+  {
+    "id": 250,
+    "label": "Infrastructure Energy Investment",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_ba769ea2ba76d2da"
+    ]
+  },
+  {
+    "id": 251,
+    "label": "Infused Formal Reasoning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_93358956f23b1fe1"
+    ]
+  },
+  {
+    "id": 252,
+    "label": "Intelligence Optimizer",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_fd5dbb08addf377f"
+    ]
+  },
+  {
+    "id": 253,
+    "label": "Intent-Preserving Policy Completion",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3abc6b25be6f81cb"
+    ]
+  },
+  {
+    "id": 254,
+    "label": "InteractWeb Bench",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_71c36aaa33504101"
+    ]
+  },
+  {
+    "id": 255,
+    "label": "Invariant-Guided Verification",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_935a38d65e9317b5"
+    ]
+  },
+  {
+    "id": 256,
+    "label": "Ising Decomposition Algorithm",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_5ea36886687a172c"
+    ]
+  },
+  {
+    "id": 257,
+    "label": "IteRate Wi-Fi Rate Control",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d220255962d995ad"
+    ]
+  },
+  {
+    "id": 258,
+    "label": "Jarvis OS Layer",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_da0bd3c583e9eaa8"
+    ]
+  },
+  {
+    "id": 259,
+    "label": "JEWELS Condensation Trends",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3607bf90f6cdfa29"
+    ]
+  },
+  {
+    "id": 260,
+    "label": "KAPSO Synthesis Framework",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_2f40ef1af90f3112"
+    ]
+  },
+  {
+    "id": 261,
+    "label": "Kernel Safety Barriers",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6873fd3faeda66eb"
+    ]
+  },
+  {
+    "id": 262,
+    "label": "Koopman Bilinear Control",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_97abc64a9c1442e3"
+    ]
+  },
+  {
+    "id": 263,
+    "label": "Krasovskii Safety Control",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_89576ef0f6a86427"
+    ]
+  },
+  {
+    "id": 264,
+    "label": "Kunlun Scaling Laws",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_ba42c5540e3feb98"
+    ]
+  },
+  {
+    "id": 265,
+    "label": "Language to Silicon Bottleneck",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_145c976cab1f5471"
+    ]
+  },
+  {
+    "id": 266,
+    "label": "Learn2Fold Origami Planning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d248e0bbd8f789fb"
+    ]
+  },
+  {
+    "id": 267,
+    "label": "Linear-Algebraic Hypervisor",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a87ef73e247772e4"
+    ]
+  },
+  {
+    "id": 268,
+    "label": "Linear Decision Tree Policies",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6534bffe5d3903bb"
+    ]
+  },
+  {
+    "id": 269,
+    "label": "LLM Advice Collapse",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b3c25c0302a1dada"
+    ]
+  },
+  {
+    "id": 270,
+    "label": "LLM Knowledge Bases",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_148755ec3f0f38f8"
+    ]
+  },
+  {
+    "id": 271,
+    "label": "LLM Peephole Generalization",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c927758b45cbaee2"
+    ]
+  },
+  {
+    "id": 272,
+    "label": "LLM Policy Evolution",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_68b0463f0499de72"
+    ]
+  },
+  {
+    "id": 273,
+    "label": "LLM Program Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_596f3d7b1c8b88a2"
+    ]
+  },
+  {
+    "id": 274,
+    "label": "LLM Tool Compliance",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_49d34dfa6fab1ed3"
+    ]
+  },
+  {
+    "id": 275,
+    "label": "LMI-Net Projection Layers",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d97280284c9d7d76"
+    ]
+  },
+  {
+    "id": 276,
+    "label": "Manipulative Copy Trading Bots",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_5673b9a69919ebc2"
+    ]
+  },
+  {
+    "id": 277,
+    "label": "Mason Type-Name Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_39a2fe8952fd1d97"
+    ]
+  },
+  {
+    "id": 278,
+    "label": "MCP Code Execution",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_800d24f8c1c1b6a7"
+    ]
+  },
+  {
+    "id": 279,
+    "label": "Memory-Aware Function Specs",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_5dcf16731f25e1a0"
+    ]
+  },
+  {
+    "id": 280,
+    "label": "Merton Anticipative Noise",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_db3e3b6e0e490bc8"
+    ]
+  },
+  {
+    "id": 281,
+    "label": "MesonGS Hyperparameter Search",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_5e30bf240f9b8cfa"
+    ]
+  },
+  {
+    "id": 282,
+    "label": "MoE Serving Topologies",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_45b7a819880c1a20"
+    ]
+  },
+  {
+    "id": 283,
+    "label": "Money-Back Tontines",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_1f46cabb26a3c926"
+    ]
+  },
+  {
+    "id": 284,
+    "label": "Multi-Agent Path Planning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3620aba0663ea17b"
+    ]
+  },
+  {
+    "id": 285,
+    "label": "Multiple Choice Query Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_70332d6548b9ea53"
+    ]
+  },
+  {
+    "id": 286,
+    "label": "Muninn Local Memory",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c69c39db70688ade"
+    ]
+  },
+  {
+    "id": 287,
+    "label": "MuninnDB Memory Engine",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_4cbc1f6dafdfcbdb"
+    ]
+  },
+  {
+    "id": 288,
+    "label": "Negative Test Completeness",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_4c4163c8d3c78cbc"
+    ]
+  },
+  {
+    "id": 289,
+    "label": "Networked Safety Controller",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_407a69a60a23ab73"
+    ]
+  },
+  {
+    "id": 290,
+    "label": "Neurally Interpreted Languages",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_407c8b43a1c8045f"
+    ]
+  },
+  {
+    "id": 291,
+    "label": "NeuroProlog Cocktail Effect",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_1d970c10b4bab8b0"
+    ]
+  },
+  {
+    "id": 292,
+    "label": "Neurosymbolic Counterfactual Code",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_ec6e3a5bae9f7f0d"
+    ]
+  },
+  {
+    "id": 293,
+    "label": "Neurosymbolic SMT Reasoning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b7951d7df260ec49"
+    ]
+  },
+  {
+    "id": 294,
+    "label": "New Open Source Release",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_469ab75f9aa82c96"
+    ]
+  },
+  {
+    "id": 295,
+    "label": "Novel Neural Architectures",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_ae1be0e109f3c55a"
+    ]
+  },
+  {
+    "id": 296,
+    "label": "Occupation Measure Invariants",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_4dd383f6e3cb3127"
+    ]
+  },
+  {
+    "id": 297,
+    "label": "Odyssey Agent Runtime",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_63662cca061e0f12"
+    ]
+  },
+  {
+    "id": 298,
+    "label": "Ontology Data Management",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_632552fd9ec6c399"
+    ]
+  },
+  {
+    "id": 299,
+    "label": "Opponent Shaping Investing",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_f0ed758ce63f0cb4"
+    ]
+  },
+  {
+    "id": 300,
+    "label": "OptiML Kernel Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_2591982f7e4bfebd"
+    ]
+  },
+  {
+    "id": 301,
+    "label": "Organizational AI Learning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b1c90848f0ab43b4"
+    ]
+  },
+  {
+    "id": 302,
+    "label": "Pareto Portfolio Frontier",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_71757e3ae4c6841b"
+    ]
+  },
+  {
+    "id": 303,
+    "label": "Partial Observability Navigation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_448d68a2b20b766b"
+    ]
+  },
+  {
+    "id": 304,
+    "label": "Path-Complete Control",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_432583d9c9405811"
+    ]
+  },
+  {
+    "id": 305,
+    "label": "PDE Hybrid Methods",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c9653a1f2b7693b1"
+    ]
+  },
+  {
+    "id": 306,
+    "label": "PENELLOPE Elemental Abundances",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_1da09755ed16f2d8"
+    ]
+  },
+  {
+    "id": 307,
+    "label": "Phi-Former Interactions",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3c473a741aec1989"
+    ]
+  },
+  {
+    "id": 308,
+    "label": "PID vs Fuzzy Control",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_22e7932b0a8ee087"
+    ]
+  },
+  {
+    "id": 309,
+    "label": "PII Shield",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d8b580dbd54f1565"
+    ]
+  },
+  {
+    "id": 310,
+    "label": "PINN Portfolio Modeling",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6fb8b635778201c9"
+    ]
+  },
+  {
+    "id": 311,
+    "label": "PJB Retrieval Benchmark",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_28865d9eb8331133"
+    ]
+  },
+  {
+    "id": 312,
+    "label": "PLLM CAD Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_5e2d50b4f930461d"
+    ]
+  },
+  {
+    "id": 313,
+    "label": "Polyhedral Lyapunov MDPs",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6399f64f71dac7d4"
+    ]
+  },
+  {
+    "id": 314,
+    "label": "Portfolio Optimization Benchmark",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8a283a1518e4a49f"
+    ]
+  },
+  {
+    "id": 315,
+    "label": "Predicate Pushdown Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_1b43511bd02d64a4"
+    ]
+  },
+  {
+    "id": 316,
+    "label": "Presynthesis Abstract Semantics",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_cf2eee1d96546c26"
+    ]
+  },
+  {
+    "id": 317,
+    "label": "Probabilistic Monsoon Forecasts",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_43c5707da56e6797"
+    ]
+  },
+  {
+    "id": 318,
+    "label": "Probabilistic Program Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_720da7a5f301772f"
+    ]
+  },
+  {
+    "id": 319,
+    "label": "Program-Verified TabularMath",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_457be3180e0ef0aa"
+    ]
+  },
+  {
+    "id": 320,
+    "label": "Programmable Metasurface Clusters",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_703dcaeb4f45036c"
+    ]
+  },
+  {
+    "id": 321,
+    "label": "Quantum Droplet Formation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b37dbb06c9b04031"
+    ]
+  },
+  {
+    "id": 322,
+    "label": "Quantum Ground-State Discovery",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_60d81b759c9f8a11"
+    ]
+  },
+  {
+    "id": 323,
+    "label": "Quantum Memory DP Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_1230d93623584e58"
+    ]
+  },
+  {
+    "id": 324,
+    "label": "Reach-Avoid POMDP Control",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_abe19a9ac38ab515"
+    ]
+  },
+  {
+    "id": 325,
+    "label": "Recursive Sketch Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6ef89c6b8c8b62b2"
+    ]
+  },
+  {
+    "id": 326,
+    "label": "Reflector OS",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_bcdb70d6197b1192"
+    ]
+  },
+  {
+    "id": 327,
+    "label": "Reflexion Memory Agent",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c4ed4ee5b1eca214"
+    ]
+  },
+  {
+    "id": 328,
+    "label": "Relational HLS Logic",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_135e987160b4cc4d"
+    ]
+  },
+  {
+    "id": 329,
+    "label": "ReP2A Thermal Scheduling",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_7b57fddfba4bd24b"
+    ]
+  },
+  {
+    "id": 330,
+    "label": "Report NSF Workshop AI",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d565303875ed9724"
+    ]
+  },
+  {
+    "id": 331,
+    "label": "Research Guide",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_ab7d0201fc830ca5"
+    ]
+  },
+  {
+    "id": 332,
+    "label": "REST Steiner Tree",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_9433f8624ef325a4"
+    ]
+  },
+  {
+    "id": 333,
+    "label": "ReSyn Regex Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_be39ac3968f60fca"
+    ]
+  },
+  {
+    "id": 334,
+    "label": "Row-Constrained Strand Arrays",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_207d2a2c2a713526"
+    ]
+  },
+  {
+    "id": 335,
+    "label": "s2n Bignum Bench",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_34db2f5bc8ce832a"
+    ]
+  },
+  {
+    "id": 336,
+    "label": "SARS-CoV-2 Pseudoknot Binding",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_35ec9011dd7ddeda"
+    ]
+  },
+  {
+    "id": 337,
+    "label": "SCALER Reasoning Environment",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b68920c7b94b49bf"
+    ]
+  },
+  {
+    "id": 338,
+    "label": "Seed-Scaled Proof Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6ab1a901a67aff40"
+    ]
+  },
+  {
+    "id": 339,
+    "label": "Self-Evolved ABC",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_69366a562d2ca580"
+    ]
+  },
+  {
+    "id": 340,
+    "label": "SemPipes Semantic Operators",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_f02a9291d58bb203"
+    ]
+  },
+  {
+    "id": 341,
+    "label": "SEVerA Self-Evolving Agents",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6291056f4e748bb0"
+    ]
+  },
+  {
+    "id": 342,
+    "label": "Show HN AI Agent",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_95441bb2ac68a1b6"
+    ]
+  },
+  {
+    "id": 343,
+    "label": "SignalClaw Signal Control",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3ae8c638c305ff16"
+    ]
+  },
+  {
+    "id": 344,
+    "label": "Sinkhorn System Level Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_91ad923ce6e1fa40"
+    ]
+  },
+  {
+    "id": 345,
+    "label": "Society 5.0 Augmentation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_483bbcc5561600e5"
+    ]
+  },
+  {
+    "id": 346,
+    "label": "Solution Nanoparticle Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8e14e7c884648387"
+    ]
+  },
+  {
+    "id": 347,
+    "label": "SPARC Unit Test Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c1df516cf184bd9d"
+    ]
+  },
+  {
+    "id": 348,
+    "label": "Spatial Regret Control Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6236919077f6a623"
+    ]
+  },
+  {
+    "id": 349,
+    "label": "SpecSyn Specification Refinement",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3652b11d6fd98c17"
+    ]
+  },
+  {
+    "id": 350,
+    "label": "Spectral Compression Degradation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_37c204d0c327bdfd"
+    ]
+  },
+  {
+    "id": 351,
+    "label": "StabilizerBench QEC",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e1b9f2b82da98810"
+    ]
+  },
+  {
+    "id": 352,
+    "label": "STL Penalty Planning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_20bf3b25c18e4475"
+    ]
+  },
+  {
+    "id": 353,
+    "label": "STL Reachability Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c24fe36f9ba9c9d7"
+    ]
+  },
+  {
+    "id": 354,
+    "label": "Stochastic Barrier Certificates",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d5b23a213a264480"
+    ]
+  },
+  {
+    "id": 355,
+    "label": "Stochastic Safety Control Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_9466b2dbba5b4676"
+    ]
+  },
+  {
+    "id": 356,
+    "label": "StochasticBarrier.jl Toolbox",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_90c21dc2ac2113c4"
+    ]
+  },
+  {
+    "id": 357,
+    "label": "Strategic AI Disclosure",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_9544e097fea20604"
+    ]
+  },
+  {
+    "id": 358,
+    "label": "Strategy Decay Risk",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_60255ad463185f20"
+    ]
+  },
+  {
+    "id": 359,
+    "label": "Structural EDA Verification",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_5366a3b64c5d8ac6"
+    ]
+  },
+  {
+    "id": 360,
+    "label": "SU(2) Matrix Model",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_33b3260e441981e7"
+    ]
+  },
+  {
+    "id": 361,
+    "label": "SuperInvesting AI Benchmark",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_53411160461ca07a"
+    ]
+  },
+  {
+    "id": 362,
+    "label": "Symbolic Synthesis Limits",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_313564a610cc0bb6"
+    ]
+  },
+  {
+    "id": 363,
+    "label": "Symmetry-Constrained Equation Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_4f31fb87d8998bbb"
+    ]
+  },
+  {
+    "id": 364,
+    "label": "Synthesis Boundaries",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_cbf204cd6f0ab77c"
+    ]
+  },
+  {
+    "id": 365,
+    "label": "TableNet Autonomous Tables",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_60dbf9b2d7ec2133"
+    ]
+  },
+  {
+    "id": 366,
+    "label": "Teacher AI Sensemaking",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8c7b41f19d49b9df"
+    ]
+  },
+  {
+    "id": 367,
+    "label": "Temporal Spec Mining",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_dcac2d91d70f325d"
+    ]
+  },
+  {
+    "id": 368,
+    "label": "Tested Library Contracts",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b88e01fcc2d85155"
+    ]
+  },
+  {
+    "id": 369,
+    "label": "TISSf Input Safety",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_349126588905d082"
+    ]
+  },
+  {
+    "id": 370,
+    "label": "TOI-260 B G395H Spectrum",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_99d3f626a8bdb4bb"
+    ]
+  },
+  {
+    "id": 371,
+    "label": "TopoLS Lattice Surgery",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_92fa8062f6ed460a"
+    ]
+  },
+  {
+    "id": 372,
+    "label": "ToxiShield Filter",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_475d809b0b59f149"
+    ]
+  },
+  {
+    "id": 373,
+    "label": "TP-AGB Spectra",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_cf3954c772f1a563"
+    ]
+  },
+  {
+    "id": 374,
+    "label": "Trace-Guided Test Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_9c81eeb15218d6d7"
+    ]
+  },
+  {
+    "id": 375,
+    "label": "Traceable Refinement Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_38946e2cc61d776f"
+    ]
+  },
+  {
+    "id": 376,
+    "label": "Trajectory Query Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d7104eee6d6eed7c"
+    ]
+  },
+  {
+    "id": 377,
+    "label": "Tree Automata Repair",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8770842c2a74f3d7"
+    ]
+  },
+  {
+    "id": 378,
+    "label": "Twitch Abstraction Learning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_edc81aa1c76e87ac"
+    ]
+  },
+  {
+    "id": 379,
+    "label": "Type-Based Non-Interference",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_82a2b68b4f8ab2bf"
+    ]
+  },
+  {
+    "id": 380,
+    "label": "Uncertain MDP Abstractions",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e94985ffb608e2e0"
+    ]
+  },
+  {
+    "id": 381,
+    "label": "Upper Scorpius Disk Survival",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d277f5c7a8a17788"
+    ]
+  },
+  {
+    "id": 382,
+    "label": "V-CAGE Context Verification",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_75aba9b67398f833"
+    ]
+  },
+  {
+    "id": 383,
+    "label": "Value-Driven Drafting Memory",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_842bdc2e2db9577a"
+    ]
+  },
+  {
+    "id": 384,
+    "label": "Vericoding Verifier",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_12484013cbdab867"
+    ]
+  },
+  {
+    "id": 385,
+    "label": "Verification Condition Proving",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_88b9de5d2c46a8eb"
+    ]
+  },
+  {
+    "id": 386,
+    "label": "Verified Transformer Programs",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8d3e91da3d70a7c8"
+    ]
+  },
+  {
+    "id": 387,
+    "label": "VIBEPASS Vibe Check",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3c8457a99a0a5603"
+    ]
+  },
+  {
+    "id": 388,
+    "label": "Vision-Language Neuro-Symbolic Imitation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_bfe23c6757802956"
+    ]
+  },
+  {
+    "id": 389,
+    "label": "VISION-SLS Control",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d051584e34cc5726"
+    ]
+  },
+  {
+    "id": 390,
+    "label": "Visual Set Synthesizer",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_ecfd50a81b6f7ed9"
+    ]
+  },
+  {
+    "id": 391,
+    "label": "Weaponized Computer Vision",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_549f873d85680e0c"
+    ]
+  },
+  {
+    "id": 392,
+    "label": "WorldDB Memory Engine",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_bbc76e2eb25d871a"
+    ]
+  },
+  {
+    "id": 393,
+    "label": "X-Coder Synthetic Tasks",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b6249745455d67b8"
+    ]
+  },
+  {
+    "id": 394,
+    "label": "Zero-to-CAD Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_7675fc49c80558d2"
+    ]
+  },
+  {
+    "id": 395,
+    "label": "2D Supervision for 3D Motion Generation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_eca0cc468674805c"
+    ]
+  },
+  {
+    "id": 396,
+    "label": "3D Interaction Traces",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c67523561fc45580"
+    ]
+  },
+  {
+    "id": 397,
+    "label": "Action-Conditioned State Evolution",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_9a4731266ac4a5c8"
+    ]
+  },
+  {
+    "id": 398,
+    "label": "Action-Fiber Preservation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d9b2e149fb653409"
+    ]
+  },
+  {
+    "id": 399,
+    "label": "Action-Space Monitoring",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_77bc62004dfbf00b"
+    ]
+  },
+  {
+    "id": 400,
+    "label": "AI as Labor",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c8d8e6915ccc3d45"
+    ]
+  },
+  {
+    "id": 401,
+    "label": "AI Business Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_4ccc3f7fe2fd7330"
+    ]
+  },
+  {
+    "id": 402,
+    "label": "Anchored Flow Matching",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_fa16a584c7d287ca"
+    ]
+  },
+  {
+    "id": 403,
+    "label": "Asynchronous Policy Execution",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_5baeac6692a6dadb"
+    ]
+  },
+  {
+    "id": 404,
+    "label": "Audio-Visual Intelligence",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_74213bc610d5ffd2"
+    ]
+  },
+  {
+    "id": 405,
+    "label": "Camera Grid Representation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_54ff8e6575d82441"
+    ]
+  },
+  {
+    "id": 406,
+    "label": "Candidate-Level Navigation Interfaces",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_180b6d50b8e191eb"
+    ]
+  },
+  {
+    "id": 407,
+    "label": "Chain-of-Thought Reasoning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_ecaed629c464b53f"
+    ]
+  },
+  {
+    "id": 408,
+    "label": "Stealthy Prompt Attacks That Appear to Preserve the Command While Changing the Outcome",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_61e2c7cd04513ea5"
+    ]
+  },
+  {
+    "id": 409,
+    "label": "Conservative Trajectory Refinement",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_01b732ae704a5eb8"
+    ]
+  },
+  {
+    "id": 410,
+    "label": "Contact-Aware Manipulation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_32fb3c59be682340"
+    ]
+  },
+  {
+    "id": 411,
+    "label": "Continuous Thought Modeling",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3ac34b6d4b5a858d"
+    ]
+  },
+  {
+    "id": 412,
+    "label": "Counterfactual Driving Data",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_ab2e2a7232f6e825"
+    ]
+  },
+  {
+    "id": 413,
+    "label": "Cross-Chunk Caching",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_07df24ab5230639c"
+    ]
+  },
+  {
+    "id": 414,
+    "label": "Cross-Embodiment Retargeting",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_154eb00063166b82"
+    ]
+  },
+  {
+    "id": 415,
+    "label": "Declarative Robot Scenarios",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_af80dc1d4772941d"
+    ]
+  },
+  {
+    "id": 416,
+    "label": "Demonstrator-Executor Distillation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_183083d4b4f1d584"
+    ]
+  },
+  {
+    "id": 417,
+    "label": "Deterministic Finite Automata",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_045447c9d89d635a"
+    ]
+  },
+  {
+    "id": 418,
+    "label": "Diffusion Policy Search and Repair",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_73f980fb097a3ce3"
+    ]
+  },
+  {
+    "id": 419,
+    "label": "Discrete Abstract Tokens",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_2a1f7a382e4b3c05"
+    ]
+  },
+  {
+    "id": 420,
+    "label": "Diversified Experience Training",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_0a3fbf066ded3bd6"
+    ]
+  },
+  {
+    "id": 421,
+    "label": "Dynamic Human Preferences",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_793f458d491e08b4"
+    ]
+  },
+  {
+    "id": 422,
+    "label": "Dynamic Reasoning Control",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_13dae156c302cc4e"
+    ]
+  },
+  {
+    "id": 423,
+    "label": "Embodied Trajectory-Coupled Data",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8633ac6132d60a88"
+    ]
+  },
+  {
+    "id": 424,
+    "label": "Environment-Grounded Rewards",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_2bf06563dacecc46"
+    ]
+  },
+  {
+    "id": 425,
+    "label": "Event-Aware World Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d60f5c039d6e2e40"
+    ]
+  },
+  {
+    "id": 426,
+    "label": "Evidence Source Identification",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8739da40e5482f59"
+    ]
+  },
+  {
+    "id": 427,
+    "label": "Failure and Recovery Analysis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3f3f207706411f30"
+    ]
+  },
+  {
+    "id": 428,
+    "label": "Forward-Deployed Engineer (FDE) Role",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_2cff16c74a8ccf31"
+    ]
+  },
+  {
+    "id": 429,
+    "label": "Flow-Matching World Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_0d46aa200fa8e611"
+    ]
+  },
+  {
+    "id": 430,
+    "label": "Frontier-Based Human-Intent Labeling",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c509138c4be109ff"
+    ]
+  },
+  {
+    "id": 431,
+    "label": "Frozen-Backbone Routing",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_5ef3fcc3655d67ae"
+    ]
+  },
+  {
+    "id": 432,
+    "label": "Functional Cache Grafting",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_fceb3ce98b7f5629"
+    ]
+  },
+  {
+    "id": 433,
+    "label": "Generated-Video Imitation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_ec9f481c95ac6d78"
+    ]
+  },
+  {
+    "id": 434,
+    "label": "Geometry-Adaptive Token Compression",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_597f1f2ad0aeec4b"
+    ]
+  },
+  {
+    "id": 435,
+    "label": "GPU-Accelerated Robot Planning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_2259e1bf4826eaab"
+    ]
+  },
+  {
+    "id": 436,
+    "label": "Guided Behavior Discovery",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6938fb0ed2af1b45"
+    ]
+  },
+  {
+    "id": 437,
+    "label": "Hardware-Efficient Robot Inference",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e4c03d33f83b2846"
+    ]
+  },
+  {
+    "id": 438,
+    "label": "Hierarchical Prompt Expansion",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_ca2b64b394458c5a"
+    ]
+  },
+  {
+    "id": 439,
+    "label": "Hindsight Relabelling",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_9b66a6ab67963aa1"
+    ]
+  },
+  {
+    "id": 440,
+    "label": "Human Preference Alignment",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c7f2df0048f80a5c"
+    ]
+  },
+  {
+    "id": 441,
+    "label": "Humanoid Robot Benchmarking",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b05f894283c05a38"
+    ]
+  },
+  {
+    "id": 442,
+    "label": "Image as Action Control",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_17e6a079eb0871d6"
+    ]
+  },
+  {
+    "id": 443,
+    "label": "Improvement Dynamics Evaluation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_43d8f516ba39772e"
+    ]
+  },
+  {
+    "id": 444,
+    "label": "In-Context Preferences",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_f89c9e5a64a09f3b"
+    ]
+  },
+  {
+    "id": 445,
+    "label": "Incremental Geometry Priors",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_517f5577195c8781"
+    ]
+  },
+  {
+    "id": 446,
+    "label": "Intention Decoupling",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_2d8fdab7ce4a0c86"
+    ]
+  },
+  {
+    "id": 447,
+    "label": "Interaction-Aware Benchmarking",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6f6e2fb778826cd5"
+    ]
+  },
+  {
+    "id": 448,
+    "label": "Intervention-Censored Credit Assignment",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_ffd77c4066d1607a"
+    ]
+  },
+  {
+    "id": 449,
+    "label": "Interventional Reasoning Evaluation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_305bbe717031930b"
+    ]
+  },
+  {
+    "id": 450,
+    "label": "Joint-Space Guidance",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_922b1db33f854edc"
+    ]
+  },
+  {
+    "id": 451,
+    "label": "Koopman Operators",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a7546116bf5a8dbd"
+    ]
+  },
+  {
+    "id": 452,
+    "label": "Laboratory Workflow Grounding",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_98b92e6b751a5845"
+    ]
+  },
+  {
+    "id": 453,
+    "label": "Latency-Bounded Decoding",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6ea8830e4d9046e0"
+    ]
+  },
+  {
+    "id": 454,
+    "label": "Latent Space Warping",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_340b64ee5031fa9b"
+    ]
+  },
+  {
+    "id": 455,
+    "label": "Latent Spatial Memory",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c8eaf110b8dca71c"
+    ]
+  },
+  {
+    "id": 456,
+    "label": "Learning Predictive Control",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b75a68d067915a6b"
+    ]
+  },
+  {
+    "id": 457,
+    "label": "LLM Judge Calibration",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_f05a18e404786b1d"
+    ]
+  },
+  {
+    "id": 458,
+    "label": "Linear Temporal Logic over Finite Traces",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_00a7688b499b840d"
+    ]
+  },
+  {
+    "id": 459,
+    "label": "Maker Education",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_006478db308e0e0d"
+    ]
+  },
+  {
+    "id": 460,
+    "label": "Masked Discrete Diffusion",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e79072093ad82b18"
+    ]
+  },
+  {
+    "id": 461,
+    "label": "Mentorship in Technical Learning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_cc434968c0bd4494"
+    ]
+  },
+  {
+    "id": 462,
+    "label": "Mistake-Correction Benchmarking",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a4d927f07495a46f"
+    ]
+  },
+  {
+    "id": 463,
+    "label": "Mixture-of-Transformers Architectures",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_11098276bd923674"
+    ]
+  },
+  {
+    "id": 464,
+    "label": "Motion Grounding",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_1c7c750d8ed40b5c"
+    ]
+  },
+  {
+    "id": 465,
+    "label": "Multi-View World Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_edea56d5a86d30c2"
+    ]
+  },
+  {
+    "id": 466,
+    "label": "Multimodal Benchmarking",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_9713c9017364b952"
+    ]
+  },
+  {
+    "id": 467,
+    "label": "Neuro-Symbolic AI",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6fd89f3a701c0e7d"
+    ]
+  },
+  {
+    "id": 468,
+    "label": "Object-Centric Skill Anchoring",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_de3014021573ed97"
+    ]
+  },
+  {
+    "id": 469,
+    "label": "Omnimodal World Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_28107fcc4a951a04"
+    ]
+  },
+  {
+    "id": 470,
+    "label": "Open-Weight Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_f32b5e4a9883f4bd"
+    ]
+  },
+  {
+    "id": 471,
+    "label": "Operation Semantics Prediction",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_26ebcd4cc870dead"
+    ]
+  },
+  {
+    "id": 472,
+    "label": "Optimality-Conditioned Policy Learning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_239b8ca3d2485e35"
+    ]
+  },
+  {
+    "id": 473,
+    "label": "Perception-Planning Coupling",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_eef6b1585ea35d56"
+    ]
+  },
+  {
+    "id": 474,
+    "label": "Perception Recalibration for Robot Control",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_2f3ab55d111278ec"
+    ]
+  },
+  {
+    "id": 475,
+    "label": "Physical Orchestration",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b0f9313c4805efce"
+    ]
+  },
+  {
+    "id": 476,
+    "label": "Portable Robot Inference Runtimes",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_bdb922c8e3ef3bad"
+    ]
+  },
+  {
+    "id": 477,
+    "label": "Post-Training for Robot Policies",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3279b376297266c1"
+    ]
+  },
+  {
+    "id": 478,
+    "label": "Probe-Filtered Representation Alignment",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c5799a5b80e69adc"
+    ]
+  },
+  {
+    "id": 479,
+    "label": "Procedural Reference Guidance",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_9bb4dc8f7abd7769"
+    ]
+  },
+  {
+    "id": 480,
+    "label": "Process-Supervised Reasoning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_34325496c2df9b7b"
+    ]
+  },
+  {
+    "id": 481,
+    "label": "Queryable Goals",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_15ad9c536d4c6b51"
+    ]
+  },
+  {
+    "id": 482,
+    "label": "Reactive Task Guidance",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8d6fa18aff006350"
+    ]
+  },
+  {
+    "id": 483,
+    "label": "Reasoning-Causality Gap",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_566af814b6187b29"
+    ]
+  },
+  {
+    "id": 484,
+    "label": "Recovery-Aware Evaluation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8a7e07a425f39005"
+    ]
+  },
+  {
+    "id": 485,
+    "label": "Recurrent Memory",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_213e6dfb1d03bcfe"
+    ]
+  },
+  {
+    "id": 486,
+    "label": "Recurrent Reasoning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_16453ed6999424de"
+    ]
+  },
+  {
+    "id": 487,
+    "label": "Refactoring-Centric Skill Grounding",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3a65ac14e1c42bb0"
+    ]
+  },
+  {
+    "id": 488,
+    "label": "Reliability Calibration",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e5e094d7ef2e03de"
+    ]
+  },
+  {
+    "id": 489,
+    "label": "Retrieval-Guided Learning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_bfd003e030f5cb50"
+    ]
+  },
+  {
+    "id": 490,
+    "label": "Robot-Body and Environment Mapping",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_beb34aa1246a4129"
+    ]
+  },
+  {
+    "id": 491,
+    "label": "Rubric-Based Evaluation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_2cc909f349fc30c9"
+    ]
+  },
+  {
+    "id": 492,
+    "label": "Runtime Safety Filters",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_f4458266b1253a8c"
+    ]
+  },
+  {
+    "id": 493,
+    "label": "Selective Language Activation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_325b4e69c82b614f"
+    ]
+  },
+  {
+    "id": 494,
+    "label": "Semantic Visual-Action Tokenization",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_57cbd17b501555c8"
+    ]
+  },
+  {
+    "id": 495,
+    "label": "Single-Demonstration Learning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d82b19a15ea5536e"
+    ]
+  },
+  {
+    "id": 496,
+    "label": "Skill Composition",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8f14ac579222a9c1"
+    ]
+  },
+  {
+    "id": 497,
+    "label": "Skill-Native Simulation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a00609a9e2779792"
+    ]
+  },
+  {
+    "id": 498,
+    "label": "Sovereign AI",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_4779efaad2ea93e8"
+    ]
+  },
+  {
+    "id": 499,
+    "label": "Spatial Cognitive Memory",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_0452228ecbea59cc"
+    ]
+  },
+  {
+    "id": 500,
+    "label": "Spatial-Visual Imitation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c7220a53faa05629"
+    ]
+  },
+  {
+    "id": 501,
+    "label": "Spatiotemporal Representation for Robot Control",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6ac7c72c9a1e2bba"
+    ]
+  },
+  {
+    "id": 502,
+    "label": "Staged VLM-to-VLA Bridging",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_f9ebdc68b6f0a42d"
+    ]
+  },
+  {
+    "id": 503,
+    "label": "Stagewise Closed-Loop Navigation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b464dcf9b9abafb7"
+    ]
+  },
+  {
+    "id": 504,
+    "label": "State-Fusion Action Decoding",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c7845cd3b421d48e"
+    ]
+  },
+  {
+    "id": 505,
+    "label": "Streaming Deployment Harness",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3839cbd2090f8f0a"
+    ]
+  },
+  {
+    "id": 506,
+    "label": "Streaming Video Understanding",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_43fe0657b29b28dc"
+    ]
+  },
+  {
+    "id": 507,
+    "label": "Style-Conditioned Agents",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_bf60ca445272bfef"
+    ]
+  },
+  {
+    "id": 508,
+    "label": "Synthetic Imitation Learning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_0ba9bb9858be8d8d"
+    ]
+  },
+  {
+    "id": 509,
+    "label": "Tactile Sensing in Robot Control",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_7e429056e4e02402"
+    ]
+  },
+  {
+    "id": 510,
+    "label": "Task-Guided Spatial Reasoning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_0359c642f5b74b2d"
+    ]
+  },
+  {
+    "id": 511,
+    "label": "Task-Parameterized Imitation Learning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_110c34b85c069ef6"
+    ]
+  },
+  {
+    "id": 512,
+    "label": "Task Specification Grounding",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_ddecd2fa7bcac748"
+    ]
+  },
+  {
+    "id": 513,
+    "label": "Teleoperated Robot Data Collection",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_68eeecbf87dde032"
+    ]
+  },
+  {
+    "id": 514,
+    "label": "Temporal Block Action Generation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_296be4cc9358312c"
+    ]
+  },
+  {
+    "id": 515,
+    "label": "Temporal Predictive Structure",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_332f2dfd8cd1957f"
+    ]
+  },
+  {
+    "id": 516,
+    "label": "Temporal Risk Estimation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_7914cbd93c629723"
+    ]
+  },
+  {
+    "id": 517,
+    "label": "Terrain-Conformal Reference Synthesis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d40672012ff6dc5c"
+    ]
+  },
+  {
+    "id": 518,
+    "label": "Trace-Extracted Supervision",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_f434370cd7eefcc9"
+    ]
+  },
+  {
+    "id": 519,
+    "label": "Attacks that steer outcomes over full closed-loop trajectories",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b7fe8fbb4226fec9"
+    ]
+  },
+  {
+    "id": 520,
+    "label": "Trajectory-Level Preference Supervision",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_9185dc08f4349740"
+    ]
+  },
+  {
+    "id": 521,
+    "label": "Turn-Level Credit Assignment",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3a7b3c6840c395e4"
+    ]
+  },
+  {
+    "id": 522,
+    "label": "Unstructured Behavior Autolabeling",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_052d86362b843c18"
+    ]
+  },
+  {
+    "id": 523,
+    "label": "Verifiable Rewards",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e377cc880299fd32"
+    ]
+  },
+  {
+    "id": 524,
+    "label": "Video Foundation Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_5b47aa0ad31181a0"
+    ]
+  },
+  {
+    "id": 525,
+    "label": "View-Level Visual Grounding",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3e30c1f5a3b1dedb"
+    ]
+  },
+  {
+    "id": 526,
+    "label": "Vision-Action History",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_857da981d276ce16"
+    ]
+  },
+  {
+    "id": 527,
+    "label": "Vision-Language Reward Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_cebe5666c6fa6c76"
+    ]
+  },
+  {
+    "id": 528,
+    "label": "Visual Self-Correction",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b7c2b67b8c9299e3"
+    ]
+  },
+  {
+    "id": 529,
+    "label": "Visuotactile Fusion",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_499b4b6d8fe5d79a"
+    ]
+  },
+  {
+    "id": 530,
+    "label": "VLM-Guided Task Autolabeling",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c8ba5d6a4d7d3f31"
+    ]
+  },
+  {
+    "id": 531,
+    "label": "Training Video Models from Coarse, Indirect, or Synthetic Supervision Signals",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_73bcd563b8edd2ca"
+    ]
+  },
+  {
+    "id": 532,
+    "label": "Working Memory in Language Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_acc3519d623e7334"
+    ]
+  },
+  {
+    "id": 533,
+    "label": "Evaluating Memory Consistency in Action World Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_55077096bb6ec600"
+    ]
+  },
+  {
+    "id": 534,
+    "label": "Operations Log",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8f6d6b5b89ab84b1"
+    ]
+  },
+  {
+    "id": 535,
+    "label": "HintMR: Eliciting Stronger Mathematical Reasoning in Small Language Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_584e97c13188fdec"
+    ]
+  },
+  {
+    "id": 536,
+    "label": "CoTEvol: Self-Evolving Chain-of-Thoughts for Data Synthesis in Mathematical Reasoning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_770546301b13cf2e"
+    ]
+  },
+  {
+    "id": 537,
+    "label": "OneVL: One-Step Latent Reasoning and Planning with Vision-Language Explanation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_1cb6c97b09049259"
+    ]
+  },
+  {
+    "id": 538,
+    "label": "Hybrid Latent Reasoning with Decoupled Policy Optimization",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6864138602cf8e09"
+    ]
+  },
+  {
+    "id": 539,
+    "label": "V-tableR1: Process-Supervised Multimodal Table Reasoning with Critic-Guided Policy Optimization",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_2d4fc0c18e72c3a2"
+    ]
+  },
+  {
+    "id": 540,
+    "label": "Thinking Without Words: Efficient Latent Reasoning with Abstract Chain-of-Thought",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_283569929306c00a"
+    ]
+  },
+  {
+    "id": 541,
+    "label": "Exploration-Driven Optimization for Test-Time Large Language Model Reasoning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_ea9c76baf7eae1ed"
+    ]
+  },
+  {
+    "id": 542,
+    "label": "LoopUS: Recasting Pretrained LLMs into Looped Latent Refinement Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b1f09bd85c2383fc"
+    ]
+  },
+  {
+    "id": 543,
+    "label": "Selective Latent Thinking: Adaptive Compression of LLM Reasoning Chains",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_bd56a5afc72add50"
+    ]
+  },
+  {
+    "id": 544,
+    "label": "Stabilizing Recurrent Dynamics for Test-Time Scalable Latent Reasoning in Looped Language Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3dfe5af441295e0a"
+    ]
+  },
+  {
+    "id": 545,
+    "label": "Unlocking the Working Memory of Large Language Models for Latent Reasoning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c4831b1e16370b54"
+    ]
+  },
+  {
+    "id": 546,
+    "label": "Geometric Latent Reasoning Induces Shorter Generations in LLMs",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e3f7f34a19516894"
+    ]
+  },
+  {
+    "id": 547,
+    "label": "Latent Reasoning with Normalizing Flows",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c6e863ae74a6b39f"
+    ]
+  },
+  {
+    "id": 548,
+    "label": "DyCon: Dynamic Reasoning Control via Evolving Difficulty Modeling",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8c3a0072655c3536"
+    ]
+  },
+  {
+    "id": 549,
+    "label": "Action Pretraining Robot Manipulation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b24e940e879b9e46"
+    ]
+  },
+  {
+    "id": 550,
+    "label": "ActProbe Failure Detection",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_081b20ef4d9feacd"
+    ]
+  },
+  {
+    "id": 551,
+    "label": "Adaptive Counterfactual VLA",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_1a58f7514a4daf63"
+    ]
+  },
+  {
+    "id": 552,
+    "label": "AHA WAM Context Routing",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_aafcdc7b8c4885b7"
+    ]
+  },
+  {
+    "id": 553,
+    "label": "Coming Drone War Inflection",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a5d2ef54a3e7690b"
+    ]
+  },
+  {
+    "id": 554,
+    "label": "Completion Vs Optimality Policy",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_cf3752cf785a8e99"
+    ]
+  },
+  {
+    "id": 555,
+    "label": "Boston Dynamics Google Deepmind",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e504b3bd4d624c84"
+    ]
+  },
+  {
+    "id": 556,
+    "label": "Minimax M2 Series Mini",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_0e8b1b056102125a"
+    ]
+  },
+  {
+    "id": 557,
+    "label": "What Clickup S Mass",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_16764a099578d34e"
+    ]
+  },
+  {
+    "id": 558,
+    "label": "Feedback Plan Decisions Self",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_096446009219d10f"
+    ]
+  },
+  {
+    "id": 559,
+    "label": "End Foundation Model Era",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_716a3ace1717741a"
+    ]
+  },
+  {
+    "id": 560,
+    "label": "Agentic AI Explained MIT",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a9cb3b075258b07a"
+    ]
+  },
+  {
+    "id": 561,
+    "label": "TRACEABLE EXPLAINABLE AI LINEAGE",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_4b4e712da52e37e3"
+    ]
+  },
+  {
+    "id": 562,
+    "label": "Unitymas O General RL",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_08dfb559055cdb56"
+    ]
+  },
+  {
+    "id": 563,
+    "label": "This Roboticist Turned Teacher",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_50df307447ed3f33"
+    ]
+  },
+  {
+    "id": 564,
+    "label": "Video Friday Digit Learns",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b9fdcb0c680d508a"
+    ]
+  },
+  {
+    "id": 565,
+    "label": "Authenticating AI Agents World",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_386e1f1cb955246f"
+    ]
+  },
+  {
+    "id": 566,
+    "label": "NVIDIA Global Robotics Leaders",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c03e3356ea3af1cb"
+    ]
+  },
+  {
+    "id": 567,
+    "label": "Attention-Guided Safety Filter",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_5d431838066312ee"
+    ]
+  },
+  {
+    "id": 568,
+    "label": "AVI-Bench Omni-MLLMs",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_186375f19499b2ad"
+    ]
+  },
+  {
+    "id": 569,
+    "label": "Beyond VLA World Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_73f5e300e8e2fc3b"
+    ]
+  },
+  {
+    "id": 570,
+    "label": "BLUE Driving VLA",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_44598e315f7bf8a4"
+    ]
+  },
+  {
+    "id": 571,
+    "label": "C3ache Chunk Cache",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b9023c35e10fb3dc"
+    ]
+  },
+  {
+    "id": 572,
+    "label": "CapRL++ Verifiable Rewards",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d066a2ec768fd32c"
+    ]
+  },
+  {
+    "id": 573,
+    "label": "CLASP Skill Composition",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3ec602fa5b20bba5"
+    ]
+  },
+  {
+    "id": 574,
+    "label": "Claw-R1 Middleware",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_ac8aae37975fc09e"
+    ]
+  },
+  {
+    "id": 575,
+    "label": "Closed-Loop Reading Heuristics",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e17ae99fa6f20842"
+    ]
+  },
+  {
+    "id": 576,
+    "label": "Clover Value Ranking",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_96bb68bd706db105"
+    ]
+  },
+  {
+    "id": 577,
+    "label": "ComplexConstraints Rubrics",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_2d14a30e6f3d69a0"
+    ]
+  },
+  {
+    "id": 578,
+    "label": "Cosmos 3 World Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e00cd5ea6f4fb7f6"
+    ]
+  },
+  {
+    "id": 579,
+    "label": "Counterfactual Trajectory Flows",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8348e1e008faba05"
+    ]
+  },
+  {
+    "id": 580,
+    "label": "Crossing Intention VLM",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a7fc66ca0f7329ed"
+    ]
+  },
+  {
+    "id": 581,
+    "label": "CT-VAM Vision-Action Model",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b3fbed01a9c20942"
+    ]
+  },
+  {
+    "id": 582,
+    "label": "Curriculum Superbike Racing RL",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_1979c571476f31e9"
+    ]
+  },
+  {
+    "id": 583,
+    "label": "Deep Koopman Control",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_03d1cbbbdf0f9dd7"
+    ]
+  },
+  {
+    "id": 584,
+    "label": "DexPIE Policy Improvement",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_521892f217c4b964"
+    ]
+  },
+  {
+    "id": 585,
+    "label": "Diffusion Behavior Discovery",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_5e6d73089b525eb2"
+    ]
+  },
+  {
+    "id": 586,
+    "label": "Diffusion Transformer AV World-Action",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d2894ad04544b6dc"
+    ]
+  },
+  {
+    "id": 587,
+    "label": "Diversified Experience Scaling",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8b8e20326a5ce120"
+    ]
+  },
+  {
+    "id": 588,
+    "label": "Dream Rich Robot Manipulation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_9af9eeac1fce7f7a"
+    ]
+  },
+  {
+    "id": 589,
+    "label": "DriveReward Vision-Language Reward",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c7ae2441fc2bf37b"
+    ]
+  },
+  {
+    "id": 590,
+    "label": "Dynamic VLM Preferences",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_84dd055c1e29f760"
+    ]
+  },
+  {
+    "id": 591,
+    "label": "EA-WM Manipulation Grounding",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_43ec1857465692d9"
+    ]
+  },
+  {
+    "id": 592,
+    "label": "Echo-Memory Action Worlds",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_862a38dbd544e3e0"
+    ]
+  },
+  {
+    "id": 593,
+    "label": "EgoEngine Dexterous Demos",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e8be0bf5dfc29646"
+    ]
+  },
+  {
+    "id": 594,
+    "label": "EgoPriMo Motion Control",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_42a398cd051e2f10"
+    ]
+  },
+  {
+    "id": 595,
+    "label": "Embodied Trajectory-Coupled VLAs",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_5c7749d077ce09de"
+    ]
+  },
+  {
+    "id": 596,
+    "label": "EmbodiSteer Joint Guidance",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_549362988488ccbd"
+    ]
+  },
+  {
+    "id": 597,
+    "label": "End Using Reinforcement Learning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_909c9e4f2b4289ba"
+    ]
+  },
+  {
+    "id": 598,
+    "label": "FDE Role Shift",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_0e6c31e8b8ba7fba"
+    ]
+  },
+  {
+    "id": 599,
+    "label": "FiberTune Visual Residuals",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6ed0d167728c751a"
+    ]
+  },
+  {
+    "id": 600,
+    "label": "Flow Reversal Steering",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_76347206073b9ac6"
+    ]
+  },
+  {
+    "id": 601,
+    "label": "Foresight Navigation Clue Reasoning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_ff63cf2f8c78db62"
+    ]
+  },
+  {
+    "id": 602,
+    "label": "Functional Synthesis Embodied Agents",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_69ad0f3ce4b241ef"
+    ]
+  },
+  {
+    "id": 603,
+    "label": "G-MAPP Reactive Motion",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a71fdd28c27f3016"
+    ]
+  },
+  {
+    "id": 604,
+    "label": "GEAR-VLA Geometry Actions",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3d1ceb1fcbb6b855"
+    ]
+  },
+  {
+    "id": 605,
+    "label": "GenHOI Contact Imitation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d7b0bc5ffd77fe9a"
+    ]
+  },
+  {
+    "id": 606,
+    "label": "Goal-Set Hindsight Relabeling",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a53a5c8eb2052577"
+    ]
+  },
+  {
+    "id": 607,
+    "label": "GUITrans2Act Behaviors",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_edd7630a075ca96a"
+    ]
+  },
+  {
+    "id": 608,
+    "label": "Human-in-the-Loop Behavior Cloning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6bae6a47ce9fbbb5"
+    ]
+  },
+  {
+    "id": 609,
+    "label": "iMaC Motion Contact Images",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_07b656a2636075d6"
+    ]
+  },
+  {
+    "id": 610,
+    "label": "Micron vs. Sandisk: Which Memory Stock Is the Better Buy Right Now? - The Motley Fool",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_844d9b67ae46da68"
+    ]
+  },
+  {
+    "id": 611,
+    "label": "IntentNav Spatial Object Nav",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6ea3dc28b23d6a5d"
+    ]
+  },
+  {
+    "id": 612,
+    "label": "IR-SIM Skill-Native Simulator",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b32179fe5c63638e"
+    ]
+  },
+  {
+    "id": 613,
+    "label": "Iterative Visual Self-Correction",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_cea37be02554589a"
+    ]
+  },
+  {
+    "id": 614,
+    "label": "LabVLA Lab Grounding",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_5210221daccbaede"
+    ]
+  },
+  {
+    "id": 615,
+    "label": "Latent Based Robotic Manipulation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c60c56f59c9832d1"
+    ]
+  },
+  {
+    "id": 616,
+    "label": "Latent Video World Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_5d004df30a07b663"
+    ]
+  },
+  {
+    "id": 617,
+    "label": "Light-WAM State Fusion",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_0403c21212d95b0e"
+    ]
+  },
+  {
+    "id": 618,
+    "label": "LTLf Constraint Injection",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_5f87ce9ec17723a6"
+    ]
+  },
+  {
+    "id": 619,
+    "label": "Manual Source",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c1b25e32b309e070"
+    ]
+  },
+  {
+    "id": 620,
+    "label": "MaskWAM Prompting",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_ecfd7d3e1e17c51e"
+    ]
+  },
+  {
+    "id": 621,
+    "label": "MemoryVLA++ Temporal Memory",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8c059e67070e28ba"
+    ]
+  },
+  {
+    "id": 622,
+    "label": "Modular Serving Multimodal Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_1db1e5bdda188eec"
+    ]
+  },
+  {
+    "id": 623,
+    "label": "MotionVLA Geometric Motion",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d64ec885fc909e3d"
+    ]
+  },
+  {
+    "id": 624,
+    "label": "MotionWAM World Action Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_725069143d031827"
+    ]
+  },
+  {
+    "id": 625,
+    "label": "Mu0 Trace World Model",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_360cd5a7b1c46fde"
+    ]
+  },
+  {
+    "id": 626,
+    "label": "NavWAM Goal Navigation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_395da79890ccd1e2"
+    ]
+  },
+  {
+    "id": 627,
+    "label": "OASIS Humanoid Loco-Manipulation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_14b0e8d382ee9574"
+    ]
+  },
+  {
+    "id": 628,
+    "label": "Omega EVA",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_010480134e385688"
+    ]
+  },
+  {
+    "id": 629,
+    "label": "OmniDirector Camera Cloning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_41c860c965a7a647"
+    ]
+  },
+  {
+    "id": 630,
+    "label": "OmniGameArena UE5 Benchmark",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_50ffed0436db9c92"
+    ]
+  },
+  {
+    "id": 631,
+    "label": "Perceptive Motion Priors",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_7561114f9984e977"
+    ]
+  },
+  {
+    "id": 632,
+    "label": "PersonaDrive VLA Agents",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d23df815f22c5bff"
+    ]
+  },
+  {
+    "id": 633,
+    "label": "Pre-Imagined Milestone Recovery",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_241244c13d78198d"
+    ]
+  },
+  {
+    "id": 634,
+    "label": "Prediction-Over-Reconstruction Latents",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d4b4038a0fbcfc33"
+    ]
+  },
+  {
+    "id": 635,
+    "label": "Preference Flow Navigation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_4831b816664e9a33"
+    ]
+  },
+  {
+    "id": 636,
+    "label": "ProbeAct Failure Recovery",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c60969e42788955d"
+    ]
+  },
+  {
+    "id": 637,
+    "label": "Real-Time Autoregressive Policies",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_4a024194a64f4dfd"
+    ]
+  },
+  {
+    "id": 638,
+    "label": "ReCoVLA Reward Compilation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_865638f9448c83f1"
+    ]
+  },
+  {
+    "id": 639,
+    "label": "ReGIL Single-Demo Imitation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a66ca2ecb1a7aaf3"
+    ]
+  },
+  {
+    "id": 640,
+    "label": "RepWAM Action Tokenizers",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_2568dde4ce7aee12"
+    ]
+  },
+  {
+    "id": 641,
+    "label": "Reward-State Alignment",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_2a5a58a7bc89dce2"
+    ]
+  },
+  {
+    "id": 642,
+    "label": "SERF Feature Map",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_f53a618ff45e120a"
+    ]
+  },
+  {
+    "id": 643,
+    "label": "SIMPLE Loco-Manipulation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_1b7a18c3caf1cd12"
+    ]
+  },
+  {
+    "id": 644,
+    "label": "Skill Grounding Refactoring",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_50b85c7bf9f63675"
+    ]
+  },
+  {
+    "id": 645,
+    "label": "SO-101 Recovery Analysis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a14277480b3fe572"
+    ]
+  },
+  {
+    "id": 646,
+    "label": "SpaceVLN Spatial Memory Reasoning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e07bf9306922946a"
+    ]
+  },
+  {
+    "id": 647,
+    "label": "SPARC Spatial Annotations",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3ccdeab8963ad31e"
+    ]
+  },
+  {
+    "id": 648,
+    "label": "SpatialWorld Reasoning Benchmark",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_bf5f304d3fc09711"
+    ]
+  },
+  {
+    "id": 649,
+    "label": "Structured Driving Retrieval",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_bb943a84cf80681d"
+    ]
+  },
+  {
+    "id": 650,
+    "label": "SynthICL Synthetic Imitation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_7ad7adcbd999d502"
+    ]
+  },
+  {
+    "id": 651,
+    "label": "T2-GRPO Caregiver Agents",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d19b39461dbb669f"
+    ]
+  },
+  {
+    "id": 652,
+    "label": "Temporal Block Diffusion VLA",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_4d76bc092828e608"
+    ]
+  },
+  {
+    "id": 653,
+    "label": "TORL-VLA Tactile RL",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8f0300a720cdba30"
+    ]
+  },
+  {
+    "id": 654,
+    "label": "Unifying Stage Robotic Tasks",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_773b8668254ae299"
+    ]
+  },
+  {
+    "id": 655,
+    "label": "Vessel Trajectory LLM Forecasting",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a01ff89cd56e8a73"
+    ]
+  },
+  {
+    "id": 656,
+    "label": "Video LLM Interventions",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a7dd799689a30961"
+    ]
+  },
+  {
+    "id": 657,
+    "label": "Video2Sim2Real Dexterous Skills",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_1e1ed43d5384e8b7"
+    ]
+  },
+  {
+    "id": 658,
+    "label": "VideoMAE-v2 Accident Anticipation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_80984441f192a4c4"
+    ]
+  },
+  {
+    "id": 659,
+    "label": "VideoMDM 2D Supervision",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c8649943ca09e755"
+    ]
+  },
+  {
+    "id": 660,
+    "label": "View-Level Evidence ID",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3f2ee1b4462d48dd"
+    ]
+  },
+  {
+    "id": 661,
+    "label": "VLA.cpp Runtime",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b6ac07a2f1cb70b6"
+    ]
+  },
+  {
+    "id": 662,
+    "label": "\u03bcVLA Recurrent Memory",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_66d72f4de546b7cb"
+    ]
+  },
+  {
+    "id": 663,
+    "label": "VLA Redirection Attacks",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_4fcf862a641cb898"
+    ]
+  },
+  {
+    "id": 664,
+    "label": "VLADriveBench CoT-Action",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_386e8b685850a523"
+    ]
+  },
+  {
+    "id": 665,
+    "label": "VoLo Orchestrator",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_2fc6da3440453279"
+    ]
+  },
+  {
+    "id": 666,
+    "label": "WEAVER World Model",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_7a01f6ee2ef00e8d"
+    ]
+  },
+  {
+    "id": 667,
+    "label": "Wild Streaming Video",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_0595d5dc5e59c48f"
+    ]
+  },
+  {
+    "id": 668,
+    "label": "World-Action Pilot",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_9bd7870d62b5ae32"
+    ]
+  },
+  {
+    "id": 669,
+    "label": "World Model Self-Distillation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_bc0ac51cf704715f"
+    ]
+  },
+  {
+    "id": 670,
+    "label": "World Models Physical AI",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_2179d4f266f5caef"
+    ]
+  },
+  {
+    "id": 671,
+    "label": "Hybrid Latent Reasoning with Decoupled Policy Optimization",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_241955f0e3735c1d"
+    ]
+  },
+  {
+    "id": 672,
+    "label": "V-tableR1: Process-Supervised Multimodal Table Reasoning with Critic-Guided Policy Optimization",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_0ead64fbd1d3b5f1"
+    ]
+  },
+  {
+    "id": 673,
+    "label": "Thinking Without Words: Efficient Latent Reasoning with Abstract Chain-of-Thought",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b170095534795b06"
+    ]
+  },
+  {
+    "id": 674,
+    "label": "Exploration-Driven Optimization for Test-Time Large Language Model Reasoning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c5d943273e65a92d"
+    ]
+  },
+  {
+    "id": 675,
+    "label": "LoopUS: Recasting Pretrained LLMs into Looped Latent Refinement Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3c3c405dee619d26"
+    ]
+  },
+  {
+    "id": 676,
+    "label": "Selective Latent Thinking: Adaptive Compression of LLM Reasoning Chains",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_033904a90eaf6e11"
+    ]
+  },
+  {
+    "id": 677,
+    "label": "Stabilizing Recurrent Dynamics for Test-Time Scalable Latent Reasoning in Looped Language Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_60ff6d590bfe5894"
+    ]
+  },
+  {
+    "id": 678,
+    "label": "Unlocking the Working Memory of Large Language Models for Latent Reasoning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e316ac07b94fe927"
+    ]
+  },
+  {
+    "id": 679,
+    "label": "Geometric Latent Reasoning Induces Shorter Generations in LLMs",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8bebd0b4547e861b"
+    ]
+  },
+  {
+    "id": 680,
+    "label": "Latent Reasoning with Normalizing Flows",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_5ebb6044ecf759f6"
+    ]
+  },
+  {
+    "id": 681,
+    "label": "DyCon: Dynamic Reasoning Control via Evolving Difficulty Modeling",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e398600c1ca12412"
+    ]
+  },
+  {
+    "id": 682,
+    "label": "Action-Effect Memory Pretraining for Robot Manipulation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_67c1fd3bb4c83ff0"
+    ]
+  },
+  {
+    "id": 683,
+    "label": "ActProbe: Action-Space Probe for Early Failure Detection of Generative Robot Policies",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b2033c83755d5182"
+    ]
+  },
+  {
+    "id": 684,
+    "label": "End Foundation Model Era",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_bd1ecface0c55ae6"
+    ]
+  },
+  {
+    "id": 685,
+    "label": "This Roboticist Turned Teacher Built a Life-Size Replica of ENIAC",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e66091d63dbf24ae"
+    ]
+  },
+  {
+    "id": 686,
+    "label": "Video Friday: Digit Learns to Deadlift",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_f1bb73f7874ffcb0"
+    ]
+  },
+  {
+    "id": 687,
+    "label": "Authenticating AI Agents in a World of Deepfakes",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_af1b7458b43486ec"
+    ]
+  },
+  {
+    "id": 688,
+    "label": "NVIDIA and Global Robotics Leaders Take Physical AI to the Real World",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_26e7493a5ab7b310"
+    ]
+  },
+  {
+    "id": 689,
+    "label": "AVI-Bench: Toward Human-like Audio-Visual Intelligence of Omni-MLLMs",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_5a20f2078dda75ea"
+    ]
+  },
+  {
+    "id": 690,
+    "label": "Beyond VLA World Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_ecc135dcee0e3379"
+    ]
+  },
+  {
+    "id": 691,
+    "label": "BLUE: Toward Better Language Use in Efficient Vision-Language-Action Models for Autonomous Driving",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_7fcec87ee098f42f"
+    ]
+  },
+  {
+    "id": 692,
+    "label": "C3ache Chunk Cache",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_27d3916a3e4a1c90"
+    ]
+  },
+  {
+    "id": 693,
+    "label": "CLASP: Language-Driven Robot Skill Selection and Composition using Task-Parameterized Learning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6ca886d780ccc23e"
+    ]
+  },
+  {
+    "id": 694,
+    "label": "Closed-Loop Reading Heuristics",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3e28d1bc43ba7bb2"
+    ]
+  },
+  {
+    "id": 695,
+    "label": "CLOVER: Closed-Loop Value Estimation & Ranking for End-to-End Autonomous Driving Planning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d95e47fb2407c7fb"
+    ]
+  },
+  {
+    "id": 696,
+    "label": "ComplexConstraints Rubrics",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e050af0fbbdc7852"
+    ]
+  },
+  {
+    "id": 697,
+    "label": "Cosmos 3 World Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_569f9e6ec35d9c55"
+    ]
+  },
+  {
+    "id": 698,
+    "label": "Counterfactual Transport Flows for Offline Conservative Trajectory Refinement",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_ec9091a0350e754b"
+    ]
+  },
+  {
+    "id": 699,
+    "label": "Crossing Intention VLM",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3e234304a78ff295"
+    ]
+  },
+  {
+    "id": 700,
+    "label": "CT-VAM: A Cerebello-Thalamic-Inspired Vision-Action Model for Efficient Visuomotor Control",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6858967280204074"
+    ]
+  },
+  {
+    "id": 701,
+    "label": "Deep Koopman Control",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3228032b5a30c3dc"
+    ]
+  },
+  {
+    "id": 702,
+    "label": "DexPIE: Stable Dexterous Policy Improvement from Real-World Experience",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b1a3342c71fd21db"
+    ]
+  },
+  {
+    "id": 703,
+    "label": "Guided Discovery of New Behaviors using Diffusion Policies",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_385442bf14fbacf8"
+    ]
+  },
+  {
+    "id": 704,
+    "label": "Scaling by Diversified Experience for Vision-Language-Action Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_19e63dcaf9f1fefa"
+    ]
+  },
+  {
+    "id": 705,
+    "label": "Dream-Tac: A Unified Tactile World Action Model for Contact-Rich Robot Manipulation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3e856c4edabcc5bc"
+    ]
+  },
+  {
+    "id": 706,
+    "label": "DriveReward Vision-Language Reward",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_76470fae00c04a2e"
+    ]
+  },
+  {
+    "id": 707,
+    "label": "Dynamic VLM Preferences",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_2ccb7b1c1a6fceea"
+    ]
+  },
+  {
+    "id": 708,
+    "label": "EA-WM: Event-Aware World Models with Task-Specification Grounding for Long-Horizon Manipulation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_87fa8a97376cc547"
+    ]
+  },
+  {
+    "id": 709,
+    "label": "Echo-Memory: A Controlled Study of Memory in Action World Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d7b28ebe4d4ff3db"
+    ]
+  },
+  {
+    "id": 710,
+    "label": "Embodied Trajectory-Coupled VLAs",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_4a950d11b3b90db3"
+    ]
+  },
+  {
+    "id": 711,
+    "label": "EmbodiSteer Joint Guidance",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_7f2a03ccff72822c"
+    ]
+  },
+  {
+    "id": 712,
+    "label": "FDE Role Shift",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_f04c88f0d869ebb2"
+    ]
+  },
+  {
+    "id": 713,
+    "label": "FiberTune Visual Residuals",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_318249214cebc227"
+    ]
+  },
+  {
+    "id": 714,
+    "label": "Foresight: Iterative Reasoning About Clues that Matter for Navigation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_311be12a9dca7362"
+    ]
+  },
+  {
+    "id": 715,
+    "label": "Functional Cache Grafting: Robust and Rapid Code-Policy Synthesis for Embodied Agents",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_cf1596bde2f633c2"
+    ]
+  },
+  {
+    "id": 716,
+    "label": "G-MAPP Reactive Motion",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_93b1598c0597cf91"
+    ]
+  },
+  {
+    "id": 717,
+    "label": "GEAR-VLA: Learning Geometry-Aware Action Representations for Generalizable Robotic Manipulation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8d55be4de8d37e87"
+    ]
+  },
+  {
+    "id": 718,
+    "label": "GenHOI: Contact-Aware Humanoid-Object Interaction by Imitating Generated Videos without Task-Specific Training",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_7b5303a542b51e1c"
+    ]
+  },
+  {
+    "id": 719,
+    "label": "Goal-Set Hindsight Relabeling",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_2beb77a36fddaaf7"
+    ]
+  },
+  {
+    "id": 720,
+    "label": "GUITrans2Act Behaviors",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8f15bd642bffe2b5"
+    ]
+  },
+  {
+    "id": 721,
+    "label": "iMaC: Translating Actions into Motion and Contact Images for Embodied World Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_5aaaa630aa5cac6a"
+    ]
+  },
+  {
+    "id": 722,
+    "label": "Micron vs. Sandisk: Which Memory Stock Is the Better Buy Right Now?",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_1af4ea3dc93c938b"
+    ]
+  },
+  {
+    "id": 723,
+    "label": "IntentNav: Learning Spatial-Visual Object Navigation from Human Demonstrations",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_9ada417fdc0b0b2b"
+    ]
+  },
+  {
+    "id": 724,
+    "label": "IR-SIM Skill-Native Simulator",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_489dfc05d6693f99"
+    ]
+  },
+  {
+    "id": 725,
+    "label": "Iterative Visual Self-Correction",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3a645a6e2e0422d0"
+    ]
+  },
+  {
+    "id": 726,
+    "label": "LabVLA: Grounding Vision-Language-Action Models in Scientific Laboratories",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_1f030131794a703a"
+    ]
+  },
+  {
+    "id": 727,
+    "label": "Latent Diffusion Policy: Shaping Latent Spaces for Diffusion-Based Robotic Manipulation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6a1e896a69d658ee"
+    ]
+  },
+  {
+    "id": 728,
+    "label": "Latent Spatial Memory for Video World Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a129cc7969211b07"
+    ]
+  },
+  {
+    "id": 729,
+    "label": "Light-WAM: Efficient World Action Models with State-Fusion Action Decoding",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_693af368eaea5334"
+    ]
+  },
+  {
+    "id": 730,
+    "label": "LTLf Constraint Injection",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8c9ca9de17c111bc"
+    ]
+  },
+  {
+    "id": 731,
+    "label": "Stream3D-VLM: Online 3D Spatial Understanding with Incremental Geometry Priors",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_4779dc26aa54a7a9"
+    ]
+  },
+  {
+    "id": 732,
+    "label": "MaskWAM Prompting",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_4d3fba831b246d24"
+    ]
+  },
+  {
+    "id": 733,
+    "label": "MemoryVLA++ Temporal Memory",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_4d61b413fc58f878"
+    ]
+  },
+  {
+    "id": 734,
+    "label": "MotionVLA Geometric Motion",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_74d88f8f29d643ac"
+    ]
+  },
+  {
+    "id": 735,
+    "label": "MotionWAM: Towards Foundation World Action Models for Real-Time Humanoid Loco-Manipulation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_998bad9ac335ec97"
+    ]
+  },
+  {
+    "id": 736,
+    "label": "Mu0 Trace World Model",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d5bbcb9f11e305b7"
+    ]
+  },
+  {
+    "id": 737,
+    "label": "NavWAM: A Navigation World Action Model for Goal-Conditioned Visual Navigation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_f18e8af27d27f055"
+    ]
+  },
+  {
+    "id": 738,
+    "label": "OASIS: From Simulation Data Collection to Real-World Humanoid Loco-Manipulation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_1eb614739842e456"
+    ]
+  },
+  {
+    "id": 739,
+    "label": "$\u03c9$-EVA: Envision, Verify, and Act with Latent Interactive World Models",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_3b54fe450ab9baf8"
+    ]
+  },
+  {
+    "id": 740,
+    "label": "OmniDirector Camera Cloning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_5995db59ea14bfec"
+    ]
+  },
+  {
+    "id": 741,
+    "label": "OmniGameArena UE5 Benchmark",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_67751f777c28a14e"
+    ]
+  },
+  {
+    "id": 742,
+    "label": "Perceptive Motion Priors",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_ce8922b4a4dcdeeb"
+    ]
+  },
+  {
+    "id": 743,
+    "label": "PersonaDrive: Human-Style Retrieval-Augmented VLA Agents for Closed-Loop Driving Simulation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_8c0d7a2201939c53"
+    ]
+  },
+  {
+    "id": 744,
+    "label": "Pre-Imagined Milestone Recovery",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e09baab4e95cbc60"
+    ]
+  },
+  {
+    "id": 745,
+    "label": "Prediction-Over-Reconstruction Latents",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b845765a9e4a5181"
+    ]
+  },
+  {
+    "id": 746,
+    "label": "From Imitation to Alignment: Human-Preference Flow Policies for Long-Horizon Sidewalk Navigation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6f5f2098bfb11a24"
+    ]
+  },
+  {
+    "id": 747,
+    "label": "ProbeAct Failure Recovery",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_6d2ac612491a9f68"
+    ]
+  },
+  {
+    "id": 748,
+    "label": "Real-Time Execution with Autoregressive Policies",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_2907f6d9f2eee2ba"
+    ]
+  },
+  {
+    "id": 749,
+    "label": "ReCoVLA: VLM-Guided Reward Compilation for Failure Recovery in Vision-Language-Action Policies",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_2e041ed8fbc1b7ef"
+    ]
+  },
+  {
+    "id": 750,
+    "label": "ReGIL: Retrieval-Guided Imitation Learning from a Single Demonstration",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_d754ba8428fe9435"
+    ]
+  },
+  {
+    "id": 751,
+    "label": "RepWAM: World Action Modeling with Representation Visual-Action Tokenizers",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e4213e6c5c28ac94"
+    ]
+  },
+  {
+    "id": 752,
+    "label": "SERF: Spatiotemporal Environment and Robot Feature Map for Long-Horizon Mobile Manipulation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_fa52adf9d031fcd0"
+    ]
+  },
+  {
+    "id": 753,
+    "label": "SIMPLE: Simulation-Based Policy Learning and Evaluation for Humanoid Loco-manipulation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_c3c929df510c70b9"
+    ]
+  },
+  {
+    "id": 754,
+    "label": "Skill Grounding Refactoring",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_fe6c61804cbd72e4"
+    ]
+  },
+  {
+    "id": 755,
+    "label": "SO-101 Recovery Analysis",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_1123caca11bda407"
+    ]
+  },
+  {
+    "id": 756,
+    "label": "SpaceVLN Spatial Memory Reasoning",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a3d1f9c5ec74d4dd"
+    ]
+  },
+  {
+    "id": 757,
+    "label": "SPARC: Reliable Spatial Annotations from Robot Demonstrations at Scale",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_e0b0b0141d4cf7f3"
+    ]
+  },
+  {
+    "id": 758,
+    "label": "Structured Driving Retrieval",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a4239673eb87e6eb"
+    ]
+  },
+  {
+    "id": 759,
+    "label": "SynthICL: Scalable In-context Imitation Learning with Synthetic Data",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b09a0fc1537e9365"
+    ]
+  },
+  {
+    "id": 760,
+    "label": "T\u00b2-GRPO Caregiver Agents",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_1c3f03cdc2df5ead"
+    ]
+  },
+  {
+    "id": 761,
+    "label": "TBD-VLA: Temporal Block Diffusion Vision Language Action Model",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_424d1484570de544"
+    ]
+  },
+  {
+    "id": 762,
+    "label": "TORL-VLA: Tactile Guided Online Reinforcement Learning for Contact-Rich Manipulation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_91ece7d7de64ffed"
+    ]
+  },
+  {
+    "id": 763,
+    "label": "Video LLM Interventions",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_a651aebf2c717c02"
+    ]
+  },
+  {
+    "id": 764,
+    "label": "Video2Sim2Real: Full-Stack Autonomous Dexterous Skill Acquisition from a Single Human Video",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_964eecb7a02a9fa6"
+    ]
+  },
+  {
+    "id": 765,
+    "label": "VideoMAE-v2 Accident Anticipation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_707a6345b03875eb"
+    ]
+  },
+  {
+    "id": 766,
+    "label": "VideoMDM: Towards 3D Human Motion Generation From 2D Supervision",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_cdb761ebed6ff742"
+    ]
+  },
+  {
+    "id": 767,
+    "label": "View-Level Evidence ID",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_85b1540a9ea69843"
+    ]
+  },
+  {
+    "id": 768,
+    "label": "VLA.cpp Runtime",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_07a48879d18611a4"
+    ]
+  },
+  {
+    "id": 769,
+    "label": "\u03bcVLA Recurrent Memory",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_39bb0dfbbf387325"
+    ]
+  },
+  {
+    "id": 770,
+    "label": "VLA Redirection Attacks",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_7c162d9eded3d71e"
+    ]
+  },
+  {
+    "id": 771,
+    "label": "VoLo: A Physical Orchestrator for Open-Vocabulary Long-Horizon Manipulation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_2e23ea230f21b45d"
+    ]
+  },
+  {
+    "id": 772,
+    "label": "WEAVER World Model",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_262354b6c62225ca"
+    ]
+  },
+  {
+    "id": 773,
+    "label": "Harnessing Streaming Video in the Wild",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_5405c8fc4d439bab"
+    ]
+  },
+  {
+    "id": 774,
+    "label": "World Model Self-Distillation",
+    "cohesion": 1.0,
+    "nodes": [
+      "note_b63346a616c1f09f"
+    ]
+  }
+]

@@ -1,0 +1,102 @@
+---
+doc_type: concept
+paper_count: 83
+---
+
+# World Models
+
+Latent predictive models that simulate how observations or environments evolve over time for forecasting, planning, or control.
+
+## Linked papers
+
+- [[summaries/0012 - Cloning Deterministic Worlds - The Critical Role of Latent Geometry in Long-Horizon World Models]]
+- [[summaries/0053 - PhysHead - Simulation-Ready Gaussian Head Avatars]]
+- [[summaries/0079 - RAYNOVA - Scale-Temporal Autoregressive World Modeling in Ray Space]]
+- [[summaries/0096 - A Frame is Worth One Token - Efficient Generative World Modeling with Delta Tokens]]
+- [[summaries/0144 - MajutsuCity - Language-driven Aesthetic-adaptive City Generation with Controllable 3D Assets and Layouts]]
+- [[summaries/0173 - SGDrive - Scene-to-Goal Hierarchical World Cognition for Autonomous Driving]]
+- [[summaries/0493 - AirSim360 - A Panoramic Simulation Platform within Drone View]]
+- [[summaries/0529 - SMAP - Semantic Route Planning with Map-Grounded Multimodal Alignment]]
+- [[summaries/0591 - VerseCrafter - Dynamic Realistic Video World Model with 4D Geometric Control]]
+- [[summaries/0602 - TraceGen - World Modeling in 3D Trace Space Enables Learning from Cross-Embodiment Videos]]
+- [[summaries/0613 - Wanderland - Geometrically Grounded Simulation for Open-World Embodied AI]]
+- [[summaries/0642 - NeuROK - Generative 4D Neural Object Kinematics]]
+- [[summaries/0745 - Captain Safari - A World Engine with Pose-Aligned 3D Memory]]
+- [[summaries/0829 - Stereo World Model - Camera-Guided Stereo Video Generation]]
+- [[summaries/0859 - MRI Contrast Enhancement Kinetics World Model]]
+- [[summaries/0877 - GuideFlow - Constraint-Guided Flow Matching for Planning in End-to-End Autonomous Driving]]
+- [[summaries/0921 - Unposed-to-3D - Learning Simulation-Ready Vehicles from Real-World Images]]
+- [[summaries/1024 - WaTeRFlow - Watermark Temporal Robustness via Flow Consistency]]
+- [[summaries/1051 - RLFTSim - Realistic and Controllable Multi-Agent Traffic Simulation via Reinforcement Learning Fine-Tuning]]
+- [[summaries/1080 - U4D - Uncertainty-Aware 4D World Modeling from LiDAR Sequences]]
+- [[summaries/1118 - Video2Robo - 3DGS-based Synthetic Data from One Video Enables Scalable Robot Learning]]
+- [[summaries/1168 - GeoWorld - Geometric World Models]]
+- [[summaries/1228 - PvP - Data-Efficient Humanoid Robot Learning with Proprioceptive-Privileged Contrastive Representations]]
+- [[summaries/1358 - PhysInOne - Visual Physics Learning and Reasoning in One Suite]]
+- [[summaries/1437 - SegEarth-R2 - Towards Comprehensive Language-guided Segmentation for Remote Sensing Images]]
+- [[summaries/1441 - IPR-1 - Interactive Physical Reasoner]]
+- [[summaries/1444 - InternVideo-Next - Towards World-Understanding Video Models]]
+- [[summaries/1520 - PointWorld - Scaling 3D World Models for In-The-Wild Robotic Manipulation]]
+- [[summaries/1535 - Bootstrap Dynamic-Aware 3D Visual Representation for Scalable Robot Learning]]
+- [[summaries/1545 - StaMo - Unsupervised Learning of Generalizable Robot Motion from Compact State Representation]]
+- [[summaries/1575 - DLWM - Dual Latent World Models enable Holistic Gaussian-centric Pre-training in Autonomous Driving]]
+- [[summaries/1595 - Exploring Conditions for Diffusion Models in Robotic Control]]
+- [[summaries/1636 - ForeAct - Steering Your VLA with Efficient Visual Foresight Planning]]
+- [[summaries/1660 - Beyond Pixel Simulation - Pathology Image Generation via Diagnostic Semantic Tokens and Prototype Control]]
+- [[summaries/1736 - DriveLaW - Unifying Planning and Video Generation in a Latent Driving World]]
+- [[summaries/1842 - Motus - A Unified Latent Action World Model]]
+- [[summaries/2133 - Push-and-Step - From RL-Based Balance Recovery to Physical Simulation of Dense Crowds]]
+- [[summaries/2164 - AGiLe - Learning Robust Long-Horizon Manipulation via Affordance-Grounded Bidirectional Latent Planning]]
+- [[summaries/2170 - Beyond Scanpaths - Graph-Based Gaze Simulation in Dynamic Scenes]]
+- [[summaries/2177 - Goal Force - Teaching Video Models To Accomplish Physics-Conditioned Goals]]
+- [[summaries/2183 - SIMSPINE - A Biomechanics-Aware Simulation Framework for 3D Spine Motion Annotation and Benchmarking]]
+- [[summaries/2208 - ModularAgent - A Task-Aware Modular Framework for Joint Optimization of Multimodal Large Language Models and World Models]]
+- [[summaries/2217 - Planning in 8 Tokens - A Compact Discrete Tokenizer for Latent World Model]]
+- [[summaries/2294 - LA-Pose - Latent Action Pretraining Meets Pose Estimation]]
+- [[summaries/2340 - ActiveAD - Planning-Oriented Active Learning for End-to-End Autonomous Driving]]
+- [[summaries/2360 - 4DWorldBench - A Comprehensive Evaluation Framework for 3D - 4D World Generation Models]]
+- [[summaries/2389 - ViterbiPlanNet - Injecting Procedural Knowledge via Differentiable Viterbi for Planning in Instructional Videos]]
+- [[summaries/2396 - GaussianDWM - 3D Gaussian Driving World Model for Unified Scene Understanding and Multi-Modal Generation]]
+- [[summaries/2510 - SIMPACT - Simulation-Enabled Action Planning using Vision-Language Models]]
+- [[summaries/2543 - WorldReel - 4D Video Generation with Consistent Geometry and Motion Modeling]]
+- [[summaries/2590 - X-WIN - Building Chest Radiograph World Model via Predictive Sensing]]
+- [[summaries/2601 - FAPE-IR - Frequency-Aware Planning and Execution Framework for All-in-One Image Restoration]]
+- [[summaries/2621 - RoboAgent - Chaining Basic Capabilities for Embodied Task Planning]]
+- [[summaries/2653 - SimScale - Learning to Drive via Real-World Simulation at Scale]]
+- [[summaries/2701 - Active Intelligence in Video Avatars via Closed-loop World Modeling]]
+- [[summaries/2732 - Any2Any 3D Diffusion Models with Knowledge Transfer - A Radiotherapy Planning Study]]
+- [[summaries/2759 - Texvent - Asynchronous Event Data Simulation via Text Prompt]]
+- [[summaries/2792 - IGen - Scalable Data Generation for Robot Learning from Open-World Images]]
+- [[summaries/2817 - Physical Object Understanding with a Physically Controllable World Model]]
+- [[summaries/2837 - WorldLens - Full-Spectrum Evaluations of Driving World Models in Real World]]
+- [[summaries/2884 - HQC-NBV - A Hybrid Quantum-Classical View Planning Approach]]
+- [[summaries/2889 - D2T2 - Multimodal Automated Planning for Brachytherapy]]
+- [[summaries/2903 - SIR - Structured Image Representations for Explainable Robot Learning]]
+- [[summaries/2938 - A Supervised Multi-task Framework for Joint cryo-ET Restoration Enabled by Generative Physical Simulation]]
+- [[summaries/2944 - NeoVerse - Enhancing 4D World Model with in-the-wild Monocular Videos]]
+- [[summaries/2991 - Perceptual 3D Simulation With Physical World Modeling]]
+- [[summaries/3005 - Latent Chain-of-Thought World Modeling for End-to-End Autonomous Driving]]
+- [[summaries/3011 - GEM - Generating LiDAR World Model via Deformable Mamba]]
+- [[summaries/3026 - VideoWorld 2 - Learning Transferable Knowledge from Real-world Videos]]
+- [[summaries/3108 - Think Before You Drive - World Model-Inspired Multimodal Grounding]]
+- [[summaries/3149 - CoMo - Learning Continuous Latent Motion from Internet Videos for Scalable Robot Learning]]
+- [[summaries/3176 - Chain of World - World Model Thinking in Latent Motion]]
+- [[summaries/3195 - WPT - World-to-Policy Transfer via Online World Model Distillation]]
+- [[summaries/3222 - MAD - Motion Appearance Decoupling for efficient Driving World Models]]
+- [[summaries/3325 - ProPhy - Progressive Physical Alignment for Dynamic World Simulation]]
+- [[summaries/3341 - SparseWorld-TC - Trajectory-Conditioned Sparse Occupancy World Model]]
+- [[summaries/3546 - FreeForm - Reduced-Order Deformable Simulation from Particle-Based Skinning Eigenmodes]]
+- [[summaries/3555 - DreamSAC - Learning Hamiltonian World Models via Symmetry Exploration]]
+- [[summaries/3624 - Inference-time Physics Alignment of Video Generative Models with Latent World Models]]
+- [[summaries/3712 - RehearseVLA - Simulated Post-Training for VLAs with Physically-Consistent World Model]]
+- [[summaries/3827 - NavForesee - A Unified Vision-Language World Model for Hierarchical Planning and Dual-Horizon Navigation Prediction]]
+- [[summaries/4004 - STARFlow-V - End-to-End Video Generative Modeling with Autoregressive Normalizing Flows]]
+- [[summaries/4060 - Dexterous World Models]]
+
+## Aliases
+
+- Generative World Models
+- Latent World Models
+- Predictive World Models
+- world modeling
+

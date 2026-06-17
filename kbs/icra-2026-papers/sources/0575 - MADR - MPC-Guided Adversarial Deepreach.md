@@ -1,0 +1,43 @@
+---
+doc_type: source
+venue: ICRA 2026
+paper_index: 575
+---
+
+# 0575. MADR: MPC-Guided Adversarial Deepreach
+
+## Provenance
+
+- arXiv: http://arxiv.org/abs/2510.18845v1
+- PDF: https://arxiv.org/pdf/2510.18845v1
+- Authors: Ryan Teoh, Sander Tonkens, William Sharpless, Aijia Yang, Zeyuan Feng, Somil Bansal, Sylvia Herbert
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/0575 - MADR - MPC-Guided Adversarial Deepreach]]
+
+## Concepts
+
+- [[concepts/control-mpc|Control Mpc]]
+- [[concepts/have-been|Have Been]]
+- [[concepts/have-demonstrated|Have Demonstrated]]
+- [[concepts/predictive-control-mpc|Predictive Control Mpc]]
+
+## Abstract
+
+Hamilton-Jacobi (HJ) Reachability offers a framework for generating safe value functions and
+policies in the face of adversarial disturbance, but is limited by the curse of dimensionality.
+Physics-informed deep learning is able to overcome this infeasibility, but itself suffers from slow
+and inaccurate convergence, primarily due to weak PDE gradients and the complexity of
+self-supervised learning. A few works, recently, have demonstrated that enriching the
+self-supervision process with regular supervision (based on the nature of the optimal control
+problem), greatly accelerates convergence and solution quality, however, these have been limited to
+single player problems and simple games. In this work, we introduce MADR: MPC-guided Adversarial
+DeepReach, a general framework to robustly approximate the two-player, zero-sum differential game
+value function. In doing so, MADR yields the corresponding optimal strategies for both players in
+zero-sum games as well as safe policies for worst-case robustness. We test MADR on a multitude of
+high-dimensional simulated and real robotic agents with varying dynamics and games, finding that our
+approach significantly out-performs state-of-the-art baselines in simulation and produces impressive
+results in hardware.
+

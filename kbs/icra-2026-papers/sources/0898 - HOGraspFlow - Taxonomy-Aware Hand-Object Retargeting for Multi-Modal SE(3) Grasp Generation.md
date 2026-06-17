@@ -1,0 +1,41 @@
+---
+doc_type: source
+venue: ICRA 2026
+paper_index: 898
+---
+
+# 0898. HOGraspFlow: Taxonomy-Aware Hand-Object Retargeting for Multi-Modal SE(3) Grasp Generation
+
+## Provenance
+
+- arXiv: http://arxiv.org/abs/2509.16871v2
+- PDF: https://arxiv.org/pdf/2509.16871v2
+- Authors: Yitian Shi, Zicheng Guo, Rosa Wolf, Edgar Welte, Rania Rayyes
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/0898 - HOGraspFlow - Taxonomy-Aware Hand-Object Retargeting for Multi-Modal SE(3) Grasp Generation]]
+
+## Concepts
+
+- [[concepts/flow-matching|Flow Matching]]
+- [[concepts/geometry-aware|Geometry Aware]]
+- [[concepts/high-fidelity|High Fidelity]]
+- [[concepts/multi-modal|Multi Modal]]
+
+## Abstract
+
+We propose Hand-Object\emph{(HO)GraspFlow}, an affordance-centric approach that retargets a single
+RGB with hand-object interaction (HOI) into multi-modal executable parallel jaw grasps without
+explicit geometric priors on target objects. Building on foundation models for hand reconstruction
+and vision, we synthesize $SE(3)$ grasp poses with denoising flow matching (FM), conditioned on the
+following three complementary cues: RGB foundation features as visual semantics, HOI contact
+reconstruction, and taxonomy-aware prior on grasp types. Our approach demonstrates high fidelity in
+grasp synthesis without explicit HOI contact input or object geometry, while maintaining strong
+contact and taxonomy recognition. Another controlled comparison shows that \emph{HOGraspFlow}
+consistently outperforms diffusion-based variants (\emph{HOGraspDiff}), achieving high
+distributional fidelity and more stable optimization in $SE(3)$. We demonstrate a reliable,
+object-agnostic grasp synthesis from human demonstrations in real-world experiments, where an
+average success rate of over $83\%$ is achieved. Code: https://github.com/YitianShi/HOGraspFlow
+

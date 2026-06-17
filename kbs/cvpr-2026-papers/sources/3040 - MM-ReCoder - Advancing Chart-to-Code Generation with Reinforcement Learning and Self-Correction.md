@@ -1,0 +1,43 @@
+---
+doc_type: source
+venue: CVPR 2026
+paper_index: 3040
+---
+
+# 3040. MM-ReCoder: Advancing Chart-to-Code Generation with Reinforcement Learning and Self-Correction
+
+## Provenance
+
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Tang_MM-ReCoder_Advancing_Chart-to-Code_Generation_with_Reinforcement_Learning_and_Self-Correction_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Tang_MM-ReCoder_Advancing_Chart-to-Code_Generation_with_Reinforcement_Learning_and_Self-Correction_CVPR_2026_paper.pdf
+- Authors: Tang, Zitian, Zhang, Xu, Yuan, Jianbo, Zou, Yang, Gunjal, Varad, Jiang, Songyao, Modolo, Davide
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/3040 - MM-ReCoder - Advancing Chart-to-Code Generation with Reinforcement Learning and Self-Correction]]
+
+## Concepts
+
+- [[concepts/large-vision-language-models|Large Vision-Language Models]]
+- [[concepts/multimodal-large-language-models|Multimodal Large Language Models]]
+- [[concepts/preference-optimization|Preference Optimization]]
+- [[concepts/video-generation|Video Generation]]
+
+## Abstract
+
+Multimodal Large Language Models (MLLMs) have recently demonstrated promising capabilities in
+multimodal coding tasks such as chart-to-code generation. However, existing methods primarily rely
+on supervised fine-tuning (SFT), which requires the model to learn code patterns through chart-code
+pairs but does not expose the model to a code execution environment. Moreover, while self-correction
+through execution feedback offers a potential route to improve coding quality, even state-of-the-art
+MLLMs have been shown to struggle with effective self-correction. In this work, we introduce
+MM-ReCoder, a chart-to-code generation model trained with reinforcement learning (RL) and equipped
+with self-correction ability. We propose a two-stage multi-turn self-correction RL strategy based on
+Group Relative Policy Optimization (GRPO). The first stage enhances the model's self-correction
+ability via rolling out a shared first turn, while the second stage improves the coding capability
+with full-trajectory optimization. MM-ReCoder learns to produce more accurate and executable code
+through the interaction with the environment and by iteratively correcting its own outputs. Our
+results on three chart-to-code benchmarks demonstrate the state-of-the-art performance of
+MM-ReCoder.
+

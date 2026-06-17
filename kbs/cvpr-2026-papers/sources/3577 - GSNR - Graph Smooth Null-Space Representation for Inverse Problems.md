@@ -1,0 +1,43 @@
+---
+doc_type: source
+venue: CVPR 2026
+paper_index: 3577
+---
+
+# 3577. GSNR: Graph Smooth Null-Space Representation for Inverse Problems
+
+## Provenance
+
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Gualdron-Hurtado_GSNR_Graph_Smooth_Null-Space_Representation_for_Inverse_Problems_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Gualdron-Hurtado_GSNR_Graph_Smooth_Null-Space_Representation_for_Inverse_Problems_CVPR_2026_paper.pdf
+- Authors: Gualdrón-Hurtado, Romario, Jacome, Roman, Suárez, Rafael S., Arguello, Henry
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/3577 - GSNR - Graph Smooth Null-Space Representation for Inverse Problems]]
+
+## Concepts
+
+- [[concepts/image-super-resolution|Image Super-Resolution]]
+
+## Abstract
+
+Inverse problems in imaging are ill-posed, leading to infinitely many solutions consistent with the
+measurements due to the non-trivial null-space of the sensing matrix. Common image priors promote
+solutions on the general image manifold, such as sparsity, smoothness, or score function. However,
+as these priors do not constrain the null-space component, they can bias the reconstruction. Thus,
+we aim to incorporate meaningful null-space information in the reconstruction framework. Inspired by
+smooth image representation on graphs, we propose Graph-Smooth Null-Space Representation (GSNR), a
+mechanism that imposes structure only into the invisible component. Particularly, given a graph
+Laplacian, we construct a null-restricted Laplacian that encodes similarity between neighboring
+pixels in the null-space signal, and we design a low-dimensional projection matrix from the
+p-smoothest spectral graph modes (lowest graph frequencies). This approach has strong theoretical
+and practical implications: i) improved convergence via a null-only graph regularizer, ii) better
+coverage, how much null-space variance is captured by p modes, and iii) high predictability, how
+well these modes can be inferred from the measurements. GSNR is incorporated into well-known inverse
+problem solvers, e.g., PnP, DIP, and diffusion solvers, in four scenarios: image deblurring,
+compressed sensing, demosaicing, and image super-resolution, providing consistent improvement of up
+to 4.3 dB over baseline formulations and up to 1 dB compared with end-to-end learned models in terms
+of PSNR.
+

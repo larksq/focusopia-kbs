@@ -1,0 +1,41 @@
+---
+doc_type: source
+venue: ICRA 2026
+paper_index: 484
+---
+
+# 0484. Python Bindings for a Large C++ Robotics Library: The Case of OMPL
+
+## Provenance
+
+- arXiv: http://arxiv.org/abs/2603.04668v1
+- PDF: https://arxiv.org/pdf/2603.04668v1
+- Authors: Weihang Guo, Theodoros Tyrovouzis, Lydia E. Kavraki
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/0484 - Python Bindings for a Large C++ Robotics Library - The Case of OMPL]]
+
+## Concepts
+
+- [[concepts/challenge-robotics|Challenge Robotics]]
+- [[concepts/high-performance|High Performance]]
+- [[concepts/motion-planning|Motion Planning]]
+
+## Abstract
+
+Python bindings are a critical bridge between high-performance C++ libraries and the flexibility of
+Python, enabling rapid prototyping, reproducible experiments, and integration with simulation and
+learning frameworks in robotics research. Yet, generating bindings for large codebases is a tedious
+process that creates a heavy burden for a small group of maintainers. In this work, we investigate
+the use of Large Language Models (LLMs) to assist in generating nanobind wrappers, with human
+experts kept in the loop. Our workflow mirrors the structure of the C++ codebase, scaffolds empty
+wrapper files, and employs LLMs to fill in binding definitions. Experts then review and refine the
+generated code to ensure correctness, compatibility, and performance. Through a case study on a
+large C++ motion planning library, we document common failure modes, including mismanaging shared
+pointers, overloads, and trampolines, and show how in-context examples and careful prompt design
+improve reliability. Experiments demonstrate that the resulting bindings achieve runtime performance
+comparable to legacy solutions. Beyond this case study, our results provide general lessons for
+applying LLMs to binding generation in large-scale C++ projects.
+

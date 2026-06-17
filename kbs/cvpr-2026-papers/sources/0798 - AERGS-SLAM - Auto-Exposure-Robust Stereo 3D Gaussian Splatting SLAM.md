@@ -1,0 +1,43 @@
+---
+doc_type: source
+venue: CVPR 2026
+paper_index: 798
+---
+
+# 0798. AERGS-SLAM: Auto-Exposure-Robust Stereo 3D Gaussian Splatting SLAM
+
+## Provenance
+
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_AERGS-SLAM_Auto-Exposure-Robust_Stereo_3D_Gaussian_Splatting_SLAM_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Zhou_AERGS-SLAM_Auto-Exposure-Robust_Stereo_3D_Gaussian_Splatting_SLAM_CVPR_2026_paper.pdf
+- Authors: Zhou, Zhiyu, Hui, Feng, Liu, Yu
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/0798 - AERGS-SLAM - Auto-Exposure-Robust Stereo 3D Gaussian Splatting SLAM]]
+
+## Concepts
+
+- [[concepts/3d-gaussian-splatting|3D Gaussian Splatting]]
+- [[concepts/gaussian-splatting|Gaussian Splatting]]
+- [[concepts/slam|SLAM]]
+- [[concepts/visual-slam|Visual SLAM]]
+
+## Abstract
+
+3D Gaussian splatting (3DGS) has emerged as a revolutionary scene representation in simultaneous
+localization and mapping (SLAM) research. However, existing research on 3DGS-based SLAM fails to
+accurately address the appearance variations induced by camera auto-exposure in prevalent real-world
+scenarios, resulting in reduced localization and photorealistic mapping accuracy. To address this
+issue, we propose a stereo auto-exposure-robust Gaussian splatting SLAM (AERGS-SLAM), a framework
+robust to such variations and enables both reliable localization and exposure-controlled
+photorealistic mapping. Our key contributions are two fold. Firstly, we propose a camera exposure
+network to model the camera exposure process, which we integrate with Gaussian splatting to achieve
+exposure-controlled novel view synthesis. Secondly, we exploit an illumination-robust geometric
+feature for localization and Gaussian map initialization, enhancing localization accuracy under
+exposure-varying scenarios. Extensive experiments on public datasets and our self-collected
+real-world dataset demonstrate that AERGS-SLAM outperforms baselines in both localization
+performance and photorealistic mapping quality. Our code is available at:
+https://github.com/zzy-2021/AERGS-SLAM.
+

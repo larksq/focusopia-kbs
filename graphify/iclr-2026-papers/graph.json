@@ -1,0 +1,229 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "ICLR 2026 accepted papers lightweight source library shard 0001",
+      "file_type": "document",
+      "source_file": "raw/iclr-2026-papers-lite__shard-0001.md",
+      "source_location": null,
+      "note_kind": "raw",
+      "source_path": "kbs/iclr-2026-papers",
+      "id": "note_f061621701e8a49c",
+      "community": 21
+    },
+    {
+      "label": "ICLR 2026 accepted papers lightweight source library shard 0002",
+      "file_type": "document",
+      "source_file": "raw/iclr-2026-papers-lite__shard-0002.md",
+      "source_location": null,
+      "note_kind": "raw",
+      "source_path": "kbs/iclr-2026-papers",
+      "id": "note_91bd63133b6b3f94",
+      "community": 12
+    },
+    {
+      "label": "ICLR 2026 accepted papers lightweight source library shard 0003",
+      "file_type": "document",
+      "source_file": "raw/iclr-2026-papers-lite__shard-0003.md",
+      "source_location": null,
+      "note_kind": "raw",
+      "source_path": "kbs/iclr-2026-papers",
+      "id": "note_c53abe303f85707d",
+      "community": 16
+    },
+    {
+      "label": "ICLR 2026 accepted papers lightweight source library shard 0004",
+      "file_type": "document",
+      "source_file": "raw/iclr-2026-papers-lite__shard-0004.md",
+      "source_location": null,
+      "note_kind": "raw",
+      "source_path": "kbs/iclr-2026-papers",
+      "id": "note_edd744c129ab97e8",
+      "community": 20
+    },
+    {
+      "label": "ICLR 2026 accepted papers lightweight source library shard 0005",
+      "file_type": "document",
+      "source_file": "raw/iclr-2026-papers-lite__shard-0005.md",
+      "source_location": null,
+      "note_kind": "raw",
+      "source_path": "kbs/iclr-2026-papers",
+      "id": "note_38b564a0fb27dedd",
+      "community": 7
+    },
+    {
+      "label": "Benchmarks and Evaluation for AI Systems",
+      "file_type": "document",
+      "source_file": "wiki/concepts/benchmarks-and-evaluation.md",
+      "source_location": null,
+      "note_kind": "wiki",
+      "source_path": "kbs/iclr-2026-papers",
+      "id": "note_0b5cd3a285bebd10",
+      "community": 1
+    },
+    {
+      "label": "Generative Models",
+      "file_type": "document",
+      "source_file": "wiki/concepts/generative-models.md",
+      "source_location": null,
+      "note_kind": "wiki",
+      "source_path": "kbs/iclr-2026-papers",
+      "id": "note_87c71e02d355b00c",
+      "community": 9
+    },
+    {
+      "label": "LLM Reasoning, Alignment, and Safety",
+      "file_type": "document",
+      "source_file": "wiki/concepts/llm-reasoning-and-alignment.md",
+      "source_location": null,
+      "note_kind": "wiki",
+      "source_path": "kbs/iclr-2026-papers",
+      "id": "note_99b7506428390709",
+      "community": 14
+    },
+    {
+      "label": "Mechanistic Interpretability",
+      "file_type": "document",
+      "source_file": "wiki/concepts/mechanistic-interpretability.md",
+      "source_location": null,
+      "note_kind": "wiki",
+      "source_path": "kbs/iclr-2026-papers",
+      "id": "note_0abe92029dabf382",
+      "community": 0
+    },
+    {
+      "label": "Reinforcement Learning for Adaptation and Control",
+      "file_type": "document",
+      "source_file": "wiki/concepts/reinforcement-learning-for-adaptation.md",
+      "source_location": null,
+      "note_kind": "wiki",
+      "source_path": "kbs/iclr-2026-papers",
+      "id": "note_23c9fa7439671353",
+      "community": 4
+    },
+    {
+      "label": "Scientific Machine Learning",
+      "file_type": "document",
+      "source_file": "wiki/concepts/scientific-ml.md",
+      "source_location": null,
+      "note_kind": "wiki",
+      "source_path": "kbs/iclr-2026-papers",
+      "id": "note_89ae38aa6d7d1f1e",
+      "community": 10
+    },
+    {
+      "label": "Knowledge Base Index",
+      "file_type": "document",
+      "source_file": "wiki/index.md",
+      "source_location": null,
+      "note_kind": "wiki",
+      "source_path": "kbs/iclr-2026-papers",
+      "id": "note_95c91b0f1eb11ba7",
+      "community": 13
+    },
+    {
+      "label": "Operations Log",
+      "file_type": "document",
+      "source_file": "wiki/log.md",
+      "source_location": null,
+      "note_kind": "wiki",
+      "source_path": "kbs/iclr-2026-papers",
+      "id": "note_8f6d6b5b89ab84b1",
+      "community": 11
+    },
+    {
+      "label": "ICLR 2026 accepted papers lightweight source library shard 0001",
+      "file_type": "document",
+      "source_file": "wiki/sources/iclr-2026-papers-lite__shard-0001.md",
+      "source_location": null,
+      "note_kind": "wiki",
+      "source_path": "kbs/iclr-2026-papers",
+      "id": "note_247a0bfa5d3c31b8",
+      "community": 5
+    },
+    {
+      "label": "ICLR 2026 accepted papers lightweight source library shard 0002",
+      "file_type": "document",
+      "source_file": "wiki/sources/iclr-2026-papers-lite__shard-0002.md",
+      "source_location": null,
+      "note_kind": "wiki",
+      "source_path": "kbs/iclr-2026-papers",
+      "id": "note_d0d5503a8f80ac17",
+      "community": 17
+    },
+    {
+      "label": "ICLR 2026 accepted papers lightweight source library shard 0003",
+      "file_type": "document",
+      "source_file": "wiki/sources/iclr-2026-papers-lite__shard-0003.md",
+      "source_location": null,
+      "note_kind": "wiki",
+      "source_path": "kbs/iclr-2026-papers",
+      "id": "note_b140a47fb0ed58a4",
+      "community": 15
+    },
+    {
+      "label": "ICLR 2026 accepted papers lightweight source library shard 0004",
+      "file_type": "document",
+      "source_file": "wiki/sources/iclr-2026-papers-lite__shard-0004.md",
+      "source_location": null,
+      "note_kind": "wiki",
+      "source_path": "kbs/iclr-2026-papers",
+      "id": "note_3d9438369ed28a7a",
+      "community": 8
+    },
+    {
+      "label": "ICLR 2026 accepted papers lightweight source library shard 0005",
+      "file_type": "document",
+      "source_file": "wiki/sources/iclr-2026-papers-lite__shard-0005.md",
+      "source_location": null,
+      "note_kind": "wiki",
+      "source_path": "kbs/iclr-2026-papers",
+      "id": "note_0f8d992d34602e54",
+      "community": 2
+    },
+    {
+      "label": "ICLR 2026 Accepted Papers Lightweight Source Library \u2014 Shard 0001",
+      "file_type": "document",
+      "source_file": "wiki/summaries/iclr-2026-papers-lite__shard-0001.md",
+      "source_location": null,
+      "note_kind": "wiki",
+      "source_path": "kbs/iclr-2026-papers",
+      "id": "note_d99a04737030f34e",
+      "community": 18
+    },
+    {
+      "label": "ICLR 2026 Accepted Papers \u2014 Shard 0002",
+      "file_type": "document",
+      "source_file": "wiki/summaries/iclr-2026-papers-lite__shard-0002.md",
+      "source_location": null,
+      "note_kind": "wiki",
+      "source_path": "kbs/iclr-2026-papers",
+      "id": "note_dd7c4a2694bda610",
+      "community": 19
+    },
+    {
+      "label": "ICLR 2026 Accepted Papers \u2014 Shard 0003",
+      "file_type": "document",
+      "source_file": "wiki/summaries/iclr-2026-papers-lite__shard-0003.md",
+      "source_location": null,
+      "note_kind": "wiki",
+      "source_path": "kbs/iclr-2026-papers",
+      "id": "note_147fd978b54d01ab",
+      "community": 3
+    },
+    {
+      "label": "ICLR 2026 Accepted Papers Lightweight Source Library \u2014 Shard 0004",
+      "file_type": "document",
+      "source_file": "wiki/summaries/iclr-2026-papers-lite__shard-0004.md",
+      "source_location": null,
+      "note_kind": "wiki",
+      "source_path": "kbs/iclr-2026-papers",
+      "id": "note_273d5ab9e5d79f79",
+      "community": 6
+    }
+  ],
+  "links": [],
+  "hyperedges": []
+}

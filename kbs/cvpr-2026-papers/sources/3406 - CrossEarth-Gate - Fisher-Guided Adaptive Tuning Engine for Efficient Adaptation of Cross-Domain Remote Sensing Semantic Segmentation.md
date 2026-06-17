@@ -1,0 +1,43 @@
+---
+doc_type: source
+venue: CVPR 2026
+paper_index: 3406
+---
+
+# 3406. CrossEarth-Gate: Fisher-Guided Adaptive Tuning Engine for Efficient Adaptation of Cross-Domain Remote Sensing Semantic Segmentation
+
+## Provenance
+
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Cao_CrossEarth-Gate_Fisher-Guided_Adaptive_Tuning_Engine_for_Efficient_Adaptation_of_Cross-Domain_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Cao_CrossEarth-Gate_Fisher-Guided_Adaptive_Tuning_Engine_for_Efficient_Adaptation_of_Cross-Domain_CVPR_2026_paper.pdf
+- Authors: Cao, Shilei, Gong, Ziyang, Lin, Hehai, Liu, Yang, Cheng, Jiashun, Hu, Xiaoxing, Liang, Haoyuan, Li, Guowen, Qin, Chengwei, Cheng, Hong, Yang, Xue, Zheng, Juepeng, Fu, Haohuan
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/3406 - CrossEarth-Gate - Fisher-Guided Adaptive Tuning Engine for Efficient Adaptation of Cross-Domain Remote Sensing Semantic Segmentation]]
+
+## Concepts
+
+- [[concepts/domain-adaptation|Domain Adaptation]]
+- [[concepts/parameter-efficient-fine-tuning|Parameter-Efficient Fine-Tuning]]
+- [[concepts/remote-sensing|Remote Sensing]]
+- [[concepts/semantic-segmentation|Semantic Segmentation]]
+
+## Abstract
+
+In Remote Sensing (RS), Parameter-Efficient Fine-Tuning (PEFT) has emerged as a key approach to
+activate the generalizable representation ability of foundation models for downstream tasks.
+However, existing specialized PEFT methods often fail when applied to large-scale Earth observation
+tasks, as they are unable to fully handle the multifaceted and unpredictable domain gaps (e.g.,
+spatial, semantic, and frequency shifts) inherent in RS data. To overcome this, we propose
+CrossEarth-Gate, which introduces two primary contributions. First, we establish a comprehensive RS
+module toolbox to address multifaceted domain gaps, comprising spatial, semantic, and frequency
+modules. Second, we develop a Fisher-guided adaptive selection mechanism that operates on this
+toolbox. This selection is guided by Fisher Information to quantify each module's importance by
+measuring its contribution to the task-specific gradient flow. It dynamically activates only the
+most critical modules at the appropriate layers, guiding the gradient flow to maximize adaptation
+effectiveness and efficiency. Comprehensive experiments validate the efficacy and generalizability
+of our method, where CrossEarth-Gate achieves state-of-the-art performance on 16 out of 18
+cross-domain benchmarks for RS semantic segmentation.
+

@@ -1,0 +1,51 @@
+---
+doc_type: short
+full_text: sources/0486 - Any Resolution Any Geometry - From Multi-View To Multi-Patch.md
+---
+
+# 0486. Any Resolution Any Geometry: From Multi-View To Multi-Patch
+
+**Source type:** CVPR 2026 accepted paper
+**Paper title:** Any Resolution Any Geometry: From Multi-View To Multi-Patch
+**Venue:** CVPR 2026
+**Source links:**
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Cui_Any_Resolution_Any_Geometry_From_Multi-View_To_Multi-Patch_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Cui_Any_Resolution_Any_Geometry_From_Multi-View_To_Multi-Patch_CVPR_2026_paper.pdf
+
+## Abstract-backed summary
+
+Joint estimation of surface normals and depth is essential for holistic 3D scene understanding, yet
+high-resolution prediction remains difficult due to the trade-off between preserving fine local
+detail and maintaining global consistency. To address this challenge, we propose the Ultra
+Resolution Geometry Transformer (URGT), which adapts the Visual Geometry Grounded Transformer (VGGT)
+into a unified multi-patch transformer for monocular high-resolution depth-normal estimation. A
+single high-resolution image is partitioned into patches that are augmented with coarse depth and
+normal priors from pre-trained models, and jointly processed in a single forward pass to predict
+refined geometric outputs. Global coherence is enforced through cross-patch attention, which enables
+long-range geometric reasoning and seamless propagation of information across patches within a
+shared backbone. To further enhance spatial robustness, we introduce a GridMix patch sampling
+strategy that probabilistically samples grid configurations during training, improving inter-patch
+consistency and generalization. Our method achieves state-of-the-art results on UnrealStereo4K,
+jointly improving depth and normal estimation---reducing AbsRel from 0.0582 to 0.0291, RMSE from
+2.17 to 1.31, and lowering mean angular error from 23.36deg to 18.27deg--while producing sharper and
+more stable geometry. The proposed multi-patch framework also demonstrates strong zero-shot and
+cross-domain generalization and scales effectively to very high resolutions, offering an efficient
+and extensible solution for high-quality geometry refinement.
+
+## Key concepts
+
+- [[concepts/cross-view-correspondence|Cross-View Correspondence]]
+- [[concepts/multi-view-clustering|Multi-View Clustering]]
+- [[concepts/multi-view-reconstruction|Multi-View Reconstruction]]
+- [[concepts/spatial-reasoning|Spatial Reasoning]]
+
+## Source note
+
+- [[sources/0486 - Any Resolution Any Geometry - From Multi-View To Multi-Patch]]
+
+## Notes
+
+- The paper is an accepted CVPR 2026 contribution.
+- The local PDF was not downloaded; the CVF PDF URL is preserved for provenance.
+- Authors: Cui, Wenqing, Li, Zhenyu, Lavreniuk, Mykola, Shi, Jian, Idoughi, Ramzi, Tang, Xiangjun, Wonka, Peter
+

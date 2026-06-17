@@ -1,0 +1,49 @@
+---
+doc_type: short
+full_text: sources/0511 - Revisiting the Necessity of Lengthy Chain-of-Thought in Vision-centric Reasoning Generalization.md
+---
+
+# 0511. Revisiting the Necessity of Lengthy Chain-of-Thought in Vision-centric Reasoning Generalization
+
+**Source type:** CVPR 2026 accepted paper
+**Paper title:** Revisiting the Necessity of Lengthy Chain-of-Thought in Vision-centric Reasoning Generalization
+**Venue:** CVPR 2026
+**Source links:**
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Du_Revisiting_the_Necessity_of_Lengthy_Chain-of-Thought_in_Vision-centric_Reasoning_Generalization_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Du_Revisiting_the_Necessity_of_Lengthy_Chain-of-Thought_in_Vision-centric_Reasoning_Generalization_CVPR_2026_paper.pdf
+
+## Abstract-backed summary
+
+We study how different Chain-of-Thought (CoT) designs affect the acquisition of the generalizable
+visual reasoning ability in vision-language models (VLMs). While CoT data, especially long or visual
+CoT such as "think with image", has been widely used to supervise intermediate reasoning, it remains
+unclear why specific CoT designs help and which ones truly support generalizable reasoning. To
+systematically evaluate this, we focus on a controlled maze-solving task where reasoning rules are
+fully visual, difficulty can be tuned by grid size, and all the intermediate steps can be
+automatically generated. Using Qwen2.5-VL-7B under a standard SFT-then-RL pipeline, we compare three
+representative CoT formats: Language CoT, Grounding CoT (with spatial coordinate trajectories), and
+Visual CoT (with image manipulations). Our experiments reveal that visual and longer CoT mainly
+accelerate convergence but do not lift the final performance ceiling; concise CoT containing only
+essential grounding steps outperforms longer traces; and, strikingly, CoT retaining only the minimal
+grounding results generalizes best across different maze sizes. We further validate these insights
+on other vision-centric tasks. These findings highlight a "short is long" effect and provide
+practical guidance for constructing more generalizable SFT datasets for visual reasoning. Our code
+and data will be publicly released at https://github.com/RUCAIBox/Revisiting-Visual-CoT.
+
+## Key concepts
+
+- [[concepts/ai-generated-image-detection|AI-Generated Image Detection]]
+- [[concepts/multimodal-reasoning|Multimodal Reasoning]]
+- [[concepts/vision-language-models|Vision-Language Models]]
+- [[concepts/visual-reasoning|Visual Reasoning]]
+
+## Source note
+
+- [[sources/0511 - Revisiting the Necessity of Lengthy Chain-of-Thought in Vision-centric Reasoning Generalization]]
+
+## Notes
+
+- The paper is an accepted CVPR 2026 contribution.
+- The local PDF was not downloaded; the CVF PDF URL is preserved for provenance.
+- Authors: Du, Yifan, Zhou, Kun, Min, Yingqian, Ling, Yue, Zhao, Wayne Xin, Wu, Youbin, Wen, Ji-Rong
+

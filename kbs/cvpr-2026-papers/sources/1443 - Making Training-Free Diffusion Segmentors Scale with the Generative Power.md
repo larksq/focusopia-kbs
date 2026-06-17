@@ -1,0 +1,45 @@
+---
+doc_type: source
+venue: CVPR 2026
+paper_index: 1443
+---
+
+# 1443. Making Training-Free Diffusion Segmentors Scale with the Generative Power
+
+## Provenance
+
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Meng_Making_Training-Free_Diffusion_Segmentors_Scale_with_the_Generative_Power_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Meng_Making_Training-Free_Diffusion_Segmentors_Scale_with_the_Generative_Power_CVPR_2026_paper.pdf
+- Authors: Meng, Benyuan, Xu, Qianqian, Wang, Zitai, Cao, Xiaochun, Huang, Longtao, Huang, Qingming
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/1443 - Making Training-Free Diffusion Segmentors Scale with the Generative Power]]
+
+## Concepts
+
+- [[concepts/diffusion-models|Diffusion Models]]
+- [[concepts/open-vocabulary-recognition|Open-Vocabulary Recognition]]
+- [[concepts/semantic-segmentation|Semantic Segmentation]]
+- [[concepts/text-to-image-generation|Text-to-Image Generation]]
+
+## Abstract
+
+As powerful generative models, text-to-image diffusion models have recently been explored for
+discriminative tasks. A line of research focuses on adapting a pre-trained diffusion model to
+semantic segmentation without any further training, leading to training-free diffusion segmentors.
+These methods typically rely on cross-attention maps from the model's attention layers, which are
+assumed to capture semantic relationships between image pixels and text tokens. Ideally, such
+approaches should benefit from more powerful diffusion models, i.e., stronger generative capability
+should lead to better segmentation. However, we observe that existing methods often fail to scale
+accordingly. To understand this issue, we identify two underlying gaps: (i) Cross-attention is
+computed across multiple heads and layers, but there exists a discrepancy between these individual
+attention maps and a unified global representation. (ii) Even when a global map is available, it
+does not directly translate to accurate semantic correlation for segmentation, due to score
+imbalances among different text tokens. To bridge these gaps, we propose two techniques: auto
+aggregation and per-pixel rescaling, which together enable training-free segmentation to better
+leverage generative capability. We evaluate our approach on standard semantic segmentation
+benchmarks and further integrate it into a generative technique, demonstrating both improved
+performance and broad applicability. Codes are at https://github.com/Darkbblue/goca.
+

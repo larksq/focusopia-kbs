@@ -1,0 +1,40 @@
+---
+doc_type: source
+venue: ICRA 2026
+paper_index: 164
+---
+
+# 0164. DRUM: Diffusion-Based Raydrop-Aware Unpaired Mapping for Sim2Real LiDAR Segmentation
+
+## Provenance
+
+- arXiv: http://arxiv.org/abs/2603.26263v1
+- PDF: https://arxiv.org/pdf/2603.26263v1
+- Authors: Tomoya Miyawaki, Kazuto Nakashima, Yumi Iwashita, Ryo Kurazume
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/0164 - DRUM - Diffusion-Based Raydrop-Aware Unpaired Mapping for Sim2Real LiDAR Segmentation]]
+
+## Concepts
+
+- [[concepts/address-this|Address This]]
+- [[concepts/mobile-robots|Mobile Robots]]
+- [[concepts/point-clouds|Point Clouds]]
+- [[concepts/pre-trained|Pre Trained]]
+
+## Abstract
+
+LiDAR-based semantic segmentation is a key component for autonomous mobile robots, yet large-scale
+annotation of LiDAR point clouds is prohibitively expensive and time-consuming. Although simulators
+can provide labeled synthetic data, models trained on synthetic data often underperform on
+real-world data due to a data-level domain gap. To address this issue, we propose DRUM, a novel
+Sim2Real translation framework. We leverage a diffusion model pre-trained on unlabeled real-world
+data as a generative prior and translate synthetic data by reproducing two key measurement
+characteristics: reflectance intensity and raydrop noise. To improve sample fidelity, we introduce a
+raydrop-aware masked guidance mechanism that selectively enforces consistency with the input
+synthetic data while preserving realistic raydrop noise induced by the diffusion prior. Experimental
+results demonstrate that DRUM consistently improves Sim2Real performance across multiple
+representations of LiDAR data. The project page is available at https://miya-tomoya.github.io/drum.
+

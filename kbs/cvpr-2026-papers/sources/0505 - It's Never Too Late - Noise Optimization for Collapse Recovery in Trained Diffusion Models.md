@@ -1,0 +1,36 @@
+---
+doc_type: source
+venue: CVPR 2026
+paper_index: 505
+---
+
+# 0505. It's Never Too Late: Noise Optimization for Collapse Recovery in Trained Diffusion Models
+
+## Provenance
+
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Harrington_Its_Never_Too_Late_Noise_Optimization_for_Collapse_Recovery_in_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Harrington_Its_Never_Too_Late_Noise_Optimization_for_Collapse_Recovery_in_CVPR_2026_paper.pdf
+- Authors: Harrington, Anne, Koepke, A. Sophia, Karthik, Shyamgopal, Darrell, Trevor, Efros, Alexei A.
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/0505 - It's Never Too Late - Noise Optimization for Collapse Recovery in Trained Diffusion Models]]
+
+## Concepts
+
+- [[concepts/diffusion-models|Diffusion Models]]
+- [[concepts/text-to-image-generation|Text-to-Image Generation]]
+
+## Abstract
+
+Contemporary text-to-image models exhibit a surprising degree of mode collapse, as can be seen when
+sampling several images given the same text prompt. Previous work has attempted to address this
+issue by steering the model using guidance mechanisms, or by generating a large pool of candidates
+and refining them. In this work, we take a different direction and aim for diversity in generations
+via noise optimization. Specifically, we show that a simple noise optimization objective can
+mitigate mode collapse while preserving the fidelity of the base model. We also analyze the
+frequency characteristics of the noise and show that alternative noise initializations with
+different frequency profiles can improve both optimization and search. Our experiments demonstrate
+that noise optimization yields superior results in terms of generation quality and diversity.
+

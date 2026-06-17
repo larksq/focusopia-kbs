@@ -1,0 +1,15 @@
+{
+  "name": "focusopia-kbs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:data": "node tools/build-site-data.mjs",
+    "serve": "firebase emulators:start --only hosting",
+    "deploy": "firebase deploy --only hosting"
+  },
+  "devDependencies": {
+    "firebase-tools": "^15.20.0"
+  }
+}
+

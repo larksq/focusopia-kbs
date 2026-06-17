@@ -1,0 +1,50 @@
+---
+doc_type: short
+full_text: sources/0103 - High-Quality and Efficient Turbulence Mitigation with Events.md
+---
+
+# 0103. High-Quality and Efficient Turbulence Mitigation with Events
+
+**Source type:** CVPR 2026 accepted paper
+**Paper title:** High-Quality and Efficient Turbulence Mitigation with Events
+**Venue:** CVPR 2026
+**Source links:**
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_High-Quality_and_Efficient_Turbulence_Mitigation_with_Events_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_High-Quality_and_Efficient_Turbulence_Mitigation_with_Events_CVPR_2026_paper.pdf
+
+## Abstract-backed summary
+
+Turbulence mitigation (TM) is highly ill-posed due to the stochastic nature of atmospheric
+turbulence. Most methods rely on multiple frames recorded by conventional cameras to capture stable
+patterns in natural scenarios. However, they inevitably suffer from a trade-off between accuracy and
+efficiency: more frames enhance restoration at the cost of higher system latency and larger data
+overhead. Event cameras, equipped with microsecond temporal resolution and efficient sensing of
+dynamic changes, offer an opportunity to break the bottleneck. In this work, we present EHETM, a
+high-quality and efficient TM method inspired by the superiority of events to model motions in
+continuous sequences. We discover two key phenomena: (1) turbulence-induced events exhibit distinct
+polarity alternation correlated with sharp image gradients, providing structural cues for restoring
+scenes; and (2) dynamic objects form spatiotemporally coherent "event tubes" in contrast to
+irregular patterns within turbulent events, providing motion priors for disentangling objects from
+turbulence. Based on these insights, we design two complementary modules that respectively leverage
+polarity-weighted gradients for scene refinement and event-tube constraints for motion decoupling,
+achieving high-quality restoration with few frames. Furthermore, we construct two real-world
+event-frame turbulence datasets covering atmospheric and thermal cases. Extensive experiments show
+that EHETM outperforms SOTA methods, especially under scenes with dynamic objects, while reducing
+data overhead and system latency by approximately 77.3% and 89.5%, respectively.
+
+## Key concepts
+
+- [[concepts/event-cameras|Event Cameras]]
+- [[concepts/event-based-vision|Event-Based Vision]]
+- [[concepts/image-restoration|Image Restoration]]
+
+## Source note
+
+- [[sources/0103 - High-Quality and Efficient Turbulence Mitigation with Events]]
+
+## Notes
+
+- The paper is an accepted CVPR 2026 contribution.
+- The local PDF was not downloaded; the CVF PDF URL is preserved for provenance.
+- Authors: Zhang, Xiaoran, Ding, Jian, Duan, Yuxing, Liu, Haoyue, Chen, Gang, Chang, Yi, Yan, Luxin
+

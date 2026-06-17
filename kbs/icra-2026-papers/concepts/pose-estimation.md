@@ -1,0 +1,65 @@
+---
+doc_type: concept
+paper_count: 53
+---
+
+# Pose Estimation
+
+Pose Estimation is a recurring technical theme among ICRA 2026 arXiv-matched accepted papers, identified from paper titles, abstracts, keywords, and arXiv categories.
+
+## Linked papers
+
+- [[summaries/0013 - DKPMV - Dense Keypoints Fusion from Multi-View RGB Frames for 6D Pose Estimation of Textureless Objects]]
+- [[summaries/0020 - Dr-PoGO - Direct Radar Pose-Graph Optimization]]
+- [[summaries/0024 - FORM - Fixed-Lag Odometry with Reparative Mapping Utilizing Rotating LiDAR Sensors]]
+- [[summaries/0091 - Unified Meta-Representation and Feedback Calibration for General Disturbance Estimation]]
+- [[summaries/0101 - Modeling 3D Pedestrian-Vehicle Interactions for Vehicle-Conditioned Pose Forecasting]]
+- [[summaries/0112 - Coupled Particle Filters for Robust Affordance Estimation]]
+- [[summaries/0155 - Color-Pair Guided Robust Zero-Shot 6D Pose Estimation and Tracking of Cluttered Objects on Edge Devices]]
+- [[summaries/0200 - Robotic Classification of Divers� Swimming States Using Visual Pose Keypoints As IMUs]]
+- [[summaries/0203 - Learning to Anchor Visual Odometry - KAN-Based Pose Regression for Planetary Landing]]
+- [[summaries/0221 - You Only Pose Once - A Minimalist's Detection Transformer for Monocular RGB Category-Level 9D Multi-Object Pose Estimation]]
+- [[summaries/0225 - RESPLE - Recursive Spline Estimation for LiDAR-Based Odometry]]
+- [[summaries/0236 - Gust Estimation and Rejection with a Disturbance Observer for Proprioceptive Underwater Soft Morphing Wings]]
+- [[summaries/0251 - Overlapping Domain Decomposition for Distributed Pose Graph Optimization]]
+- [[summaries/0255 - Metric, Inertially Aligned Monocular State Estimation Via Kinetodynamic Priors]]
+- [[summaries/0284 - Keypoint-Based Dynamic Object 6-DoF Pose Tracking Via Event Camera]]
+- [[summaries/0298 - Benchmarking the Effects of Object Pose Estimation and Reconstruction on Robotic Grasping Success]]
+- [[summaries/0321 - Category-Level Object Shape and Pose Estimation in Less Than a Millisecond]]
+- [[summaries/0360 - SINGER - An Onboard Generalist Vision-Language Navigation Policy for Drones]]
+- [[summaries/0366 - MipSLAM - Alias-Free Gaussian Splatting SLAM]]
+- [[summaries/0397 - Simultaneous Extrinsic Contact and In-Hand Pose Estimation Via Distributed Tactile Sensing]]
+- [[summaries/0423 - Cooperative Payload Estimation by a Team of Mocobots]]
+- [[summaries/0428 - HIPPo - Harnessing Image-To-3D Priors for Model-Free Zero-Shot 6D Pose Estimation]]
+- [[summaries/0442 - Semi-SMD - Semi-Supervised Metric Depth Estimation Via Surrounding Cameras for Autonomous Driving]]
+- [[summaries/0467 - Human-Interpretable Uncertainty Explanations for Point Cloud Registration]]
+- [[summaries/0469 - Active Tactile Exploration for Rigid Body Pose and Shape Estimation]]
+- [[summaries/0472 - Good Weights - Proactive, Adaptive Dead Reckoning Fusion for Continuous and Robust Visual SLAM]]
+- [[summaries/0510 - SE(3)-PoseFlow - Estimating 6D Pose Distributions for Uncertainty-Aware Robotic Manipulation]]
+- [[summaries/0524 - Constraint Manifold Exploration for Efficient Continuous Coverage Estimation]]
+- [[summaries/0612 - Robust Visual Localization in Compute-Constrained Environments by Salient Edge Rendering and Weighted Hamming Similarity]]
+- [[summaries/0648 - DINO-VO - A Feature-Based Visual Odometry Leveraging a Visual Foundation Model]]
+- [[summaries/0653 - Denoising Particle Filters - Learning State Estimation with Single-Step Objectives]]
+- [[summaries/0669 - TreeLoc - 6-DoF LiDAR Global Localization in Forests Via Inter-Tree Geometric Matching]]
+- [[summaries/0727 - HAND Me the Data - Fast Robot Adaptation Via Hand Path Retrieval]]
+- [[summaries/0738 - RoboPCA - Pose-Centered Affordance Learning from Human Demonstrations for Robot Manipulation]]
+- [[summaries/0741 - Self-Supervised Domain Adaptation for Visual 3D Pose Estimation of Nano-Drone Racing Gates by Enforcing Geometric Consistency]]
+- [[summaries/0745 - IndustryShapes - An RGB-D Benchmark Dataset for 6D Object Pose Estimation of Industrial Assembly Components and Tools]]
+- [[summaries/0769 - GRS-SLAM3R - Real-Time Dense SLAM with Gated Recurrent State]]
+- [[summaries/0790 - FastViDAR - Real-Time Omnidirectional Depth Estimation Via Alternative Hierarchical Attention]]
+- [[summaries/0833 - MSG-Loc - Multi-Label Likelihood-Based Semantic Graph Matching for Object-Level Global Localization]]
+- [[summaries/0886 - DroneKey++ - A Size Prior-Free Method and New Benchmark for Drone 3D Pose Estimation from Sequential Images]]
+- [[summaries/0942 - Reformulating AI-Based Multi-Object Relative State Estimation for Aleatoric Uncertainty-Based Outlier Rejection of Partial Measurements]]
+- [[summaries/1042 - InvariantCloud - A Globally Invariant, Uniquely Indexed Point Cloud Framework for Robust 6-DoF Tactile Pose Tracking]]
+- [[summaries/1046 - TCB-VIO - Tightly-Coupled Focal-Plane Binary-Enhanced Visual Inertial Odometry]]
+- [[summaries/1068 - Sensor Query Schedule and Sensor Noise Covariances for Accuracy-Constrained Trajectory Estimation]]
+- [[summaries/1078 - STITCH 2.0 - Extending Augmented Suturing with EKF Needle Estimation and Thread Management]]
+- [[summaries/1090 - Aleatoric Uncertainty from AI-Based 6D Object Pose Predictors for Object-Relative State Estimation]]
+- [[summaries/1112 - Deep Visual Odometry for Stereo Event Cameras]]
+- [[summaries/1146 - Finding an Initial Probe Pose in Teleoperated Robotic Echocardiography Via 2D LiDAR-Based 3D Reconstruction]]
+- [[summaries/1167 - Markerless Robot Detection and 6D Pose Estimation for Multi-Agent SLAM]]
+- [[summaries/1205 - PROFusion - Robust and Accurate Dense Reconstruction Via Camera Pose Regression and Optimization]]
+- [[summaries/1229 - FW-NKF - Frequency-Weighted Neural Kalman Filters]]
+- [[summaries/1232 - TIGeR - Tool-Integrated Geometric Reasoning in Vision-Language Models for Robotics]]
+- [[summaries/1239 - SVN-ICP - Uncertainty Estimation of ICP-Based LiDAR Odometry Using Stein Variational Newton]]
+

@@ -1,0 +1,50 @@
+---
+doc_type: short
+full_text: sources/0627 - TeNet - Text-To-Network for Compact Policy Synthesis.md
+---
+
+# 0627. TeNet: Text-To-Network for Compact Policy Synthesis
+
+**Source type:** ICRA 2026 accepted arXiv paper
+**Paper title:** TeNet: Text-To-Network for Compact Policy Synthesis
+**Venue:** ICRA 2026
+**Source links:**
+- arXiv: http://arxiv.org/abs/2601.15912v1
+- PDF: https://arxiv.org/pdf/2601.15912v1
+
+## Abstract-backed summary
+
+Robots that follow natural-language instructions often either plan at a high level using
+hand-designed interfaces or rely on large end-to-end models that are difficult to deploy for
+real-time control. We propose TeNet (Text-to-Network), a framework for instantiating compact,
+task-specific robot policies directly from natural language descriptions. TeNet conditions a
+hypernetwork on text embeddings produced by a pretrained large language model (LLM) to generate a
+fully executable policy, which then operates solely on low-dimensional state inputs at high control
+frequencies. By using the language only once at the policy instantiation time, TeNet inherits the
+general knowledge and paraphrasing robustness of pretrained LLMs while remaining lightweight and
+efficient at execution time. To improve generalization, we optionally ground language in behavior
+during training by aligning text embeddings with demonstrated actions, while requiring no
+demonstrations at inference time. Experiments on MuJoCo and Meta-World benchmarks show that TeNet
+produces policies that are orders of magnitude smaller than sequence-based baselines, while
+achieving strong performance in both multi-task and meta-learning settings and supporting
+high-frequency control. These results show that text-conditioned hypernetworks offer a practical way
+to build compact, language-driven controllers for ressource-constrained robot control tasks with
+real-time requirements.
+
+## Key concepts
+
+- [[concepts/high-level|High Level]]
+- [[concepts/language-instructions|Language Instructions]]
+- [[concepts/natural-language-instructions|Natural Language Instructions]]
+- [[concepts/policy-that|Policy That]]
+
+## Source note
+
+- [[sources/0627 - TeNet - Text-To-Network for Compact Policy Synthesis]]
+
+## Notes
+
+- The paper is an accepted ICRA 2026 contribution.
+- arXiv PDF URLs are preserved for provenance; PDFs were not bulk-downloaded for this KB. Official PaperCept accepted papers without an arXiv title match were skipped.
+- Authors: Ariyan Bighashdel, Kevin Sebastian Luck
+

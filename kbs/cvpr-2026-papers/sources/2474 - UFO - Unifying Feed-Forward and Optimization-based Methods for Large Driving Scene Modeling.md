@@ -1,0 +1,40 @@
+---
+doc_type: source
+venue: CVPR 2026
+paper_index: 2474
+---
+
+# 2474. UFO: Unifying Feed-Forward and Optimization-based Methods for Large Driving Scene Modeling
+
+## Provenance
+
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Tan_UFO_Unifying_Feed-Forward_and_Optimization-based_Methods_for_Large_Driving_Scene_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Tan_UFO_Unifying_Feed-Forward_and_Optimization-based_Methods_for_Large_Driving_Scene_CVPR_2026_paper.pdf
+- Authors: Tan, Kaiyuan, Shen, Yingying, Zhu, Ziyue, Tu, Mingfei, Zhu, Haohui, Sun, Haiyang, Wang, Bing, Chen, Guang, Ye, Hangjun
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/2474 - UFO - Unifying Feed-Forward and Optimization-based Methods for Large Driving Scene Modeling]]
+
+## Concepts
+
+- [[concepts/autonomous-driving|Autonomous Driving]]
+- [[concepts/compositional-zero-shot-learning|Compositional Zero-Shot Learning]]
+
+## Abstract
+
+Dynamic driving scene modeling is critical for autonomous driving simulation and closed-loop
+learning. While recent feed-forward methods offer fast inference through data-driven priors, they
+struggle with long-range driving sequences due to quadratic complexity in sequence length and
+restrictive assumptions for dynamic objects. We propose UFO, a novel recurrent paradigm that
+combines the strengths of optimization-based and feed-forward methods for efficient long-range 4D
+modeling. Our approach maintains a persistent 4D scene representation composed of scene tokens that
+are progressively refined as new frames arrive, enabling future observations to correct earlier
+uncertain predictions. A visibility-based filtering mechanism exploits the locality of 3D-to-pixel
+correspondence, reducing complexity from quadratic to near-linear in sequence length. For dynamic
+objects, we introduce object pose-guided modeling with learned lifespans, enabling complex
+long-range motion without kinematic assumptions. Experiments on the Waymo Open Dataset demonstrate
+that UFO significantly outperforms both per-scene optimization and feed-forward baselines across 2s,
+8s, and zero-shot 16s sequences.
+

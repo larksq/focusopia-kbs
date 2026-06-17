@@ -1,0 +1,41 @@
+---
+doc_type: source
+venue: ICRA 2026
+paper_index: 235
+---
+
+# 0235. DD-MDN: Human Trajectory Forecasting with Diffusion-Based Dual Mixture Density Networks and Uncertainty Self-Calibration
+
+## Provenance
+
+- arXiv: http://arxiv.org/abs/2602.11214v1
+- PDF: https://arxiv.org/pdf/2602.11214v1
+- Authors: Manuel Hetzel, Kerim Turacan, Hannes Reichert, Konrad Doll, Bernhard Sick
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/0235 - DD-MDN - Human Trajectory Forecasting with Diffusion-Based Dual Mixture Density Networks and Uncertainty Self-Calibration]]
+
+## Concepts
+
+- [[concepts/autonomous-driving|Autonomous Driving]]
+- [[concepts/downstream-tasks|Downstream Tasks]]
+- [[concepts/prior-work-has|Prior Work Has]]
+- [[concepts/trajectory-planning|Trajectory Planning]]
+
+## Abstract
+
+Human Trajectory Forecasting (HTF) predicts future human movements from past trajectories and
+environmental context, with applications in Autonomous Driving, Smart Surveillance, and Human-Robot
+Interaction. While prior work has focused on accuracy, social interaction modeling, and diversity,
+little attention has been paid to uncertainty modeling, calibration, and forecasts from short
+observation periods, which are crucial for downstream tasks such as path planning and collision
+avoidance. We propose DD-MDN, an end-to-end probabilistic HTF model that combines high positional
+accuracy, calibrated uncertainty, and robustness to short observations. Using a few-shot denoising
+diffusion backbone and a dual mixture density network, our method learns self-calibrated residence
+areas and probability-ranked anchor paths, from which diverse trajectory hypotheses are derived,
+without predefined anchors or endpoints. Experiments on the ETH/UCY, SDD, inD, and IMPTC datasets
+demonstrate state-of-the-art accuracy, robustness at short observation intervals, and reliable
+uncertainty modeling. The code is available at: https://github.com/kav-institute/ddmdn.
+

@@ -1,0 +1,9 @@
+{
+  "nodes": 8404,
+  "edges": 37214,
+  "communities": 20,
+  "html": {
+    "written": false,
+    "reason": "Graph has 8404 nodes - too large for HTML viz. Use --no-viz or reduce input size."
+  }
+}

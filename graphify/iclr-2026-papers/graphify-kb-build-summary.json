@@ -1,0 +1,9 @@
+{
+  "nodes": 22,
+  "edges": 0,
+  "communities": 22,
+  "html": {
+    "written": false,
+    "reason": "division by zero"
+  }
+}

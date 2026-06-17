@@ -1,0 +1,180 @@
+{
+  "schemaVersion": "focusopia/graphify-kb-corpus/v1",
+  "generatedAt": "2026-05-12T03:09:43.196Z",
+  "mode": "apply",
+  "sourceVaultPath": "kbs/iclr-2026-papers",
+  "outputRoot": "kbs/iclr-2026-papers",
+  "copied": [
+    {
+      "relativePath": "raw/iclr-2026-papers-lite__shard-0001.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "d91dd5ca6c08a5fad55c55db95a5f866a5a35a3f6f4d4b04daa258556f90df23",
+      "bytes": 204167
+    },
+    {
+      "relativePath": "raw/iclr-2026-papers-lite__shard-0002.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "7de4be354f2a2e959e96d4577166fde96f10108074c7d85c989ab5a3ee09a791",
+      "bytes": 206592
+    },
+    {
+      "relativePath": "raw/iclr-2026-papers-lite__shard-0003.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "8f8a2d152658920cfb32a97ab89c19b7fe03760d383fda217db14846cb0a1dae",
+      "bytes": 208141
+    },
+    {
+      "relativePath": "raw/iclr-2026-papers-lite__shard-0004.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "30f8d9cc2444e9a24507f8700a9287762bd9c6f46f1b9d46c7b2b8ef7f3ed22f",
+      "bytes": 204475
+    },
+    {
+      "relativePath": "raw/iclr-2026-papers-lite__shard-0005.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "ce3a4c7e6f49b9c9370e8e0450897f3f929489452ac0957d88d35fdb709979ae",
+      "bytes": 201684
+    },
+    {
+      "relativePath": "wiki/concepts/benchmarks-and-evaluation.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "96eabaeb99ae29b1d7881175214eb2fbbed3df72932f0d2edebdf81656898f29",
+      "bytes": 20853
+    },
+    {
+      "relativePath": "wiki/concepts/generative-models.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "b7608659c8a34c25411dbec9374a0e2cb913a88fa3897099b1da57fbd2f59f64",
+      "bytes": 16400
+    },
+    {
+      "relativePath": "wiki/concepts/llm-reasoning-and-alignment.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "ca624e1a8f487934e15432ae342e0370c4446e9e1145fae7549241ac2812562a",
+      "bytes": 25431
+    },
+    {
+      "relativePath": "wiki/concepts/mechanistic-interpretability.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "d68dce2fd09c7a6aa194dacad3769a537118dcd4df0a23779ff736ef45c4ba13",
+      "bytes": 12455
+    },
+    {
+      "relativePath": "wiki/concepts/reinforcement-learning-for-adaptation.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "7409cfae43c566d6795387aa050e5f76b3c17bedd4c385e56c629c3696c27fb1",
+      "bytes": 18901
+    },
+    {
+      "relativePath": "wiki/concepts/scientific-ml.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "0bf5a2eea7c41ce9f7739ff2d5308d30a0cc1e160ff2b16373012df5d0e66293",
+      "bytes": 15639
+    },
+    {
+      "relativePath": "wiki/index.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "c92f61ec0ab11322d2dfaffbdcca66ed7b5d7009cc088e2b1c15b3332d3a426b",
+      "bytes": 1377
+    },
+    {
+      "relativePath": "wiki/log.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "2ce033af7a551232a8f371a6f17ba078d6bc30a72116fd7625d81ec181171980",
+      "bytes": 306
+    },
+    {
+      "relativePath": "wiki/sources/iclr-2026-papers-lite__shard-0001.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "d91dd5ca6c08a5fad55c55db95a5f866a5a35a3f6f4d4b04daa258556f90df23",
+      "bytes": 204167
+    },
+    {
+      "relativePath": "wiki/sources/iclr-2026-papers-lite__shard-0002.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "7de4be354f2a2e959e96d4577166fde96f10108074c7d85c989ab5a3ee09a791",
+      "bytes": 206592
+    },
+    {
+      "relativePath": "wiki/sources/iclr-2026-papers-lite__shard-0003.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "8f8a2d152658920cfb32a97ab89c19b7fe03760d383fda217db14846cb0a1dae",
+      "bytes": 208141
+    },
+    {
+      "relativePath": "wiki/sources/iclr-2026-papers-lite__shard-0004.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "30f8d9cc2444e9a24507f8700a9287762bd9c6f46f1b9d46c7b2b8ef7f3ed22f",
+      "bytes": 204475
+    },
+    {
+      "relativePath": "wiki/sources/iclr-2026-papers-lite__shard-0005.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "ce3a4c7e6f49b9c9370e8e0450897f3f929489452ac0957d88d35fdb709979ae",
+      "bytes": 201684
+    },
+    {
+      "relativePath": "wiki/summaries/iclr-2026-papers-lite__shard-0001.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "fc4c3d7c121875865566bb1d4c592b055e4f2f6b3c9a943aa7ac5a2ad92cf543",
+      "bytes": 7607
+    },
+    {
+      "relativePath": "wiki/summaries/iclr-2026-papers-lite__shard-0002.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "595516ccc3b1bbe3e28e670dcf2c20bf5ad60cdf40076cdf0b11f0e89c85845c",
+      "bytes": 8376
+    },
+    {
+      "relativePath": "wiki/summaries/iclr-2026-papers-lite__shard-0003.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "0866f775bacf328c0e18ccde8bfea081beaef35d1fd741261d2e6e18883cbe0e",
+      "bytes": 6403
+    },
+    {
+      "relativePath": "wiki/summaries/iclr-2026-papers-lite__shard-0004.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "65115f4fb4f05240f1b4176c9ef5f3c401b70bd7741a3b8530cbf9bec4187d05",
+      "bytes": 5369
+    }
+  ],
+  "skipped": [
+    {
+      "relativePath": ".openkb",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "reason": "excluded generated/state directory"
+    },
+    {
+      "relativePath": "wiki/AGENTS.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "reason": "excluded generated/state file"
+    }
+  ],
+  "totals": {
+    "copiedFiles": 22,
+    "skippedFiles": 2,
+    "copiedBytes": 2189235
+  }
+}

@@ -1,0 +1,45 @@
+---
+doc_type: source
+venue: CVPR 2026
+paper_index: 3767
+---
+
+# 3767. SunFaded: Illumination-Aware Gaussian Splatting for Dark Scenes with Camera-Mounted Active Lighting
+
+## Provenance
+
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Chang_SunFaded_Illumination-Aware_Gaussian_Splatting_for_Dark_Scenes_with_Camera-Mounted_Active_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Chang_SunFaded_Illumination-Aware_Gaussian_Splatting_for_Dark_Scenes_with_Camera-Mounted_Active_CVPR_2026_paper.pdf
+- Authors: Chang, Wenjie, Ding, Tianle, Yang, Wenfei, Zhang, Tianzhu
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/3767 - SunFaded - Illumination-Aware Gaussian Splatting for Dark Scenes with Camera-Mounted Active Lighting]]
+
+## Concepts
+
+- [[concepts/3d-gaussian-splatting|3D Gaussian Splatting]]
+- [[concepts/gaussian-splatting|Gaussian Splatting]]
+- [[concepts/inverse-rendering|Inverse Rendering]]
+
+## Abstract
+
+Gaussian Splatting has emerged as a popular 3D representation technique, but still struggles with
+appearance inconsistencies, especially in dark scenes that require active illumination (e.g., camera
+flashes or co-moving light sources) to capture usable images, leading to dramatic local appearance
+fluctuations.While existing methods mainly focus on modeling global appearance changes for
+in-the-wild scenes, such as those caused by different times of day or weather conditions, they fail
+to handle the severe variations present in dark scenes with moving light sources.In this paper, we
+propose a novel Gaussian Splatting-based approach for constructing scene representations in dark
+scenes where active light sources are rigidly attached to the camera and move together with
+it.Within this framework, we introduce an illumination-weighted loss function that drives the
+representation toward the underlying unlit scene. Furthermore, instead of adjusting the illumination
+of each individual Gaussian as in prior work, we employ a tile-based shading scheme that operates
+directly on the rendered images, greatly reducing computational cost while explicitly separating
+illumination from intrinsic scene appearance.Additionally, we further refine the learned Gaussian
+representation by combining the recovered unlit scene appearance with an advanced geometric prior
+model, which significantly improves geometric accuracy.Experimental results demonstrate that our
+method achieves superior reconstruction quality in challenging environments compared to
+state-of-the-art techniques.
+

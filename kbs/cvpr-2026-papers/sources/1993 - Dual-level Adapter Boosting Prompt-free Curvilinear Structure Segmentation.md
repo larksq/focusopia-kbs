@@ -1,0 +1,45 @@
+---
+doc_type: source
+venue: CVPR 2026
+paper_index: 1993
+---
+
+# 1993. Dual-level Adapter Boosting Prompt-free Curvilinear Structure Segmentation
+
+## Provenance
+
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Dual-level_Adapter_Boosting_Prompt-free_Curvilinear_Structure_Segmentation_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Zhu_Dual-level_Adapter_Boosting_Prompt-free_Curvilinear_Structure_Segmentation_CVPR_2026_paper.pdf
+- Authors: Zhu, Kai, Chen, Li, Cheng, Jun
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/1993 - Dual-level Adapter Boosting Prompt-free Curvilinear Structure Segmentation]]
+
+## Concepts
+
+- [[concepts/domain-adaptation|Domain Adaptation]]
+- [[concepts/medical-imaging|Medical Imaging]]
+- [[concepts/parameter-efficient-fine-tuning|Parameter-Efficient Fine-Tuning]]
+- [[concepts/remote-sensing|Remote Sensing]]
+
+## Abstract
+
+Curvilinear structure segmentation is essential in domains such as medical imaging, remote sensing,
+and materials science. Existing methods often require extensive domain-specific training and lack
+generalization to novel domains. To overcome these limitations, we propose the Segment Anything
+Curve Model (SACM) -- a universal, curvilinear segmentation framework built upon the pretrained
+Segment Anything Model (SAM). SACM introduces a dual-level adapter architecture that enables both
+fine-grained and domain-adaptive enhancement: block-level internal adapters refine local structural
+representations, while external adapters facilitate cross-domain feature alignment. Specifically,
+the internal adapters are embedded within each Transformer block to locally adapt and refine
+features for thin and intricate curvilinear patterns, while the external adapters operate across
+blocks to capture global, multi-layer contextual information and facilitate domain adaptation.
+Furthermore, SACM introduces a feature fusion mechanism that aggregates multi-layer features from
+all external adapters and fuses them via a Feed-Forward Network (FFN) module, and a dual-stage
+refinement process in the mask decoder to enhance topology and connectivity. This design enables
+prompt-free, data-efficient fine-tuning and achieves robust cross-domain generalization when trained
+with only 18 annotated images. Extensive experiments across twelve diverse curvilinear datasets
+validate that SACM achieves state-of-the-art performance.
+

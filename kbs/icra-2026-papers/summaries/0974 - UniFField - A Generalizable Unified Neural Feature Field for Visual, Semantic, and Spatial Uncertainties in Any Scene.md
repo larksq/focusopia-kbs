@@ -1,0 +1,50 @@
+---
+doc_type: short
+full_text: sources/0974 - UniFField - A Generalizable Unified Neural Feature Field for Visual, Semantic, and Spatial Uncertainties in Any Scene.md
+---
+
+# 0974. UniFField: A Generalizable Unified Neural Feature Field for Visual, Semantic, and Spatial Uncertainties in Any Scene
+
+**Source type:** ICRA 2026 accepted arXiv paper
+**Paper title:** UniFField: A Generalizable Unified Neural Feature Field for Visual, Semantic, and Spatial Uncertainties in Any Scene
+**Venue:** ICRA 2026
+**Source links:**
+- arXiv: http://arxiv.org/abs/2510.06754v2
+- PDF: https://arxiv.org/pdf/2510.06754v2
+
+## Abstract-backed summary
+
+Comprehensive visual, geometric, and semantic understanding of a 3D scene is crucial for successful
+execution of robotic tasks, especially in unstructured and complex environments. Additionally, to
+make robust decisions, it is necessary for the robot to evaluate the reliability of perceived
+information. While recent advances in 3D neural feature fields have enabled robots to leverage
+features from pretrained foundation models for tasks such as language-guided manipulation and
+navigation, existing methods suffer from two critical limitations: (i) they are typically
+scene-specific, and (ii) they lack the ability to model uncertainty in their predictions. We present
+UniFField, a unified uncertainty-aware neural feature field that combines visual, semantic, and
+geometric features in a single generalizable representation while also predicting uncertainty in
+each modality. Our approach, which can be applied zero shot to any new environment, incrementally
+integrates RGB-D images into our voxel-based feature representation as the robot explores the scene,
+simultaneously updating uncertainty estimation. We evaluate our uncertainty estimations to
+accurately describe the model prediction errors in scene reconstruction and semantic feature
+prediction. Furthermore, we successfully leverage our feature predictions and their respective
+uncertainty for an active object search task using a mobile manipulator robot, demonstrating the
+capability for robust decision-making.
+
+## Key concepts
+
+- [[concepts/complex-environments|Complex Environments]]
+- [[concepts/have-enabled|Have Enabled]]
+- [[concepts/semantic-information|Semantic Information]]
+- [[concepts/semantic-understanding|Semantic Understanding]]
+
+## Source note
+
+- [[sources/0974 - UniFField - A Generalizable Unified Neural Feature Field for Visual, Semantic, and Spatial Uncertainties in Any Scene]]
+
+## Notes
+
+- The paper is an accepted ICRA 2026 contribution.
+- arXiv PDF URLs are preserved for provenance; PDFs were not bulk-downloaded for this KB. Official PaperCept accepted papers without an arXiv title match were skipped.
+- Authors: Christian Maurer, Snehal Jauhri, Sophie Lueth, Georgia Chalvatzaki
+

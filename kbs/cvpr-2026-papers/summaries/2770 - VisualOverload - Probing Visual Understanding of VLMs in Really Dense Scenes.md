@@ -1,0 +1,48 @@
+---
+doc_type: short
+full_text: sources/2770 - VisualOverload - Probing Visual Understanding of VLMs in Really Dense Scenes.md
+---
+
+# 2770. VisualOverload: Probing Visual Understanding of VLMs in Really Dense Scenes
+
+**Source type:** CVPR 2026 accepted paper
+**Paper title:** VisualOverload: Probing Visual Understanding of VLMs in Really Dense Scenes
+**Venue:** CVPR 2026
+**Source links:**
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Gavrikov_VisualOverload_Probing_Visual_Understanding_of_VLMs_in_Really_Dense_Scenes_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Gavrikov_VisualOverload_Probing_Visual_Understanding_of_VLMs_in_Really_Dense_Scenes_CVPR_2026_paper.pdf
+
+## Abstract-backed summary
+
+Is basic visual understanding really solved in state-of-the-art VLMs? We present VisualOverload, a
+slightly different visual question answering (VQA) benchmark comprising 2,720 question-answer pairs,
+with privately held ground-truth responses. Unlike prior VQA datasets that typically focus on near
+global image understanding, VisualOverload challenges models to perform simple, knowledge-free
+vision tasks in densely populated (or, overloaded) scenes. Our dataset consists of high-resolution
+scans of public-domain paintings that are populated with multiple figures, actions, and unfolding
+subplots set against elaborately detailed backdrops. We manually annotated these images with
+questions across six task categories to probe for a thorough understanding of the scene. We
+hypothesize that current benchmarks overestimate the performance of VLMs, and encoding and reasoning
+over details is still a challenging task for them, especially if they are confronted with densely
+populated scenes. Indeed, we observe that even the best model (o3) out of 37 tested models only
+achieves 19.6% accuracy on our hardest test split and overall 69.5% accuracy on all questions.
+Beyond a thorough evaluation, we complement our benchmark with an error analysis that reveals
+multiple failure modes, including a lack of counting skills, failure in OCR, and striking logical
+inconsistencies under complex tasks. Altogether, VisualOverload exposes a critical gap in current
+vision models and offers a crucial resource for the community to develop better models.
+
+## Key concepts
+
+- [[concepts/spatial-reasoning|Spatial Reasoning]]
+- [[concepts/vision-language-models|Vision-Language Models]]
+
+## Source note
+
+- [[sources/2770 - VisualOverload - Probing Visual Understanding of VLMs in Really Dense Scenes]]
+
+## Notes
+
+- The paper is an accepted CVPR 2026 contribution.
+- The local PDF was not downloaded; the CVF PDF URL is preserved for provenance.
+- Authors: Gavrikov, Paul, Lin, Wei, Mirza, M. Jehanzeb, Jahagirdar, Soumya, Huzaifa, Muhammad, Doveh, Sivan, Glass, James, Yeung-Levy, Serena, Kuehne, Hilde
+

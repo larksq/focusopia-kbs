@@ -1,0 +1,2081 @@
+{
+  "schemaVersion": "focusopia/graphify-kb-corpus/v1",
+  "generatedAt": "2026-06-17T06:34:37.309Z",
+  "mode": "apply",
+  "sourceVaultPath": "kbs/iros-2026-papers",
+  "corpusSourcePath": "kbs/iros-2026-papers",
+  "canonicalScope": "vault",
+  "outputRoot": "kbs/iros-2026-papers",
+  "copied": [
+    {
+      "relativePath": "concepts/ability-cope-unforeseen-changes.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "f6735f947a4e6c0afe20d7ad618072c016520aa386291b857a992b653dd81c49",
+      "bytes": 406
+    },
+    {
+      "relativePath": "concepts/ability-cope-unforeseen.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "5cc53ba0dcf608d9642c9d89cc802f9b5fb1f5dcac308e1f21c161e91519573e",
+      "bytes": 390
+    },
+    {
+      "relativePath": "concepts/ability-cope.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "f96172f5d403607b02696699c4d8ed168030eb82d889c28b31b205756a414b23",
+      "bytes": 368
+    },
+    {
+      "relativePath": "concepts/ability-perform-precise-free.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "8de3e45efa16e6a9e9276313dfa1945acd0657301dcfc7dc7f04769c86cd851d",
+      "bytes": 310
+    },
+    {
+      "relativePath": "concepts/ability-perform-precise.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "999ae81975cebc70037b3d5b2337edf6dabcc8146cef67eb7e80c2f88a61cf45",
+      "bytes": 300
+    },
+    {
+      "relativePath": "concepts/ability-perform.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "4fce9a0f2cb4513f8299475228422bab931e193dd2c79663ddd1ea8a519c4f24",
+      "bytes": 284
+    },
+    {
+      "relativePath": "concepts/abrupt-scale-collapse-false.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "0267c59d3e073d222967a88a3ff968e6f738208348a75fb53b099be53633e929",
+      "bytes": 387
+    },
+    {
+      "relativePath": "concepts/abrupt-scale-collapse.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "2ad0d00abf56f26bd0ae75a73750675d80ddeaf9521ffee5124923cfee402eb0",
+      "bytes": 375
+    },
+    {
+      "relativePath": "concepts/abrupt-scale.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "172305258437aa03240c3ac652f04bd1518159099e83efd3f63030b21e63896c",
+      "bytes": 357
+    },
+    {
+      "relativePath": "concepts/abstraction-continuous-motion.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "4858a135b08fce033482687175e26d7b2f39cd66b6a98bfd78fda699a9a10788",
+      "bytes": 494
+    },
+    {
+      "relativePath": "concepts/abstraction-continuous.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "2801c31b108968c26be3939589fb73e44f8543ed5d8127ee2469a029b5ee4d84",
+      "bytes": 343
+    },
+    {
+      "relativePath": "concepts/abstraction-world-enable-search.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "0d1416d2fac620fdb10f7a885546772d6d748c1b00187e163f081b4c6a231d02",
+      "bytes": 583
+    },
+    {
+      "relativePath": "concepts/abstraction-world-enable.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "6e646d683785defe945a841f5bdf4a7b847b5dbe1004dba248928759f0d90ca9",
+      "bytes": 468
+    },
+    {
+      "relativePath": "concepts/abstraction-world.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "6a28b049733383524d551578e3d7d4ed1377a9f096fa025148d1b730449f608a",
+      "bytes": 433
+    },
+    {
+      "relativePath": "concepts/accelerated-demonstrations-incremental-iterative.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "99e0b88e64443b6d40e9c8ac3142356bd7ece834c744f0134eed0784891e6c5d",
+      "bytes": 472
+    },
+    {
+      "relativePath": "concepts/accelerated-demonstrations-incremental.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "dad8c7709271f2a53d54bf5d4a7e59ea41848c716181e70f3bf9f0f0f6d23240",
+      "bytes": 452
+    },
+    {
+      "relativePath": "concepts/accelerated-demonstrations-repurposing-iterative.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "cceb82681aa521a01681dde6f74f28259fa30070ce8eb6c1d4d6c63a0fde9ace",
+      "bytes": 472
+    },
+    {
+      "relativePath": "concepts/accelerated-demonstrations-repurposing.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "bbe174d7faf345d9739d88eea18ecb9ad347532fc436aac8d567d5bcbb34ecfd",
+      "bytes": 452
+    },
+    {
+      "relativePath": "concepts/accelerated-demonstrations.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "3baf86d6cade566200b14d685d5d521742c729632d45925a174a4c84b480a25a",
+      "bytes": 428
+    },
+    {
+      "relativePath": "concepts/accelerated-scientific-discovery-driven.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "5d926c5840f7860788aafa6ae602e03145f9c5570487d0275b325db6a329f311",
+      "bytes": 413
+    },
+    {
+      "relativePath": "concepts/accelerated-scientific-discovery.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "8a15dfcec74fc6131dfe3b0c95567504c8e9165de2c2915c4c4c2001afb45929",
+      "bytes": 399
+    },
+    {
+      "relativePath": "concepts/accelerated-scientific.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "05de5609407a1d7b86fe3b24e72fee0096d7601bc74dfd14a9e7d1c27596aede",
+      "bytes": 379
+    },
+    {
+      "relativePath": "concepts/accelerating-demonstrations-alters-contact.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "e815d7b00a702b28774c561399e3900b04f871d19e0aa3ff381456f6bb4d728e",
+      "bytes": 568
+    },
+    {
+      "relativePath": "concepts/accelerating-demonstrations-alters.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "8ae8a9cffc821bb10986d0bf63e1f7fc8f89d5ba209b5e32eb66c2782924cc34",
+      "bytes": 444
+    },
+    {
+      "relativePath": "concepts/accelerating-demonstrations.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "a362685b15ebb11ad93295e90c00cf86bde06ee8d62ea25d07c5b9d52d59e43d",
+      "bytes": 430
+    },
+    {
+      "relativePath": "concepts/accurate-rigid-body-dynamics.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "e5bccf052c042a16995d3365e7b57a528973059380daf88ef7dd0aaa4ccad8df",
+      "bytes": 366
+    },
+    {
+      "relativePath": "concepts/accurate-rigid-body.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "03aa918f14f4459c9b6c145cdd7da090bd9e481c9384b194594dedd763d05b9a",
+      "bytes": 348
+    },
+    {
+      "relativePath": "concepts/accurate-rigid.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "6967ce9e8d5be2601960627cdf3ce2fc687355decb60610c22d7c45261e44f5b",
+      "bytes": 338
+    },
+    {
+      "relativePath": "concepts/accurate-time-control-while.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "615a575d4d1ddb6a51a259ff35906dcbccc5cfdfb77352fc32d726ed2a643ae8",
+      "bytes": 864
+    },
+    {
+      "relativePath": "concepts/accurate-time-control.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "426e83a5f33fd372cd5fa6a6cdb3019048481e7128d475d9f25710cab56bee1a",
+      "bytes": 494
+    },
+    {
+      "relativePath": "concepts/accurate-time.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "2867ac9313c340e2699d6837783b88b3f03636cd65e0bab0890bf4d9876100de",
+      "bytes": 344
+    },
+    {
+      "relativePath": "concepts/acquire-how-they-should.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "423a46d4536b5248814af6722b079f83467f97068a1dfe5bfdc3e5787d95c4b2",
+      "bytes": 377
+    },
+    {
+      "relativePath": "concepts/acquire-how-they.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "558125c0e47856282c36b973754fca5a5e71132cbb8891befd244650be17823d",
+      "bytes": 484
+    },
+    {
+      "relativePath": "concepts/acquire-how.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "89c9036722b357cd2028550fb79248679ded4bdab847df24d038cbb478b033d5",
+      "bytes": 353
+    },
+    {
+      "relativePath": "concepts/acquire-manipulation-skills-demonstrations.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "2bbbcc74fac4aaa92f79f0ea44b3e9997e75a2ddbdcff24bb9a562d62a917ced",
+      "bytes": 411
+    },
+    {
+      "relativePath": "concepts/acquire-manipulation-skills.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "73f621b636f3aad34a046562dc371a6f9bfa2b166dc8545b1ac441b77310c069",
+      "bytes": 489
+    },
+    {
+      "relativePath": "concepts/acquire-manipulation.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "748f22ab977e900bed71bb08e5eb511d05a57e4ae93c8c47e3bc5c570a5006c0",
+      "bytes": 475
+    },
+    {
+      "relativePath": "concepts/act-disturbances-adjacent-robots.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "9a3d51db7fc4054939c967f6d111d14feae33596abe0b3d0aa324dcb3574f8f7",
+      "bytes": 378
+    },
+    {
+      "relativePath": "concepts/act-disturbances-adjacent.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "5c4aab47228fe72bd23a733fc673e70050d715c18ee47a0cd69b4a5d79f92cdd",
+      "bytes": 364
+    },
+    {
+      "relativePath": "concepts/act-disturbances.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "085a77cc340e72e22c26d3fad37de915c5b75581f5fce49bfbc1d2f88e9ee5e2",
+      "bytes": 346
+    },
+    {
+      "relativePath": "concepts/action-vla.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "c49b378a0a0a193caed0c1472b41bd726357178185035669ad62fcda40f4605c",
+      "bytes": 434
+    },
+    {
+      "relativePath": "concepts/actions-depend-internal-intent.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "5e425f00213ef3226754d1e5c8c900e7810fd9eec3843f0bd057161ee2998c07",
+      "bytes": 398
+    },
+    {
+      "relativePath": "concepts/actions-depend-internal.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "81337b0276413f2e9da6b7db47c82d196853593d783bc8ce7c35ec465830e068",
+      "bytes": 384
+    },
+    {
+      "relativePath": "concepts/actions-depend.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "f9b2bcb903fe1136e9852dbf8ab1dd0a857e1b5d7a670bdb9e8d871450ef8b7a",
+      "bytes": 366
+    },
+    {
+      "relativePath": "concepts/activating-specialized-subnetworks-but.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "4f1e545a728dd2aa5dd0e6e705305615467f61c2e29eccf131e8b4f145321889",
+      "bytes": 403
+    },
+    {
+      "relativePath": "concepts/activating-specialized-subnetworks.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "8fd59b651c844b0d9ea063187f7ed6e77337102b28b3a441091a09a766ba1370",
+      "bytes": 395
+    },
+    {
+      "relativePath": "concepts/activating-specialized.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "ccd969e2d050424de56a8496364eac814d147e910c6f56b82340f3f75fd93673",
+      "bytes": 371
+    },
+    {
+      "relativePath": "concepts/active-robotic-perception-disease.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "7660e0983bee1faf7678b2bdb8ea902f97ae929d44772afbb1f833e9249821e3",
+      "bytes": 496
+    },
+    {
+      "relativePath": "concepts/active-robotic-perception.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "78348cd0bb32949e0b3fcff7931525d75fdcf5c0168b24aeae5054ef8edf10f8",
+      "bytes": 480
+    },
+    {
+      "relativePath": "concepts/active-robotic.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "99b6f1ad0c7bbe403929e39d8024ec577277a68e0cfcd2a07702d4622ae2f81e",
+      "bytes": 481
+    },
+    {
+      "relativePath": "concepts/active-soft-back-support.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "02dbbf788a35fa87c7b1a1517d3ae220603195700aa338291b957abb252f4945",
+      "bytes": 403
+    },
+    {
+      "relativePath": "concepts/active-soft-back.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "f508a415989d8fdb25bb8bfd842217ef17830dac8ebeedc58192ca36151bb9c6",
+      "bytes": 387
+    },
+    {
+      "relativePath": "concepts/active-soft.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "c6e896c217371aebb36c18f3201e0913c06215bba1679f0d61d463acde73bbd6",
+      "bytes": 475
+    },
+    {
+      "relativePath": "concepts/actuation-asymmetric-friction-limits.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "8f6f78dcd24de7dd151166bcf21d4f6ec4aeb99d6b80375e5e9ae8a745440b90",
+      "bytes": 398
+    },
+    {
+      "relativePath": "concepts/actuation-asymmetric-friction.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "ae5082f6320d5833946421c23feb20648060a8cbc91ecd9e089d6d9df2774236",
+      "bytes": 384
+    },
+    {
+      "relativePath": "concepts/actuation-asymmetric.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "aa8d268ed6eebaa692eb14bda1d9709c300cb717f7c53b8bb8819ca9ee22869b",
+      "bytes": 366
+    },
+    {
+      "relativePath": "concepts/adaptation-deep-reinforcement.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "cb1f2cc5c07cbbcb039635217132bfa5cdd214a1dd4a8b0a370dceb13e32ba6c",
+      "bytes": 531
+    },
+    {
+      "relativePath": "concepts/adaptation-deep.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "6ad764b8e6685930148caac3392e570e4eba4d16cf04baed531656cdaeb44392",
+      "bytes": 616
+    },
+    {
+      "relativePath": "concepts/adaptation-different-tasks-environments.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "9147cb1602b8903dabbce2e6dfafff83a6ab7e5378842f2b9dcc451cf934fae9",
+      "bytes": 430
+    },
+    {
+      "relativePath": "concepts/adaptation-different-tasks.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "f365738913076a0cbb134a9c12beead0b8ed5c96f07d671bb9ee7b9c64c53bf5",
+      "bytes": 404
+    },
+    {
+      "relativePath": "concepts/adaptation-different.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "3da49cebd511a33894ccecbf8b17af758a4ebe7d299ff11bd4d5607cec16af71",
+      "bytes": 392
+    },
+    {
+      "relativePath": "concepts/adaptation-during-deployment.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "8c84fdb632af63bf1f19e3a179e579dde7541357cbe0c756dab5da95b0af9fdc",
+      "bytes": 400
+    },
+    {
+      "relativePath": "concepts/adaptation-during.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "84ec1cc3da4d33e89d45ca5ca08f43bec0a6c7da0167b47f9b7e1ab86c38fbc7",
+      "bytes": 378
+    },
+    {
+      "relativePath": "concepts/adaptation-small-scale-lizard.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "ae342ae709a451fc1dd8e8d3a6cb3341d632e63d37c9f951ebced30e27ca366e",
+      "bytes": 389
+    },
+    {
+      "relativePath": "concepts/adaptation-small-scale.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "a56efb3b0ad07bfbe35b0f407c11d5dc419015a8da7adf69cecc8158d6c042b8",
+      "bytes": 375
+    },
+    {
+      "relativePath": "concepts/adaptation-small.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "c53908ada65c77bb0c1b770e1d82b3930d78bc344f3ca0871b73617bbff11b57",
+      "bytes": 363
+    },
+    {
+      "relativePath": "concepts/adapting-material-stiffness-field.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "b9e80d972b0cbe21c019a0ff5364b724641bf46c33783caa058c1ec940bc62c7",
+      "bytes": 384
+    },
+    {
+      "relativePath": "concepts/adapting-material-stiffness.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "fc634f42bd57e085e0b1e8579a4b26451e9865b662990b363d0369fee46287c8",
+      "bytes": 372
+    },
+    {
+      "relativePath": "concepts/adapting-material.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "96d7505b53e36e548fe8d4ed270f1b1748759f0c538a9fa2416002f5adbbe13b",
+      "bytes": 352
+    },
+    {
+      "relativePath": "concepts/adapting-robotic-agents-through.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "83de2c5f8845e51a97ab869fdac32fcef9bf309542dfd6fcf09fa9d5db57f838",
+      "bytes": 868
+    },
+    {
+      "relativePath": "concepts/adapting-robotic-agents.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "690de06a031d1c6e3d0d2b8d5b43401215e9fe2001bf3fa59e0a0886cf226ffd",
+      "bytes": 491
+    },
+    {
+      "relativePath": "concepts/adapting-robotic.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "f07ca094dc1946097ee221d6690f694456bb939828023230c8a4ccac5b66ecc5",
+      "bytes": 376
+    },
+    {
+      "relativePath": "concepts/adapting-unpredictable-environmental-conditions.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "b07580acd0ad61beeccd629a89e90eacdd776a331b4e5e6ab8a0fee8b4ff6741",
+      "bytes": 599
+    },
+    {
+      "relativePath": "concepts/adapting-unpredictable-environmental.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "024245e95913a33eafc23861f34379ee000879b41cd3f28549b787337558f0a6",
+      "bytes": 416
+    },
+    {
+      "relativePath": "concepts/adapting-unpredictable.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "d304e4b42783c1ddc9aea4fb66cb8dc307dda8c3b956d2c9564187ab3beb4a9f",
+      "bytes": 388
+    },
+    {
+      "relativePath": "concepts/adaptive-force-control-contact.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "c8edc470e7b22f2cb40790319543f456c83d5778520f5bbb8a8058a0cd17f6fa",
+      "bytes": 752
+    },
+    {
+      "relativePath": "concepts/adaptive-force-control.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "9f156b018a036f9172488ae8380ea81cdcf1565ec4f31de3a421426709962b2c",
+      "bytes": 379
+    },
+    {
+      "relativePath": "concepts/adaptive-force.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "7eea8c93f8776625e0afdc6626faace72314451a11b67805f069177066da9a08",
+      "bytes": 363
+    },
+    {
+      "relativePath": "concepts/adaptive-grasping-but-often.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "e754024f98400b94be0d11728476cf6307ae1194497ddb09f76d4abddbe0f60d",
+      "bytes": 308
+    },
+    {
+      "relativePath": "concepts/adaptive-grasping-but.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "8000ee60358f4716f1e6393f79b86d926b75356a5ebbe0b3a39081c8ef7585c0",
+      "bytes": 296
+    },
+    {
+      "relativePath": "concepts/adaptive-grasping.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "bab9f882b7cd218cb5040ed54e10a03f0bfada593ac5ecd49c431c01bdcc7f3d",
+      "bytes": 288
+    },
+    {
+      "relativePath": "concepts/address-challenge-this-presents.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "9b212ef0c9cae286c3a722bcd0679b3cb0422d840be213f64da485a17f070f85",
+      "bytes": 388
+    },
+    {
+      "relativePath": "concepts/address-challenge-this.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "8a7d498e479e3fd174bfef1c2b39cc19f0d109154d3dd9563d33b84b768faf2d",
+      "bytes": 370
+    },
+    {
+      "relativePath": "concepts/address-challenge.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "fe5310b73c2eff466e4e7e3bc489aacebea3187b99abdef782bca92549ea000d",
+      "bytes": 360
+    },
+    {
+      "relativePath": "concepts/address-this-activating-specialized.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "8e7eba48286b4245292b08ab8e03e5e9f830a92aab0fb0218d51d6296f635fd9",
+      "bytes": 397
+    },
+    {
+      "relativePath": "concepts/address-this-activating.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "8f89bdceed88d5e0f279e90ed3775db3680210114859b2a657f36f92d39a9863",
+      "bytes": 373
+    },
+    {
+      "relativePath": "concepts/address-this-challenge-propose.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "88b3f16f67df603dbccda3f050fd9e34d193a3607650a52169e666a9efaf22fc",
+      "bytes": 489
+    },
+    {
+      "relativePath": "concepts/address-this-challenge.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "f164e37e08231772bf4c07b4fc6aac81eb3d8949a31f6e843e6fb8c9b0a27df4",
+      "bytes": 376
+    },
+    {
+      "relativePath": "concepts/address-this-stitching-together.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "6e2e7c95421fc631389d2ccb9796dcc28d4e57b55601ee1ff48cedbd93536033",
+      "bytes": 372
+    },
+    {
+      "relativePath": "concepts/address-this-stitching.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "c8807bdf4e6a97c4399d4fce49313c54cd5ef00955293fb6b71bb3939ce09717",
+      "bytes": 354
+    },
+    {
+      "relativePath": "concepts/address-this.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "62358622eee87c940daf4088402643b885feb069dd9e69d66c3c0918b9ae3025",
+      "bytes": 1079
+    },
+    {
+      "relativePath": "concepts/addresses-both-failure-modes.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "8935d378564bda7cd8ca144a4764a7113d06346ba64a8d0c63943186417aff1b",
+      "bytes": 389
+    },
+    {
+      "relativePath": "concepts/addresses-both-failure.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "37e8b87ca28603770f9537f308a7d44e6cd0d6dc4877cc126d9550cab76911ca",
+      "bytes": 377
+    },
+    {
+      "relativePath": "concepts/addresses-both.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "33940feb894376b20089355041e0dc2d00a3c6d7d14d5d32b6942001092c911d",
+      "bytes": 361
+    },
+    {
+      "relativePath": "concepts/adhere-safety-kinematic-constraints.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "2cff4235476d93fdff8d30469f3ba066d0ff540f0441a973d09037c4a6fb15e9",
+      "bytes": 389
+    },
+    {
+      "relativePath": "concepts/adhere-safety-kinematic.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "b4079de67dc838d3d28ca027c702df71cebfa2b691c69c2886c634f7c981050d",
+      "bytes": 365
+    },
+    {
+      "relativePath": "concepts/adhere-safety.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "1549c9eca39859bd1fcf984ea48d2e26cc06f1cd172e06d8ef0c4c74558bd767",
+      "bytes": 345
+    },
+    {
+      "relativePath": "concepts/adjacent-robots-wake-effects.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "fb61cd7b8a476d24d48575477c21be265a9849db97322b338a9f56a23bd5c0cd",
+      "bytes": 370
+    },
+    {
+      "relativePath": "concepts/adjacent-robots-wake.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "4c3a09ea4c5cc530803f30ce9434698d575ee72a194050d938fdc64a264e5224",
+      "bytes": 354
+    },
+    {
+      "relativePath": "concepts/adjacent-robots.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "6b545e1fe375c29e7dbef859daa5737b2865bd0d8f9574107164d686b8891f48",
+      "bytes": 344
+    },
+    {
+      "relativePath": "concepts/adopted-navigation-dynamic-environments.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "d13c16f64c953cc537fa8919c022817fd5346e6db60954cde5efa91c7b5628d1",
+      "bytes": 573
+    },
+    {
+      "relativePath": "concepts/adopted-navigation-dynamic.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "5fd085cbd60bb892bd3347e203873262f618612a8593f840b94ff41fb4502174",
+      "bytes": 554
+    },
+    {
+      "relativePath": "concepts/adopted-navigation.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "e1475e772ef2917f3866c571ebc44ce28cc94c5e712f5d10e715c1da202a2820",
+      "bytes": 531
+    },
+    {
+      "relativePath": "concepts/adopted-representations-simultaneous-localization.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "698e4168ea76b1c78f5da26fa741b348e8f9d555be2225bafe55889c05355b49",
+      "bytes": 440
+    },
+    {
+      "relativePath": "concepts/adopted-representations-simultaneous.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "1aa3e815132dfe1c018f9bb67f8156ccc5e92980180c7fb761b5305daccf2fb5",
+      "bytes": 543
+    },
+    {
+      "relativePath": "concepts/adopted-representations.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "897d78a4ee65bbbfb12944f9962596671f20d5cff3d24934799fd822b82e93ee",
+      "bytes": 388
+    },
+    {
+      "relativePath": "concepts/adults-particularly-susceptible-falls.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "4ecc6be8a6481c8a7fd780c82da35c38fd7927758a06b91e5e4a672c410f4255",
+      "bytes": 429
+    },
+    {
+      "relativePath": "concepts/adults-particularly-susceptible.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "9ee8513e60f869308901141d6ecafe58453415106c78583d82463db36c6f06a2",
+      "bytes": 417
+    },
+    {
+      "relativePath": "concepts/adults-particularly.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "39673124cd5f6791c5c6699d7c54f86cbd6f1ab370687cc963d84374f97e9ac4",
+      "bytes": 393
+    },
+    {
+      "relativePath": "concepts/advanced-driven-robotics-deploying.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "405049614f1a8a4a3a45dee2e89588417489c5cb8ac8825cc3a9d7e5635c49de",
+      "bytes": 504
+    },
+    {
+      "relativePath": "concepts/advanced-driven-robotics.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "ebc49e2e9647bdea2aa181e2e6875eb1b68ac49c02c85d58ed7942c9bcfec5b7",
+      "bytes": 484
+    },
+    {
+      "relativePath": "concepts/advanced-driven.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "7d409ff344ce98d513e0246c5f5eecbfc20fefca78589e84945b80456590b9ad",
+      "bytes": 365
+    },
+    {
+      "relativePath": "concepts/aerial-aquatic-robots-that.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "87b47171e41afb82427cb113197befc3ea1b613a019f06170bbfd0f72be690bc",
+      "bytes": 498
+    },
+    {
+      "relativePath": "concepts/aerial-aquatic-robots.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "de4e8a2366922f4696b457bb35e9b9d3549888157f0b335481884f5e83c32e6c",
+      "bytes": 356
+    },
+    {
+      "relativePath": "concepts/aerial-aquatic.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "e108c3681630b1143c0d8085735e49aa40351b6b57b5e5edb27922176f89d0f8",
+      "bytes": 342
+    },
+    {
+      "relativePath": "concepts/aerial-robot-that-location.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "67518c6d556c95bde5a5dd30857d6d0dc6ceef7d795eaf798b67b0e83e53e771",
+      "bytes": 717
+    },
+    {
+      "relativePath": "concepts/aerial-robot-that.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "2857203465cb3fa716287b44a279a62073749e9f35ba14c6ccc7456fc70533ff",
+      "bytes": 799
+    },
+    {
+      "relativePath": "concepts/aerial-robot.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "da48ff2abdd2d15faaf16582d86216027743c3a112a10d08b92e02803fd91ff7",
+      "bytes": 476
+    },
+    {
+      "relativePath": "concepts/affordance-anchoring-deploying.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "d23c0e43159b2b0ea729ebd8ba67f3acfde996edbec6c7c4b73e07a286a41497",
+      "bytes": 386
+    },
+    {
+      "relativePath": "concepts/affordance-anchoring.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "da6dc1510e293759cd7a071a4569739f053142973a1634a733df410da6755b86",
+      "bytes": 366
+    },
+    {
+      "relativePath": "concepts/agent-next-best-view.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "8febcb48e066af7ad84939ab7ae616ace51257e5c4b06e787e19425763b11df0",
+      "bytes": 443
+    },
+    {
+      "relativePath": "concepts/agent-next-best.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "9dabb2592fb30573487f933b7f55d78ae81eb0010bf2feec20a09307d9675a2e",
+      "bytes": 336
+    },
+    {
+      "relativePath": "concepts/agent-next.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "f57ca7b86daa61693691ef705270fd8d3c027fa035d22807413312bb867b86ee",
+      "bytes": 326
+    },
+    {
+      "relativePath": "concepts/agent-performance-degraded-heterogeneity.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "1bec1606bbca8eacafde8a25b3548b7514f05ab1823bcb3c558c6df5795a30ce",
+      "bytes": 412
+    },
+    {
+      "relativePath": "concepts/agent-performance-degraded.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "1213bcbcfd5a0b30e59f758621adf66358ac438bcde35349115235f6d61d95f9",
+      "bytes": 384
+    },
+    {
+      "relativePath": "concepts/agent-performance.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "0a4f018a615a8770b7b21a7bbc0c75f0edf2e820ef027eb6f10e45bcbda23731",
+      "bytes": 366
+    },
+    {
+      "relativePath": "concepts/agent-represents-arm-environment.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "59a21517598ea6c95ef7ff701fe395190c9abbdf8cbb2f5d88188b084c95ed7a",
+      "bytes": 443
+    },
+    {
+      "relativePath": "concepts/agent-represents-arm.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "09314330c08f3993155e02a259c038e8c491e7af8148c866ed1536070ce51952",
+      "bytes": 419
+    },
+    {
+      "relativePath": "concepts/agent-represents.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "e7f82c61339cd676fb703dcab6a093e478825701d1523b6998f5f0e6453c2fa8",
+      "bytes": 411
+    },
+    {
+      "relativePath": "concepts/agents-through-online-continual.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "688a9832c0767a0625021c34ec1a3270d5a2dae14347c1a18651fb2eb8e79524",
+      "bytes": 540
+    },
+    {
+      "relativePath": "concepts/agents-through-online.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "4deb917845ed16190226fbf86c1c7853c9e617799e9a98d8802644a60e81e189",
+      "bytes": 659
+    },
+    {
+      "relativePath": "concepts/agents-through.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "da98e57ce9e7e304da6d838f43f5a56c42908638afa16f267471805b056526a5",
+      "bytes": 372
+    },
+    {
+      "relativePath": "concepts/agile-vla.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "da688cc4a6bb86eb938a496bb4a0a87feeaf5a8b540aa6dc6a4212b2f6005a4f",
+      "bytes": 432
+    },
+    {
+      "relativePath": "concepts/aliasing-parallel-crop-rows.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "c8e135ab08dfce749aa6f527c0ac4f57c1f06195e020020712931af6b105babd",
+      "bytes": 365
+    },
+    {
+      "relativePath": "concepts/aliasing-parallel-crop.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "1b3693cf2d8f4e28e7f0b70769ad8bcd3f50f5e1494b42909d3d7c1b237c7903",
+      "bytes": 355
+    },
+    {
+      "relativePath": "concepts/aliasing-parallel.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "2c3b5d04c944a8b7d7715c4469c80bc8c2d59a6b19783d8c5eec0dfe0e0db3d7",
+      "bytes": 345
+    },
+    {
+      "relativePath": "concepts/aligned-routing-mixture-experts.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "b8a7f85268eec2ca4e060a5c3d6e8df9e5e7fe56b6c33470f8ad09a46db2a535",
+      "bytes": 577
+    },
+    {
+      "relativePath": "concepts/aligned-routing-mixture.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "727985ac2fab483bac95824d68e0e85eb8155479d7c41a3ffbfa6aa8b4237040",
+      "bytes": 473
+    },
+    {
+      "relativePath": "concepts/aligned-routing.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "296edad876c97352c767d8c32790dd3b7d124b8fe671af844002be468bd734ef",
+      "bytes": 357
+    },
+    {
+      "relativePath": "concepts/alignment-but-also-force.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "164d80b5051e6b65ec617f7b6b412fe4677f300f5457f63756ef3f27bc69f61f",
+      "bytes": 354
+    },
+    {
+      "relativePath": "concepts/alignment-but-also.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "4d0049518305175d2a850e29617ca6354f5030bd3774fca9cdd90bb24f003246",
+      "bytes": 342
+    },
+    {
+      "relativePath": "concepts/alignment-but.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "9695bcbfe56a17c422bb07318d7546455472da1d0bc2f618b5caeea8b110134a",
+      "bytes": 332
+    },
+    {
+      "relativePath": "concepts/along-curved-surfaces-frequently.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "bac45194404aeab243c045b41c85e919d58eef46f1ca346070a5d672dcf34a56",
+      "bytes": 421
+    },
+    {
+      "relativePath": "concepts/along-curved-surfaces.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "4431207834fdfa76cc0f48e48ebcebf084eaab23466078ad9855e4f0e7c3e61d",
+      "bytes": 399
+    },
+    {
+      "relativePath": "concepts/along-curved.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "92e95de9e19ac48eb517963b0e99788998bb29468f683b178178d5b3268641b9",
+      "bytes": 381
+    },
+    {
+      "relativePath": "concepts/also-force-dependent-state.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "1cccbba744804df1234efb34738470eeb7d88dd2c26cb9b50df2fb176c6a3d81",
+      "bytes": 508
+    },
+    {
+      "relativePath": "concepts/also-force-dependent.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "8c2c4659633b7e353764f9cd6e276416276619e19cf07711f9797b824d5bdbb6",
+      "bytes": 346
+    },
+    {
+      "relativePath": "concepts/also-force.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "b0589e58227820c8c255eed568469f74455f6362aca0bffdea242a5b034c0f61",
+      "bytes": 326
+    },
+    {
+      "relativePath": "concepts/alternative-manual-reward-engineering.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "4ec821f2a1794dd7388f02234e9fd7a03bc2b3be383ab307041f669689cb64a2",
+      "bytes": 392
+    },
+    {
+      "relativePath": "concepts/alternative-manual-reward.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "3c580e9c90ebf300540989ad348264a951b860cdaa258fddae438b527bd92920",
+      "bytes": 368
+    },
+    {
+      "relativePath": "concepts/alternative-manual.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "5577ff232dc6804fc6c5dd1244a0dbb452081b258e59eb6263d5f689af834eef",
+      "bytes": 354
+    },
+    {
+      "relativePath": "concepts/alternative-traditional-control-methods.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "8ad60c345254c9eb0bb43c2500b3288ec4c6d029a46fe9e93e460e67f7d0c516",
+      "bytes": 422
+    },
+    {
+      "relativePath": "concepts/alternative-traditional-control.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "b9b03a1274df94c0b9395cbdf1ea27d816f7abf985c24e76f26943397eaaf1a1",
+      "bytes": 406
+    },
+    {
+      "relativePath": "concepts/alternative-traditional.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "dc1218ccf4f34452bb4368c99bbab81ad516618c1841a30fc911c956b152cd29",
+      "bytes": 390
+    },
+    {
+      "relativePath": "concepts/alters-contact-dynamics-induces.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "c3bf5391970bdd04df5a788fe3b1ff0071ae549bb952baae06abf0d219f74cc9",
+      "bytes": 438
+    },
+    {
+      "relativePath": "concepts/alters-contact-dynamics.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "7470380179f93f8758a3ca14c6acb5eff2386d4823ba80384ce6a5c89394b5e3",
+      "bytes": 422
+    },
+    {
+      "relativePath": "concepts/alters-contact.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "d0d1bc780956ef36910447b5a068daf39ed1b9b11548996d7366089c2613f160",
+      "bytes": 404
+    },
+    {
+      "relativePath": "concepts/although-legged-robots-demonstrate.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "5462d657cd2849095dc73e329d79f8c7efdca222c4c189cfc091285e3f7c1883",
+      "bytes": 392
+    },
+    {
+      "relativePath": "concepts/although-legged-robots.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "67e754df3fc9d7f1732df0f7968ecc9d80d200c726dc4f965fca607b1bd52ec5",
+      "bytes": 368
+    },
+    {
+      "relativePath": "concepts/although-legged.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "5d859e5b125caec7723535b6a60ce7c40a568a5df22870622635c88113491315",
+      "bytes": 354
+    },
+    {
+      "relativePath": "concepts/anatomies-extended-navigation-horizons.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "b8390bc32a7c3d1acb637b1c903967a6e03c5913835357f910e11e06b80326dc",
+      "bytes": 394
+    },
+    {
+      "relativePath": "concepts/anatomies-extended-navigation.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "97a3159b5dca27b70b9f66c55af17a8e803b9682a73973ec402a76810af77374",
+      "bytes": 376
+    },
+    {
+      "relativePath": "concepts/anatomies-extended.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "7fe9e05600cbb5414aa6360fdc14f59c167ffa93e0ccabc94499c60f9bb0abd5",
+      "bytes": 354
+    },
+    {
+      "relativePath": "concepts/annotators-generated-synthetic-teachers.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "32f9cd36fa77fb560a99786040955f1642024e41c49e131d28020080db47b4ad",
+      "bytes": 396
+    },
+    {
+      "relativePath": "concepts/annotators-generated-synthetic.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "c0ee2dafd44b425ed5556f1522303e64d77b7ee911c0f1b6658c8b90e330228f",
+      "bytes": 378
+    },
+    {
+      "relativePath": "concepts/annotators-generated.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "31e45b80fe9a52622112e986f525994684b8c63b18b6d605045c2bd3dfdd01b4",
+      "bytes": 358
+    },
+    {
+      "relativePath": "concepts/annotators-inconsistency-within.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "582ffd47cf191cbc6cdbda2954b53e498118166132ce396667d7272321d006b8",
+      "bytes": 380
+    },
+    {
+      "relativePath": "concepts/annotators-inconsistency.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "fb49cf9e23ffe02d61a9fbdb10251f703b65ebd29028bfd2df8cbc246a2fd992",
+      "bytes": 366
+    },
+    {
+      "relativePath": "concepts/anticipate-react.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "36d9af61f1e05044c298501b224d2616bd9d1923f003c6365f4c123d5b29bc46",
+      "bytes": 387
+    },
+    {
+      "relativePath": "concepts/application-deep-reinforcement.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "3a558ec0e99e7bd033e80477c1f13fc1769509aa88dbd90c83cf46fe70bb0524",
+      "bytes": 404
+    },
+    {
+      "relativePath": "concepts/application-deep.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "06871d6d3e47324296564c4585d3bc66b92c53f3eccba013152a74f47d849536",
+      "bytes": 376
+    },
+    {
+      "relativePath": "concepts/applied-underwater-docking.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "410da9b3c4dcb3696582955d04edddeadbb8be6e669fe61d0b051e550dbd6850",
+      "bytes": 525
+    },
+    {
+      "relativePath": "concepts/applied-underwater.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "ea21cdf2d1af0bbc6cdd36eb5bbc054e12ffa73ac9899cdc51a59da656b52412",
+      "bytes": 509
+    },
+    {
+      "relativePath": "concepts/approach-quadruped-navigation-world.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "d38f88cfe939563590e99ab17ad0c423e1f6f691b15168d3991cfc04278ab855",
+      "bytes": 512
+    },
+    {
+      "relativePath": "concepts/approach-quadruped-navigation.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "34a2f8c27a541cd9af5d3aa6eed9a2a41ba15a9ef25b3a06eea0f7a5af81cd9e",
+      "bytes": 400
+    },
+    {
+      "relativePath": "concepts/approach-quadruped.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "e98bd4614da221b05ad6a635b25b659a1b9b7bcf60d73dec99b86c2b72872ccf",
+      "bytes": 378
+    },
+    {
+      "relativePath": "concepts/architecture-segmented-soft.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "4bc50a75b2c5c8c2217e997c70056de59058fb95e9f52041727af6598defd7d8",
+      "bytes": 433
+    },
+    {
+      "relativePath": "concepts/architecture-segmented.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "eaea481e55ea982df8dca15d9c373ef90322e7440c73e7e29953b8c767a214f1",
+      "bytes": 423
+    },
+    {
+      "relativePath": "concepts/automated-adaptation-during-deployment.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "196d031825b5815831cf6c0537ee5897332ef80954f7105fd6c546bfd3e87966",
+      "bytes": 420
+    },
+    {
+      "relativePath": "concepts/automated-adaptation-during.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "952b213b961de9b567a0453f105da8318e0453920e1c972ccde83c964d70af2e",
+      "bytes": 398
+    },
+    {
+      "relativePath": "concepts/automated-adaptation.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "8da66d20a00442dd36747fd65d2ce110340084bd7b9eb9a863185cd57265f982",
+      "bytes": 384
+    },
+    {
+      "relativePath": "concepts/autonomous-driving-while-end.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "145c9ed1e59e33cdc39f9519c1c9942228e6a9a3390b339ea91eb4e7ea99ad74",
+      "bytes": 933
+    },
+    {
+      "relativePath": "concepts/autonomous-driving-while.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "bd995cd3de9ee9f846858defd2b444dc0e3602b0322eb63bcf7e2d52729106a6",
+      "bytes": 897
+    },
+    {
+      "relativePath": "concepts/autonomous-driving.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "5167c8846472761ae71df9044569fd3256dc13f032fe3b74e626020f1b43a2a0",
+      "bytes": 760
+    },
+    {
+      "relativePath": "concepts/avoid-stepping-low-lying.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "711fd8a109af440e39b426a005cda0dafd6422fe0eabcd103152145aa9439135",
+      "bytes": 372
+    },
+    {
+      "relativePath": "concepts/avoid-stepping-low.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "43a85c75b29cd89e70ca07c1b80cb8a06e2c926b9c5f1613af446948a6c317fb",
+      "bytes": 360
+    },
+    {
+      "relativePath": "concepts/avoid-stepping.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "5e0260c9fb02f4d07f769981bd4b39f093cab8bd19369c3e1f9ab9b804a2729d",
+      "bytes": 352
+    },
+    {
+      "relativePath": "concepts/being-adopted-representations-simultaneous.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "84b5a7206c1e8cc55547022d12303e53874890013c8d7bacf924dc0853f87fff",
+      "bytes": 426
+    },
+    {
+      "relativePath": "concepts/being-adopted-representations.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "110ca5327346a2f9022009c7b6fd1def02b178e3241de72120d21ee3e229262f",
+      "bytes": 400
+    },
+    {
+      "relativePath": "concepts/being-adopted.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "5ba141fb5ac99a7d116f1f9a4f5432a8bd01dc2d0e0c55d853d2e19f50bc81c8",
+      "bytes": 368
+    },
+    {
+      "relativePath": "concepts/benchmark-intersection.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "d1c3a1d9c1c35eb456f7c5665a7c10a324077565d71e7634bfb867685a669a93",
+      "bytes": 386
+    },
+    {
+      "relativePath": "concepts/contact-rich.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "834a7de84557070dc2e6fd5151517ca798e2aaf748ea43cf5ee8aa8bdba8efdd",
+      "bytes": 766
+    },
+    {
+      "relativePath": "concepts/control-this.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "da1ee183d6007ab2021f2c8a03fa0a3d1103f6884177f8d95a976d70ae6f4c81",
+      "bytes": 616
+    },
+    {
+      "relativePath": "concepts/high-level.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "340737a57d2726a335b47a4edf02af80a707b967b2c6fdab0037debf9969b078",
+      "bytes": 808
+    },
+    {
+      "relativePath": "concepts/multi-robot-systems.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "37b0d5af830c685932757d8d00ddf07fef9c27edd810693dd50700aed584195b",
+      "bytes": 810
+    },
+    {
+      "relativePath": "concepts/multi-robot.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "d6f5c44f8fc07f4240fb60c00c5eeb29a786bef15667bb98b7c250c1b8382860",
+      "bytes": 655
+    },
+    {
+      "relativePath": "concepts/robot-systems.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "b31149ed716d5010a106d7b0ce8201543d8c73846c7994d5dae36381e202a1b9",
+      "bytes": 601
+    },
+    {
+      "relativePath": "concepts/task-level.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "0e168ef956d5aba2c5d7b836d6f5bcb6e25a605fd7c26eb00c6c41e0a86caf63",
+      "bytes": 545
+    },
+    {
+      "relativePath": "index.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "c80e7c3b0d4547349b909eb3e04b9135540500f937ee628bf88f889c5e1891d1",
+      "bytes": 29396
+    },
+    {
+      "relativePath": "log.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "outputPath": "kbs/iros-2026-papers",
+      "sha256": "7c08b04094ce1bc4abb99ba8a74f5cf077ff3b5449c0f647c0a0e20415bf96f6",
+      "bytes": 310
+    },
+    {
+      "relativePath": "sources/0001 - What Is My Robot Thinking? Design Considerations for Transparent and Trustworthy Shared Autonomy.md",
+      "sourcePath": "kbs/iros-2026-papers - What Is My Robot Thinking? Design Considerations for Transparent and Trustworthy Shared Autonomy.md",
+      "outputPath": "kbs/iros-2026-papers - What Is My Robot Thinking? Design Considerations for Transparent and Trustworthy Shared Autonomy.md",
+      "sha256": "066658379c7edce5f4e62b38cede6725ff31935a47355db6f8997837ed9b2490",
+      "bytes": 2134
+    },
+    {
+      "relativePath": "sources/0002 - Multi-Agent Next-Best-View Optimization for Risk-Averse Planning.md",
+      "sourcePath": "kbs/iros-2026-papers - Multi-Agent Next-Best-View Optimization for Risk-Averse Planning.md",
+      "outputPath": "kbs/iros-2026-papers - Multi-Agent Next-Best-View Optimization for Risk-Averse Planning.md",
+      "sha256": "aa49fdad55f7663fadac696ebd8752527d00b501e52ab13109f090082f5ce198",
+      "bytes": 1853
+    },
+    {
+      "relativePath": "sources/0003 - CANMOT - Class-Aware Noise Modeling for Multi-Object Tracking in Autonomous Driving.md",
+      "sourcePath": "kbs/iros-2026-papers - CANMOT - Class-Aware Noise Modeling for Multi-Object Tracking in Autonomous Driving.md",
+      "outputPath": "kbs/iros-2026-papers - CANMOT - Class-Aware Noise Modeling for Multi-Object Tracking in Autonomous Driving.md",
+      "sha256": "b986816ece7735526dd6546644b5c91d3f980cfafa7c6f63e605eaf58da9894a",
+      "bytes": 2203
+    },
+    {
+      "relativePath": "sources/0004 - Improved Postural Stability Using a Lightweight Semi-Active Soft Back Support Device Under Standing Perturbations.md",
+      "sourcePath": "kbs/iros-2026-papers - Improved Postural Stability Using a Lightweight Semi-Active Soft Back Support Device Under Standing Perturbations.md",
+      "outputPath": "kbs/iros-2026-papers - Improved Postural Stability Using a Lightweight Semi-Active Soft Back Support Device Under Standing Perturbations.md",
+      "sha256": "3e317e48e7a9b4b8b23cdfd540b6f2e37e394acd343f20ad97c880e7629e8f76",
+      "bytes": 2188
+    },
+    {
+      "relativePath": "sources/0005 - Chance-Constrained MPPI under State and Dynamic Object Prediction Uncertainty and the Evaluation of Collision Risk Calibration.md",
+      "sourcePath": "kbs/iros-2026-papers - Chance-Constrained MPPI under State and Dynamic Object Prediction Uncertainty and the Evaluation of Collision Risk Calibration.md",
+      "outputPath": "kbs/iros-2026-papers - Chance-Constrained MPPI under State and Dynamic Object Prediction Uncertainty and the Evaluation of Collision Risk Calibration.md",
+      "sha256": "a3d898bad1c6a5990d144baf2eec944782fa2f4e2621e36eb420c00edbd1b84d",
+      "bytes": 2653
+    },
+    {
+      "relativePath": "sources/0006 - On the Generalization Capabilities, Design Choices and Limitations of Keypoint Imitation Learning.md",
+      "sourcePath": "kbs/iros-2026-papers - On the Generalization Capabilities, Design Choices and Limitations of Keypoint Imitation Learning.md",
+      "outputPath": "kbs/iros-2026-papers - On the Generalization Capabilities, Design Choices and Limitations of Keypoint Imitation Learning.md",
+      "sha256": "ec3acc877bcb79c735d3dea9704a92c2bc9b05952accdfdeae258d6cb2366966",
+      "bytes": 2084
+    },
+    {
+      "relativePath": "sources/0007 - PrefMoE - Robust Preference Modeling with Mixture-of-Experts Reward Learning.md",
+      "sourcePath": "kbs/iros-2026-papers - PrefMoE - Robust Preference Modeling with Mixture-of-Experts Reward Learning.md",
+      "outputPath": "kbs/iros-2026-papers - PrefMoE - Robust Preference Modeling with Mixture-of-Experts Reward Learning.md",
+      "sha256": "bf863699374850e3f6c92e92537885fe7d565c2a48b613a079e5b4f2af037706",
+      "bytes": 2041
+    },
+    {
+      "relativePath": "sources/0008 - Toward Safe Autonomous Robotic Endovascular Interventions using World Models.md",
+      "sourcePath": "kbs/iros-2026-papers - Toward Safe Autonomous Robotic Endovascular Interventions using World Models.md",
+      "outputPath": "kbs/iros-2026-papers - Toward Safe Autonomous Robotic Endovascular Interventions using World Models.md",
+      "sha256": "c8cf817049f8c4a30226cc9670e4d9fb9bb2b3c90c506589f002b0f3eff42743",
+      "bytes": 2457
+    },
+    {
+      "relativePath": "sources/0009 - Refinement of Accelerated Demonstrations via Incremental Iterative Reference Learning Control for Fast Contact-Rich Imitation Learning.md",
+      "sourcePath": "kbs/iros-2026-papers - Refinement of Accelerated Demonstrations via Incremental Iterative Reference Learning Control for Fast Contact-Rich Imitation Learning.md",
+      "outputPath": "kbs/iros-2026-papers - Refinement of Accelerated Demonstrations via Incremental Iterative Reference Learning Control for Fast Contact-Rich Imitation Learning.md",
+      "sha256": "ae7c3ce40a7458c2e3628975aee9284effd3e7ce949eaba32d4b859f22be7390",
+      "bytes": 2667
+    },
+    {
+      "relativePath": "sources/0010 - Multi-modal panoramic 3D outdoor datasets for place categorization.md",
+      "sourcePath": "kbs/iros-2026-papers - Multi-modal panoramic 3D outdoor datasets for place categorization.md",
+      "outputPath": "kbs/iros-2026-papers - Multi-modal panoramic 3D outdoor datasets for place categorization.md",
+      "sha256": "779db16f66a61717b1c7e01ec373138c59baacab6eb0cad9d27013cf4465e6b4",
+      "bytes": 1369
+    },
+    {
+      "relativePath": "sources/0011 - RACF - A Resilient Autonomous Car Framework with Object Distance Correction.md",
+      "sourcePath": "kbs/iros-2026-papers - RACF - A Resilient Autonomous Car Framework with Object Distance Correction.md",
+      "outputPath": "kbs/iros-2026-papers - RACF - A Resilient Autonomous Car Framework with Object Distance Correction.md",
+      "sha256": "da947e36a9ea0f9ac6796e601f1eca5ce3afdd9ca8d982889cd5a8ed1d7242f7",
+      "bytes": 2096
+    },
+    {
+      "relativePath": "sources/0012 - MR.ScaleMaster - Scale-Consistent Collaborative Mapping from Crowd-Sourced Monocular Videos.md",
+      "sourcePath": "kbs/iros-2026-papers - MR.ScaleMaster - Scale-Consistent Collaborative Mapping from Crowd-Sourced Monocular Videos.md",
+      "outputPath": "kbs/iros-2026-papers - MR.ScaleMaster - Scale-Consistent Collaborative Mapping from Crowd-Sourced Monocular Videos.md",
+      "sha256": "04b6dfc5a8a7dc0cfaf8012010b6e0bbc4654bfe247fe09cb5769130e9a4b564",
+      "bytes": 2071
+    },
+    {
+      "relativePath": "sources/0013 - EvoGymCM - Harnessing Continuous Material Stiffness for Soft Robot Co-Design.md",
+      "sourcePath": "kbs/iros-2026-papers - EvoGymCM - Harnessing Continuous Material Stiffness for Soft Robot Co-Design.md",
+      "outputPath": "kbs/iros-2026-papers - EvoGymCM - Harnessing Continuous Material Stiffness for Soft Robot Co-Design.md",
+      "sha256": "581def688e6466c3b48658035e8d8848ae116d3b006e3ac5584a5c471e112941",
+      "bytes": 2108
+    },
+    {
+      "relativePath": "sources/0014 - Part-Level 3D Gaussian Vehicle Generation with Joint and Hinge Axis Estimation.md",
+      "sourcePath": "kbs/iros-2026-papers - Part-Level 3D Gaussian Vehicle Generation with Joint and Hinge Axis Estimation.md",
+      "outputPath": "kbs/iros-2026-papers - Part-Level 3D Gaussian Vehicle Generation with Joint and Hinge Axis Estimation.md",
+      "sha256": "3af208808cc9b38707ba3831acdd7650893586d75f0cf22544414b333964f265",
+      "bytes": 1817
+    },
+    {
+      "relativePath": "sources/0015 - Drive-Through 3D Vehicle Exterior Reconstruction via Dynamic-Scene SfM and Distortion-Aware Gaussian Splatting.md",
+      "sourcePath": "kbs/iros-2026-papers - Drive-Through 3D Vehicle Exterior Reconstruction via Dynamic-Scene SfM and Distortion-Aware Gaussian Splatting.md",
+      "outputPath": "kbs/iros-2026-papers - Drive-Through 3D Vehicle Exterior Reconstruction via Dynamic-Scene SfM and Distortion-Aware Gaussian Splatting.md",
+      "sha256": "a361494379103c27d6a7ec339a3f303a32f3287e34fdd92085ce38a0ae53028a",
+      "bytes": 2521
+    },
+    {
+      "relativePath": "sources/0016 - HyDRA - Hybrid Domain-Aware Robust Architecture for Heterogeneous Collaborative Perception.md",
+      "sourcePath": "kbs/iros-2026-papers - HyDRA - Hybrid Domain-Aware Robust Architecture for Heterogeneous Collaborative Perception.md",
+      "outputPath": "kbs/iros-2026-papers - HyDRA - Hybrid Domain-Aware Robust Architecture for Heterogeneous Collaborative Perception.md",
+      "sha256": "521a60c91d0fe32c9fee3e584bd4e8d94baa2ad9a219ee7948d42896f37a8b4e",
+      "bytes": 1748
+    },
+    {
+      "relativePath": "sources/0017 - PHANTOM Hand.md",
+      "sourcePath": "kbs/iros-2026-papers - PHANTOM Hand.md",
+      "outputPath": "kbs/iros-2026-papers - PHANTOM Hand.md",
+      "sha256": "e247af4a2bacbffae7fdd357c854d5ff66728ab67d080ffb1a1753e6aa7411d2",
+      "bytes": 2307
+    },
+    {
+      "relativePath": "sources/0018 - Active Robotic Perception for Disease Detection and Mapping in Apple Trees.md",
+      "sourcePath": "kbs/iros-2026-papers - Active Robotic Perception for Disease Detection and Mapping in Apple Trees.md",
+      "outputPath": "kbs/iros-2026-papers - Active Robotic Perception for Disease Detection and Mapping in Apple Trees.md",
+      "sha256": "88c35641e55c97e5b45a1303804e3e864b513a3a733b48130727cf5b6ba3d242",
+      "bytes": 2535
+    },
+    {
+      "relativePath": "sources/0019 - Agile-VLA - Few-Shot Industrial Pose Rectification via Implicit Affordance Anchoring.md",
+      "sourcePath": "kbs/iros-2026-papers - Agile-VLA - Few-Shot Industrial Pose Rectification via Implicit Affordance Anchoring.md",
+      "outputPath": "kbs/iros-2026-papers - Agile-VLA - Few-Shot Industrial Pose Rectification via Implicit Affordance Anchoring.md",
+      "sha256": "3aadc1af1508e747714a380d2653b5817740555933031b962537d781fe143bf5",
+      "bytes": 1902
+    },
+    {
+      "relativePath": "sources/0020 - Wake Up to the Past - Using Memory to Model Fluid Wake Effects on Robots.md",
+      "sourcePath": "kbs/iros-2026-papers - Wake Up to the Past - Using Memory to Model Fluid Wake Effects on Robots.md",
+      "outputPath": "kbs/iros-2026-papers - Wake Up to the Past - Using Memory to Model Fluid Wake Effects on Robots.md",
+      "sha256": "c06539a3ce0db478c4aa5522b00ab833dd7932505bcaf31dc31fcf7ffa11133d",
+      "bytes": 2296
+    },
+    {
+      "relativePath": "sources/0021 - Real-Time Optical Communication Using Event-Based Vision with Moving Transmitters.md",
+      "sourcePath": "kbs/iros-2026-papers - Real-Time Optical Communication Using Event-Based Vision with Moving Transmitters.md",
+      "outputPath": "kbs/iros-2026-papers - Real-Time Optical Communication Using Event-Based Vision with Moving Transmitters.md",
+      "sha256": "a842f55664f0d8a82080c5863d3e70d82f906cfdc3101ff1e64324829faf124c",
+      "bytes": 1716
+    },
+    {
+      "relativePath": "sources/0022 - Surface-Constrained Offline Warping with Contact-Aware Online Pose Projection for Safe Robotic Trajectory Execution.md",
+      "sourcePath": "kbs/iros-2026-papers - Surface-Constrained Offline Warping with Contact-Aware Online Pose Projection for Safe Robotic Trajectory Execution.md",
+      "outputPath": "kbs/iros-2026-papers - Surface-Constrained Offline Warping with Contact-Aware Online Pose Projection for Safe Robotic Trajectory Execution.md",
+      "sha256": "e6339336afe052a73e77b63507d055a71873fbcb73683a8e0d0a3f4c59542f61",
+      "bytes": 2312
+    },
+    {
+      "relativePath": "sources/0023 - CORAL - COntextual Reasoning And Local Planning in A Hierarchical VLM Framework for Underwater Monitoring.md",
+      "sourcePath": "kbs/iros-2026-papers - CORAL - COntextual Reasoning And Local Planning in A Hierarchical VLM Framework for Underwater Monitoring.md",
+      "outputPath": "kbs/iros-2026-papers - CORAL - COntextual Reasoning And Local Planning in A Hierarchical VLM Framework for Underwater Monitoring.md",
+      "sha256": "a3374e0634046318fe825a7f833d4b04964b8fc3f09073e2af10f6384fb696ab",
+      "bytes": 2290
+    },
+    {
+      "relativePath": "sources/0024 - Physically Accurate Rigid-Body Dynamics in Particle-Based Simulation.md",
+      "sourcePath": "kbs/iros-2026-papers - Physically Accurate Rigid-Body Dynamics in Particle-Based Simulation.md",
+      "outputPath": "kbs/iros-2026-papers - Physically Accurate Rigid-Body Dynamics in Particle-Based Simulation.md",
+      "sha256": "3b7413072229108a171a6076a6f80142f75e23327580d322c448b967c1b0602e",
+      "bytes": 2039
+    },
+    {
+      "relativePath": "sources/0025 - SAATT Nav - a Socially Aware Autonomous Transparent Transportation Navigation Framework for Wheelchairs.md",
+      "sourcePath": "kbs/iros-2026-papers - SAATT Nav - a Socially Aware Autonomous Transparent Transportation Navigation Framework for Wheelchairs.md",
+      "outputPath": "kbs/iros-2026-papers - SAATT Nav - a Socially Aware Autonomous Transparent Transportation Navigation Framework for Wheelchairs.md",
+      "sha256": "65f43d37076d944cfbe3f8be76c70d586ea00e5464b0d1e754fe9430ba49960e",
+      "bytes": 2287
+    },
+    {
+      "relativePath": "sources/0026 - Bridging the Awareness Gap - Socially Mediated State Externalization for Transparent Distributed Home Robots.md",
+      "sourcePath": "kbs/iros-2026-papers - Bridging the Awareness Gap - Socially Mediated State Externalization for Transparent Distributed Home Robots.md",
+      "outputPath": "kbs/iros-2026-papers - Bridging the Awareness Gap - Socially Mediated State Externalization for Transparent Distributed Home Robots.md",
+      "sha256": "1124f01e63fe3e8f094b4e93c49ad2b7999db6cf778fcb5822d24c85788b24e6",
+      "bytes": 2289
+    },
+    {
+      "relativePath": "sources/0027 - Push, Press, Slide - Mode-Aware Planar Contact Manipulation via Reduced-Order Models.md",
+      "sourcePath": "kbs/iros-2026-papers - Push, Press, Slide - Mode-Aware Planar Contact Manipulation via Reduced-Order Models.md",
+      "outputPath": "kbs/iros-2026-papers - Push, Press, Slide - Mode-Aware Planar Contact Manipulation via Reduced-Order Models.md",
+      "sha256": "b655d56147c3b75cbd80b0b83cf05f356d074203ce5de43d4561254ccb4be478",
+      "bytes": 2097
+    },
+    {
+      "relativePath": "sources/0028 - Sim-to-reality adaptation for Deep Reinforcement Learning applied to an underwater docking application.md",
+      "sourcePath": "kbs/iros-2026-papers - Sim-to-reality adaptation for Deep Reinforcement Learning applied to an underwater docking application.md",
+      "outputPath": "kbs/iros-2026-papers - Sim-to-reality adaptation for Deep Reinforcement Learning applied to an underwater docking application.md",
+      "sha256": "c26b81c47a8705dcc7d5a50420ccfd5612fb7c3df8cef5309008390f4a375ea9",
+      "bytes": 2195
+    },
+    {
+      "relativePath": "sources/0029 - Learning Adaptive Force Control for Contact-Rich Sample Scraping with Heterogeneous Materials.md",
+      "sourcePath": "kbs/iros-2026-papers - Learning Adaptive Force Control for Contact-Rich Sample Scraping with Heterogeneous Materials.md",
+      "outputPath": "kbs/iros-2026-papers - Learning Adaptive Force Control for Contact-Rich Sample Scraping with Heterogeneous Materials.md",
+      "sha256": "8b662ae5baf261aa8533d26cea704fa8a0188d87a1858918add6fd4c0f05a9df",
+      "bytes": 2609
+    },
+    {
+      "relativePath": "sources/0030 - Semantic Landmark Particle Filter for Robot Localisation in Vineyards.md",
+      "sourcePath": "kbs/iros-2026-papers - Semantic Landmark Particle Filter for Robot Localisation in Vineyards.md",
+      "outputPath": "kbs/iros-2026-papers - Semantic Landmark Particle Filter for Robot Localisation in Vineyards.md",
+      "sha256": "a39f88dc4871bb402879f6ce3672c10edd00fd5e6d0167d68941d04d0343b00f",
+      "bytes": 2090
+    },
+    {
+      "relativePath": "sources/0031 - Octopus-inspired Distributed Control for Soft Robotic Arms - A Graph Neural Network-Based Attention Policy with Environmental Interaction.md",
+      "sourcePath": "kbs/iros-2026-papers - Octopus-inspired Distributed Control for Soft Robotic Arms - A Graph Neural Network-Based Attention Policy with Environmental Interaction.md",
+      "outputPath": "kbs/iros-2026-papers - Octopus-inspired Distributed Control for Soft Robotic Arms - A Graph Neural Network-Based Attention Policy with Environmental Interaction.md",
+      "sha256": "6c5301a37fdc250c3b3e1e27d455a23e833bf3d91624c2621c23b00579f3671d",
+      "bytes": 2226
+    },
+    {
+      "relativePath": "sources/0032 - MuxGel - Simultaneous Dual-Modal Visuo-Tactile Sensing via Spatially Multiplexing and Deep Reconstruction.md",
+      "sourcePath": "kbs/iros-2026-papers - MuxGel - Simultaneous Dual-Modal Visuo-Tactile Sensing via Spatially Multiplexing and Deep Reconstruction.md",
+      "outputPath": "kbs/iros-2026-papers - MuxGel - Simultaneous Dual-Modal Visuo-Tactile Sensing via Spatially Multiplexing and Deep Reconstruction.md",
+      "sha256": "bb664ec799c7afc5063c43b9b80408f7e45c3721f618cfde63f1fdff4de2744f",
+      "bytes": 2215
+    },
+    {
+      "relativePath": "sources/0033 - CONTACT - CONtact-aware TACTile Learning for Robotic Disassembly.md",
+      "sourcePath": "kbs/iros-2026-papers - CONTACT - CONtact-aware TACTile Learning for Robotic Disassembly.md",
+      "outputPath": "kbs/iros-2026-papers - CONTACT - CONtact-aware TACTile Learning for Robotic Disassembly.md",
+      "sha256": "1404e3f712b2d682170495a0007f5f0d060e08eec2101dadf0d780cb4d505ccb",
+      "bytes": 2263
+    },
+    {
+      "relativePath": "sources/0034 - The Neural Compass - Probabilistic Relative Feature Fields for Robotic Search.md",
+      "sourcePath": "kbs/iros-2026-papers - The Neural Compass - Probabilistic Relative Feature Fields for Robotic Search.md",
+      "outputPath": "kbs/iros-2026-papers - The Neural Compass - Probabilistic Relative Feature Fields for Robotic Search.md",
+      "sha256": "5774552748aefb56c1d33655cce933658a77ff7b86a6d226891e5ca524bef022",
+      "bytes": 2293
+    },
+    {
+      "relativePath": "sources/0035 - An Open-Source Robotics Research Platform for Autonomous Laparoscopic Surgery.md",
+      "sourcePath": "kbs/iros-2026-papers - An Open-Source Robotics Research Platform for Autonomous Laparoscopic Surgery.md",
+      "outputPath": "kbs/iros-2026-papers - An Open-Source Robotics Research Platform for Autonomous Laparoscopic Surgery.md",
+      "sha256": "13ad25bb3bfa0cac4f007f25e753ba27fdeef88794426ba34d8acaae69bb03e5",
+      "bytes": 2417
+    },
+    {
+      "relativePath": "sources/0036 - LAR-MoE - Latent-Aligned Routing for Mixture of Experts in Robotic Imitation Learning.md",
+      "sourcePath": "kbs/iros-2026-papers - LAR-MoE - Latent-Aligned Routing for Mixture of Experts in Robotic Imitation Learning.md",
+      "outputPath": "kbs/iros-2026-papers - LAR-MoE - Latent-Aligned Routing for Mixture of Experts in Robotic Imitation Learning.md",
+      "sha256": "da864dbfbc9e8489fcc579290ba9d9c4b0116f855758b6676488e9fa240158cc",
+      "bytes": 2267
+    },
+    {
+      "relativePath": "sources/0037 - LITHE - Bridging Best-Effort Python and Real-Time C++ for Hot-Swapping Robotic Control Laws on Commodity Linux.md",
+      "sourcePath": "kbs/iros-2026-papers - LITHE - Bridging Best-Effort Python and Real-Time C++ for Hot-Swapping Robotic Control Laws on Commodity Linux.md",
+      "outputPath": "kbs/iros-2026-papers - LITHE - Bridging Best-Effort Python and Real-Time C++ for Hot-Swapping Robotic Control Laws on Commodity Linux.md",
+      "sha256": "4782be0bdc22e0328790efe60117b7f1a3acf60bf31d57b34bbd03aa2a8f0138",
+      "bytes": 2556
+    },
+    {
+      "relativePath": "sources/0038 - Towards Scalable Probabilistic Human Motion Prediction with Gaussian Processes for Safe Human-Robot Collaboration.md",
+      "sourcePath": "kbs/iros-2026-papers - Towards Scalable Probabilistic Human Motion Prediction with Gaussian Processes for Safe Human-Robot Collaboration.md",
+      "outputPath": "kbs/iros-2026-papers - Towards Scalable Probabilistic Human Motion Prediction with Gaussian Processes for Safe Human-Robot Collaboration.md",
+      "sha256": "5efe72c044ec1815ae05c557802a8c98c0ba741a531c7828d0528669fc91a504",
+      "bytes": 2580
+    },
+    {
+      "relativePath": "sources/0039 - Systematic Evaluation of Novel View Synthesis for Video Place Recognition.md",
+      "sourcePath": "kbs/iros-2026-papers - Systematic Evaluation of Novel View Synthesis for Video Place Recognition.md",
+      "outputPath": "kbs/iros-2026-papers - Systematic Evaluation of Novel View Synthesis for Video Place Recognition.md",
+      "sha256": "b10f8646ffcea23ff4b05cc71fd76df58a77a75df820d5e19c36d524814d4a6a",
+      "bytes": 1598
+    },
+    {
+      "relativePath": "sources/0040 - Terrain characterization and locomotion adaptation in a small-scale lizard-inspired robot.md",
+      "sourcePath": "kbs/iros-2026-papers - Terrain characterization and locomotion adaptation in a small-scale lizard-inspired robot.md",
+      "outputPath": "kbs/iros-2026-papers - Terrain characterization and locomotion adaptation in a small-scale lizard-inspired robot.md",
+      "sha256": "513645a118395e4bf569b1c75703b1afd5abacf7dff51f0dcd5114c609fd5d09",
+      "bytes": 2281
+    },
+    {
+      "relativePath": "sources/0041 - Task-Level Decisions to Gait Level Control - A Hierarchical Policy Approach for Quadruped Navigation.md",
+      "sourcePath": "kbs/iros-2026-papers - Task-Level Decisions to Gait Level Control - A Hierarchical Policy Approach for Quadruped Navigation.md",
+      "outputPath": "kbs/iros-2026-papers - Task-Level Decisions to Gait Level Control - A Hierarchical Policy Approach for Quadruped Navigation.md",
+      "sha256": "cb654f7d8b321cf35f3e358ea3b8c124f173437bbb7cf85ed3b9e5fe104fb8a0",
+      "bytes": 2140
+    },
+    {
+      "relativePath": "sources/0042 - Self-adapting Robotic Agents through Online Continual Reinforcement Learning with World Model Feedback.md",
+      "sourcePath": "kbs/iros-2026-papers - Self-adapting Robotic Agents through Online Continual Reinforcement Learning with World Model Feedback.md",
+      "outputPath": "kbs/iros-2026-papers - Self-adapting Robotic Agents through Online Continual Reinforcement Learning with World Model Feedback.md",
+      "sha256": "be4066a74edad7b28fa6a4321937a5749b3676183899b3f579881026d9b078ca",
+      "bytes": 2044
+    },
+    {
+      "relativePath": "sources/0043 - Watch Your Step - Learning Semantically-Guided Locomotion in Cluttered Environment.md",
+      "sourcePath": "kbs/iros-2026-papers - Watch Your Step - Learning Semantically-Guided Locomotion in Cluttered Environment.md",
+      "outputPath": "kbs/iros-2026-papers - Watch Your Step - Learning Semantically-Guided Locomotion in Cluttered Environment.md",
+      "sha256": "1a37bec58365a7c66d4e7c5beeb404ea2f5b43eea47625c1cfa04412748738fe",
+      "bytes": 2032
+    },
+    {
+      "relativePath": "sources/0044 - Using VLM Reasoning to Constrain Task and Motion Planning.md",
+      "sourcePath": "kbs/iros-2026-papers - Using VLM Reasoning to Constrain Task and Motion Planning.md",
+      "outputPath": "kbs/iros-2026-papers - Using VLM Reasoning to Constrain Task and Motion Planning.md",
+      "sha256": "6589acd11dd6f5db2514870e2c426adede6f5be3a66b05e272704e013baf29ae",
+      "bytes": 1982
+    },
+    {
+      "relativePath": "sources/0045 - PRIX - Learning to Plan from Raw Pixels for End-to-End Autonomous Driving.md",
+      "sourcePath": "kbs/iros-2026-papers - PRIX - Learning to Plan from Raw Pixels for End-to-End Autonomous Driving.md",
+      "outputPath": "kbs/iros-2026-papers - PRIX - Learning to Plan from Raw Pixels for End-to-End Autonomous Driving.md",
+      "sha256": "fa825f3b4b8d526f50b3311ede83d76cc7acc2421b9b37230788d95472066ea5",
+      "bytes": 2067
+    },
+    {
+      "relativePath": "sources/0046 - SLAM&Render - A Benchmark for the Intersection Between Neural Rendering, Gaussian Splatting and SLAM.md",
+      "sourcePath": "kbs/iros-2026-papers - SLAM&Render - A Benchmark for the Intersection Between Neural Rendering, Gaussian Splatting and SLAM.md",
+      "outputPath": "kbs/iros-2026-papers - SLAM&Render - A Benchmark for the Intersection Between Neural Rendering, Gaussian Splatting and SLAM.md",
+      "sha256": "ffbc3a519df88b208a673c80f431fc2e6e6708c2e6d7d194ad98d77e77dac29c",
+      "bytes": 2453
+    },
+    {
+      "relativePath": "sources/0047 - Refined Policy Distillation - From VLA Generalists to RL Experts.md",
+      "sourcePath": "kbs/iros-2026-papers - Refined Policy Distillation - From VLA Generalists to RL Experts.md",
+      "outputPath": "kbs/iros-2026-papers - Refined Policy Distillation - From VLA Generalists to RL Experts.md",
+      "sha256": "bd7476152ef5cc16a1bd1855ec294124036e78c720baf5f88618e04daa341384",
+      "bytes": 2089
+    },
+    {
+      "relativePath": "summaries/0001 - What Is My Robot Thinking? Design Considerations for Transparent and Trustworthy Shared Autonomy.md",
+      "sourcePath": "kbs/iros-2026-papers - What Is My Robot Thinking? Design Considerations for Transparent and Trustworthy Shared Autonomy.md",
+      "outputPath": "kbs/iros-2026-papers - What Is My Robot Thinking? Design Considerations for Transparent and Trustworthy Shared Autonomy.md",
+      "sha256": "5d73a9b99a78a73edb8245a488f3f37a8789389d467938dfe09741087177515c",
+      "bytes": 2551
+    },
+    {
+      "relativePath": "summaries/0002 - Multi-Agent Next-Best-View Optimization for Risk-Averse Planning.md",
+      "sourcePath": "kbs/iros-2026-papers - Multi-Agent Next-Best-View Optimization for Risk-Averse Planning.md",
+      "outputPath": "kbs/iros-2026-papers - Multi-Agent Next-Best-View Optimization for Risk-Averse Planning.md",
+      "sha256": "13b61d8464d9a780b346135abb16d31246d791a834c69dc8b6ef6769b469c6e7",
+      "bytes": 2206
+    },
+    {
+      "relativePath": "summaries/0003 - CANMOT - Class-Aware Noise Modeling for Multi-Object Tracking in Autonomous Driving.md",
+      "sourcePath": "kbs/iros-2026-papers - CANMOT - Class-Aware Noise Modeling for Multi-Object Tracking in Autonomous Driving.md",
+      "outputPath": "kbs/iros-2026-papers - CANMOT - Class-Aware Noise Modeling for Multi-Object Tracking in Autonomous Driving.md",
+      "sha256": "3260e8293360758186b73ae2cbc773dd6a76048cf0bfcedff91e8893c20eb2db",
+      "bytes": 2593
+    },
+    {
+      "relativePath": "summaries/0004 - Improved Postural Stability Using a Lightweight Semi-Active Soft Back Support Device Under Standing Perturbations.md",
+      "sourcePath": "kbs/iros-2026-papers - Improved Postural Stability Using a Lightweight Semi-Active Soft Back Support Device Under Standing Perturbations.md",
+      "outputPath": "kbs/iros-2026-papers - Improved Postural Stability Using a Lightweight Semi-Active Soft Back Support Device Under Standing Perturbations.md",
+      "sha256": "2d30eeb3511637f695a949af6d7149e0f82a1e06d63fb497537cb71cb7d88fa8",
+      "bytes": 2639
+    },
+    {
+      "relativePath": "summaries/0005 - Chance-Constrained MPPI under State and Dynamic Object Prediction Uncertainty and the Evaluation of Collision Risk Calibration.md",
+      "sourcePath": "kbs/iros-2026-papers - Chance-Constrained MPPI under State and Dynamic Object Prediction Uncertainty and the Evaluation of Collision Risk Calibration.md",
+      "outputPath": "kbs/iros-2026-papers - Chance-Constrained MPPI under State and Dynamic Object Prediction Uncertainty and the Evaluation of Collision Risk Calibration.md",
+      "sha256": "2b0e32bb851d2f7f355c1d7b1d6e1ed64f767ff3488f2ea653c9911c996188d4",
+      "bytes": 3130
+    },
+    {
+      "relativePath": "summaries/0006 - On the Generalization Capabilities, Design Choices and Limitations of Keypoint Imitation Learning.md",
+      "sourcePath": "kbs/iros-2026-papers - On the Generalization Capabilities, Design Choices and Limitations of Keypoint Imitation Learning.md",
+      "outputPath": "kbs/iros-2026-papers - On the Generalization Capabilities, Design Choices and Limitations of Keypoint Imitation Learning.md",
+      "sha256": "ee100b1713c36dbfa4af50da5489779eb859af2e27434529437730e18091e1eb",
+      "bytes": 2503
+    },
+    {
+      "relativePath": "summaries/0007 - PrefMoE - Robust Preference Modeling with Mixture-of-Experts Reward Learning.md",
+      "sourcePath": "kbs/iros-2026-papers - PrefMoE - Robust Preference Modeling with Mixture-of-Experts Reward Learning.md",
+      "outputPath": "kbs/iros-2026-papers - PrefMoE - Robust Preference Modeling with Mixture-of-Experts Reward Learning.md",
+      "sha256": "ba0a4e3a058001ab64e834a610fc1d670a60106f6a5fa2fb2016cb8e827dd2ef",
+      "bytes": 2417
+    },
+    {
+      "relativePath": "summaries/0008 - Toward Safe Autonomous Robotic Endovascular Interventions using World Models.md",
+      "sourcePath": "kbs/iros-2026-papers - Toward Safe Autonomous Robotic Endovascular Interventions using World Models.md",
+      "outputPath": "kbs/iros-2026-papers - Toward Safe Autonomous Robotic Endovascular Interventions using World Models.md",
+      "sha256": "f1b64235921dfadc0f40baa8e106d61ba1bb0bce05c562b057d6fb2df9eea093",
+      "bytes": 2834
+    },
+    {
+      "relativePath": "summaries/0009 - Refinement of Accelerated Demonstrations via Incremental Iterative Reference Learning Control for Fast Contact-Rich Imitation Learning.md",
+      "sourcePath": "kbs/iros-2026-papers - Refinement of Accelerated Demonstrations via Incremental Iterative Reference Learning Control for Fast Contact-Rich Imitation Learning.md",
+      "outputPath": "kbs/iros-2026-papers - Refinement of Accelerated Demonstrations via Incremental Iterative Reference Learning Control for Fast Contact-Rich Imitation Learning.md",
+      "sha256": "bf1d92066eb82d5b0d28f814fd79dab072b1276eb165010fb25633e709373530",
+      "bytes": 3160
+    },
+    {
+      "relativePath": "summaries/0010 - Multi-modal panoramic 3D outdoor datasets for place categorization.md",
+      "sourcePath": "kbs/iros-2026-papers - Multi-modal panoramic 3D outdoor datasets for place categorization.md",
+      "outputPath": "kbs/iros-2026-papers - Multi-modal panoramic 3D outdoor datasets for place categorization.md",
+      "sha256": "039a521907d2d2ad4bd862aaf40e35a6c5558ed41b803429d807f3cdebf7b3cd",
+      "bytes": 1725
+    },
+    {
+      "relativePath": "summaries/0011 - RACF - A Resilient Autonomous Car Framework with Object Distance Correction.md",
+      "sourcePath": "kbs/iros-2026-papers - RACF - A Resilient Autonomous Car Framework with Object Distance Correction.md",
+      "outputPath": "kbs/iros-2026-papers - RACF - A Resilient Autonomous Car Framework with Object Distance Correction.md",
+      "sha256": "9c48db931c919e5953f11202b8b2fc3a5d3ff04bc24ba5c80a81d26b7c4c309b",
+      "bytes": 2469
+    },
+    {
+      "relativePath": "summaries/0012 - MR.ScaleMaster - Scale-Consistent Collaborative Mapping from Crowd-Sourced Monocular Videos.md",
+      "sourcePath": "kbs/iros-2026-papers - MR.ScaleMaster - Scale-Consistent Collaborative Mapping from Crowd-Sourced Monocular Videos.md",
+      "outputPath": "kbs/iros-2026-papers - MR.ScaleMaster - Scale-Consistent Collaborative Mapping from Crowd-Sourced Monocular Videos.md",
+      "sha256": "ec27f30195a64490d32c1f75ab33e366b440f204c9a686d4495ffc8a764236e2",
+      "bytes": 2476
+    },
+    {
+      "relativePath": "summaries/0013 - EvoGymCM - Harnessing Continuous Material Stiffness for Soft Robot Co-Design.md",
+      "sourcePath": "kbs/iros-2026-papers - EvoGymCM - Harnessing Continuous Material Stiffness for Soft Robot Co-Design.md",
+      "outputPath": "kbs/iros-2026-papers - EvoGymCM - Harnessing Continuous Material Stiffness for Soft Robot Co-Design.md",
+      "sha256": "78a3be1772559e67631648a872aef0369b60aaed9bcf036adafdffc78a03f3c1",
+      "bytes": 2483
+    },
+    {
+      "relativePath": "summaries/0014 - Part-Level 3D Gaussian Vehicle Generation with Joint and Hinge Axis Estimation.md",
+      "sourcePath": "kbs/iros-2026-papers - Part-Level 3D Gaussian Vehicle Generation with Joint and Hinge Axis Estimation.md",
+      "outputPath": "kbs/iros-2026-papers - Part-Level 3D Gaussian Vehicle Generation with Joint and Hinge Axis Estimation.md",
+      "sha256": "3bdb24796ec3700d4b7a69e00171de0634ccb88d1c7dd197f07e2a4e9ec42510",
+      "bytes": 2197
+    },
+    {
+      "relativePath": "summaries/0015 - Drive-Through 3D Vehicle Exterior Reconstruction via Dynamic-Scene SfM and Distortion-Aware Gaussian Splatting.md",
+      "sourcePath": "kbs/iros-2026-papers - Drive-Through 3D Vehicle Exterior Reconstruction via Dynamic-Scene SfM and Distortion-Aware Gaussian Splatting.md",
+      "outputPath": "kbs/iros-2026-papers - Drive-Through 3D Vehicle Exterior Reconstruction via Dynamic-Scene SfM and Distortion-Aware Gaussian Splatting.md",
+      "sha256": "819ab810270316a19eb17191a1da38163028a337131d6dbb53bc42cab44da499",
+      "bytes": 2965
+    },
+    {
+      "relativePath": "summaries/0016 - HyDRA - Hybrid Domain-Aware Robust Architecture for Heterogeneous Collaborative Perception.md",
+      "sourcePath": "kbs/iros-2026-papers - HyDRA - Hybrid Domain-Aware Robust Architecture for Heterogeneous Collaborative Perception.md",
+      "outputPath": "kbs/iros-2026-papers - HyDRA - Hybrid Domain-Aware Robust Architecture for Heterogeneous Collaborative Perception.md",
+      "sha256": "416f93d56b4d561af1a6f33e05f76b6527f66c1dd8eb0f05c392554706eacbf7",
+      "bytes": 2151
+    },
+    {
+      "relativePath": "summaries/0017 - PHANTOM Hand.md",
+      "sourcePath": "kbs/iros-2026-papers - PHANTOM Hand.md",
+      "outputPath": "kbs/iros-2026-papers - PHANTOM Hand.md",
+      "sha256": "751e49d9fc09174be91ecec508e19967e85a07de3eda42e01cfee807350bb5aa",
+      "bytes": 2555
+    },
+    {
+      "relativePath": "summaries/0018 - Active Robotic Perception for Disease Detection and Mapping in Apple Trees.md",
+      "sourcePath": "kbs/iros-2026-papers - Active Robotic Perception for Disease Detection and Mapping in Apple Trees.md",
+      "outputPath": "kbs/iros-2026-papers - Active Robotic Perception for Disease Detection and Mapping in Apple Trees.md",
+      "sha256": "2561c9032544b2077c9cb934ed7bbe423653518cf16ecf7bebeec2c26088d85c",
+      "bytes": 2907
+    },
+    {
+      "relativePath": "summaries/0019 - Agile-VLA - Few-Shot Industrial Pose Rectification via Implicit Affordance Anchoring.md",
+      "sourcePath": "kbs/iros-2026-papers - Agile-VLA - Few-Shot Industrial Pose Rectification via Implicit Affordance Anchoring.md",
+      "outputPath": "kbs/iros-2026-papers - Agile-VLA - Few-Shot Industrial Pose Rectification via Implicit Affordance Anchoring.md",
+      "sha256": "80643a7cf07276bd7df43eb0b58e78df03d09c085cfb521a408f05cfede2b290",
+      "bytes": 2293
+    },
+    {
+      "relativePath": "summaries/0020 - Wake Up to the Past - Using Memory to Model Fluid Wake Effects on Robots.md",
+      "sourcePath": "kbs/iros-2026-papers - Wake Up to the Past - Using Memory to Model Fluid Wake Effects on Robots.md",
+      "outputPath": "kbs/iros-2026-papers - Wake Up to the Past - Using Memory to Model Fluid Wake Effects on Robots.md",
+      "sha256": "da826f2ea1be6db5f37a6710b065481fbcd73e234d746bd3e70d3d3cc66bbd45",
+      "bytes": 2663
+    },
+    {
+      "relativePath": "summaries/0021 - Real-Time Optical Communication Using Event-Based Vision with Moving Transmitters.md",
+      "sourcePath": "kbs/iros-2026-papers - Real-Time Optical Communication Using Event-Based Vision with Moving Transmitters.md",
+      "outputPath": "kbs/iros-2026-papers - Real-Time Optical Communication Using Event-Based Vision with Moving Transmitters.md",
+      "sha256": "b42c8a512117067e9006db057101cd30deb28017f33768ec6232a18baaa85e06",
+      "bytes": 2102
+    },
+    {
+      "relativePath": "summaries/0022 - Surface-Constrained Offline Warping with Contact-Aware Online Pose Projection for Safe Robotic Trajectory Execution.md",
+      "sourcePath": "kbs/iros-2026-papers - Surface-Constrained Offline Warping with Contact-Aware Online Pose Projection for Safe Robotic Trajectory Execution.md",
+      "outputPath": "kbs/iros-2026-papers - Surface-Constrained Offline Warping with Contact-Aware Online Pose Projection for Safe Robotic Trajectory Execution.md",
+      "sha256": "ba1a32852dcc378046a292bd88973ad52b41f8954e30d1bee39236ba66b98c47",
+      "bytes": 2766
+    },
+    {
+      "relativePath": "summaries/0023 - CORAL - COntextual Reasoning And Local Planning in A Hierarchical VLM Framework for Underwater Monitoring.md",
+      "sourcePath": "kbs/iros-2026-papers - CORAL - COntextual Reasoning And Local Planning in A Hierarchical VLM Framework for Underwater Monitoring.md",
+      "outputPath": "kbs/iros-2026-papers - CORAL - COntextual Reasoning And Local Planning in A Hierarchical VLM Framework for Underwater Monitoring.md",
+      "sha256": "e3bcbf13d44fb137a6224c332b9317121de570b3b9980d47bfd8962405a26fea",
+      "bytes": 2723
+    },
+    {
+      "relativePath": "summaries/0024 - Physically Accurate Rigid-Body Dynamics in Particle-Based Simulation.md",
+      "sourcePath": "kbs/iros-2026-papers - Physically Accurate Rigid-Body Dynamics in Particle-Based Simulation.md",
+      "outputPath": "kbs/iros-2026-papers - Physically Accurate Rigid-Body Dynamics in Particle-Based Simulation.md",
+      "sha256": "621ab1f8d0d3ba022912b0ec4708f52ed6d7f3b273142c5d68c9a1e783c8befe",
+      "bytes": 2399
+    },
+    {
+      "relativePath": "summaries/0025 - SAATT Nav - a Socially Aware Autonomous Transparent Transportation Navigation Framework for Wheelchairs.md",
+      "sourcePath": "kbs/iros-2026-papers - SAATT Nav - a Socially Aware Autonomous Transparent Transportation Navigation Framework for Wheelchairs.md",
+      "outputPath": "kbs/iros-2026-papers - SAATT Nav - a Socially Aware Autonomous Transparent Transportation Navigation Framework for Wheelchairs.md",
+      "sha256": "db0971f4dd47cc0302783c0e179d13abceb64bea0cf2feaa3fd82b07404c23a1",
+      "bytes": 2716
+    },
+    {
+      "relativePath": "summaries/0026 - Bridging the Awareness Gap - Socially Mediated State Externalization for Transparent Distributed Home Robots.md",
+      "sourcePath": "kbs/iros-2026-papers - Bridging the Awareness Gap - Socially Mediated State Externalization for Transparent Distributed Home Robots.md",
+      "outputPath": "kbs/iros-2026-papers - Bridging the Awareness Gap - Socially Mediated State Externalization for Transparent Distributed Home Robots.md",
+      "sha256": "edeaebc42d4a9f94f03163bfb6b8521d11070d0cf8c9758a43e8e82f4bf5b06b",
+      "bytes": 2728
+    },
+    {
+      "relativePath": "summaries/0027 - Push, Press, Slide - Mode-Aware Planar Contact Manipulation via Reduced-Order Models.md",
+      "sourcePath": "kbs/iros-2026-papers - Push, Press, Slide - Mode-Aware Planar Contact Manipulation via Reduced-Order Models.md",
+      "outputPath": "kbs/iros-2026-papers - Push, Press, Slide - Mode-Aware Planar Contact Manipulation via Reduced-Order Models.md",
+      "sha256": "c47b6ed87e4514cd0df373d26ca7c3853cd603d9d421b76b393937ffc59246c3",
+      "bytes": 2488
+    },
+    {
+      "relativePath": "summaries/0028 - Sim-to-reality adaptation for Deep Reinforcement Learning applied to an underwater docking application.md",
+      "sourcePath": "kbs/iros-2026-papers - Sim-to-reality adaptation for Deep Reinforcement Learning applied to an underwater docking application.md",
+      "outputPath": "kbs/iros-2026-papers - Sim-to-reality adaptation for Deep Reinforcement Learning applied to an underwater docking application.md",
+      "sha256": "1c714e77bdb58b6b3a1b33ab310c774f7e611578fd08abddad4a4adec7cd163e",
+      "bytes": 2623
+    },
+    {
+      "relativePath": "summaries/0029 - Learning Adaptive Force Control for Contact-Rich Sample Scraping with Heterogeneous Materials.md",
+      "sourcePath": "kbs/iros-2026-papers - Learning Adaptive Force Control for Contact-Rich Sample Scraping with Heterogeneous Materials.md",
+      "outputPath": "kbs/iros-2026-papers - Learning Adaptive Force Control for Contact-Rich Sample Scraping with Heterogeneous Materials.md",
+      "sha256": "c95ada125db55a82c13ec47fd999dff84f7b375104892c8f346c4447ed48cb03",
+      "bytes": 3019
+    },
+    {
+      "relativePath": "summaries/0030 - Semantic Landmark Particle Filter for Robot Localisation in Vineyards.md",
+      "sourcePath": "kbs/iros-2026-papers - Semantic Landmark Particle Filter for Robot Localisation in Vineyards.md",
+      "outputPath": "kbs/iros-2026-papers - Semantic Landmark Particle Filter for Robot Localisation in Vineyards.md",
+      "sha256": "8ec0dafa3341d7cbc086c87d49866d324af876ab395140d8daf8366a5c726a0a",
+      "bytes": 2452
+    },
+    {
+      "relativePath": "summaries/0031 - Octopus-inspired Distributed Control for Soft Robotic Arms - A Graph Neural Network-Based Attention Policy with Environmental Interaction.md",
+      "sourcePath": "kbs/iros-2026-papers - Octopus-inspired Distributed Control for Soft Robotic Arms - A Graph Neural Network-Based Attention Policy with Environmental Interaction.md",
+      "outputPath": "kbs/iros-2026-papers - Octopus-inspired Distributed Control for Soft Robotic Arms - A Graph Neural Network-Based Attention Policy with Environmental Interaction.md",
+      "sha256": "92956e70310008f84b68827469b97ba13ded02c748da9456062c02a7331cc7d6",
+      "bytes": 2723
+    },
+    {
+      "relativePath": "summaries/0032 - MuxGel - Simultaneous Dual-Modal Visuo-Tactile Sensing via Spatially Multiplexing and Deep Reconstruction.md",
+      "sourcePath": "kbs/iros-2026-papers - MuxGel - Simultaneous Dual-Modal Visuo-Tactile Sensing via Spatially Multiplexing and Deep Reconstruction.md",
+      "outputPath": "kbs/iros-2026-papers - MuxGel - Simultaneous Dual-Modal Visuo-Tactile Sensing via Spatially Multiplexing and Deep Reconstruction.md",
+      "sha256": "aff4ae4cd76d78e32891acf479e2cd81f04150be9b434d62e74c8a1f6c676619",
+      "bytes": 2648
+    },
+    {
+      "relativePath": "summaries/0033 - CONTACT - CONtact-aware TACTile Learning for Robotic Disassembly.md",
+      "sourcePath": "kbs/iros-2026-papers - CONTACT - CONtact-aware TACTile Learning for Robotic Disassembly.md",
+      "outputPath": "kbs/iros-2026-papers - CONTACT - CONtact-aware TACTile Learning for Robotic Disassembly.md",
+      "sha256": "029470b18ac61cf6ce288c7986780f608f6a055b29db01b0ad45095a6e255107",
+      "bytes": 2614
+    },
+    {
+      "relativePath": "summaries/0034 - The Neural Compass - Probabilistic Relative Feature Fields for Robotic Search.md",
+      "sourcePath": "kbs/iros-2026-papers - The Neural Compass - Probabilistic Relative Feature Fields for Robotic Search.md",
+      "outputPath": "kbs/iros-2026-papers - The Neural Compass - Probabilistic Relative Feature Fields for Robotic Search.md",
+      "sha256": "af5ede9a7f6756d9d2a6730eaf8047c7ef83e6767191eb124351ccfcd6a6f8db",
+      "bytes": 2670
+    },
+    {
+      "relativePath": "summaries/0035 - An Open-Source Robotics Research Platform for Autonomous Laparoscopic Surgery.md",
+      "sourcePath": "kbs/iros-2026-papers - An Open-Source Robotics Research Platform for Autonomous Laparoscopic Surgery.md",
+      "outputPath": "kbs/iros-2026-papers - An Open-Source Robotics Research Platform for Autonomous Laparoscopic Surgery.md",
+      "sha256": "d55349189754b68dfc6541e88e88432da8e79b05f7697a4e82513b93c69110ea",
+      "bytes": 2795
+    },
+    {
+      "relativePath": "summaries/0036 - LAR-MoE - Latent-Aligned Routing for Mixture of Experts in Robotic Imitation Learning.md",
+      "sourcePath": "kbs/iros-2026-papers - LAR-MoE - Latent-Aligned Routing for Mixture of Experts in Robotic Imitation Learning.md",
+      "outputPath": "kbs/iros-2026-papers - LAR-MoE - Latent-Aligned Routing for Mixture of Experts in Robotic Imitation Learning.md",
+      "sha256": "4f1f3e530042b99fd55426353a68d99aef77efa566e6b8540a9b6d1711d8bea4",
+      "bytes": 2660
+    },
+    {
+      "relativePath": "summaries/0037 - LITHE - Bridging Best-Effort Python and Real-Time C++ for Hot-Swapping Robotic Control Laws on Commodity Linux.md",
+      "sourcePath": "kbs/iros-2026-papers - LITHE - Bridging Best-Effort Python and Real-Time C++ for Hot-Swapping Robotic Control Laws on Commodity Linux.md",
+      "outputPath": "kbs/iros-2026-papers - LITHE - Bridging Best-Effort Python and Real-Time C++ for Hot-Swapping Robotic Control Laws on Commodity Linux.md",
+      "sha256": "04b07e112fecfdb9b64036501c3e44c52fed64f140e397c16cadb27945eea3e8",
+      "bytes": 2999
+    },
+    {
+      "relativePath": "summaries/0038 - Towards Scalable Probabilistic Human Motion Prediction with Gaussian Processes for Safe Human-Robot Collaboration.md",
+      "sourcePath": "kbs/iros-2026-papers - Towards Scalable Probabilistic Human Motion Prediction with Gaussian Processes for Safe Human-Robot Collaboration.md",
+      "outputPath": "kbs/iros-2026-papers - Towards Scalable Probabilistic Human Motion Prediction with Gaussian Processes for Safe Human-Robot Collaboration.md",
+      "sha256": "bbc8fcf0ae36b8eb4b06c506dbd6117945ac900b2289481ff00f3055739bfc55",
+      "bytes": 3030
+    },
+    {
+      "relativePath": "summaries/0039 - Systematic Evaluation of Novel View Synthesis for Video Place Recognition.md",
+      "sourcePath": "kbs/iros-2026-papers - Systematic Evaluation of Novel View Synthesis for Video Place Recognition.md",
+      "outputPath": "kbs/iros-2026-papers - Systematic Evaluation of Novel View Synthesis for Video Place Recognition.md",
+      "sha256": "e6e9f10e79fd2692fbae01f6bced4f3bf9501f822cbb987ae8069f258691f797",
+      "bytes": 1968
+    },
+    {
+      "relativePath": "summaries/0040 - Terrain characterization and locomotion adaptation in a small-scale lizard-inspired robot.md",
+      "sourcePath": "kbs/iros-2026-papers - Terrain characterization and locomotion adaptation in a small-scale lizard-inspired robot.md",
+      "outputPath": "kbs/iros-2026-papers - Terrain characterization and locomotion adaptation in a small-scale lizard-inspired robot.md",
+      "sha256": "0ba7b0332033f8627c4a92663a1da31e60edd135ba297e3ceef3d59181977e58",
+      "bytes": 2683
+    },
+    {
+      "relativePath": "summaries/0041 - Task-Level Decisions to Gait Level Control - A Hierarchical Policy Approach for Quadruped Navigation.md",
+      "sourcePath": "kbs/iros-2026-papers - Task-Level Decisions to Gait Level Control - A Hierarchical Policy Approach for Quadruped Navigation.md",
+      "outputPath": "kbs/iros-2026-papers - Task-Level Decisions to Gait Level Control - A Hierarchical Policy Approach for Quadruped Navigation.md",
+      "sha256": "96d341c8a997fab6ed61839dc98dca07134c41a9df62407776da72776af92b72",
+      "bytes": 2563
+    },
+    {
+      "relativePath": "summaries/0042 - Self-adapting Robotic Agents through Online Continual Reinforcement Learning with World Model Feedback.md",
+      "sourcePath": "kbs/iros-2026-papers - Self-adapting Robotic Agents through Online Continual Reinforcement Learning with World Model Feedback.md",
+      "outputPath": "kbs/iros-2026-papers - Self-adapting Robotic Agents through Online Continual Reinforcement Learning with World Model Feedback.md",
+      "sha256": "2332c3c148585b6db00d1d239943f3f214762fa334ef934b2c52fa81a670986e",
+      "bytes": 2472
+    },
+    {
+      "relativePath": "summaries/0043 - Watch Your Step - Learning Semantically-Guided Locomotion in Cluttered Environment.md",
+      "sourcePath": "kbs/iros-2026-papers - Watch Your Step - Learning Semantically-Guided Locomotion in Cluttered Environment.md",
+      "outputPath": "kbs/iros-2026-papers - Watch Your Step - Learning Semantically-Guided Locomotion in Cluttered Environment.md",
+      "sha256": "cfd9131f233d495ebfd792be1863f832e7c8ac26a1794357e427209a9445a3e2",
+      "bytes": 2419
+    },
+    {
+      "relativePath": "summaries/0044 - Using VLM Reasoning to Constrain Task and Motion Planning.md",
+      "sourcePath": "kbs/iros-2026-papers - Using VLM Reasoning to Constrain Task and Motion Planning.md",
+      "outputPath": "kbs/iros-2026-papers - Using VLM Reasoning to Constrain Task and Motion Planning.md",
+      "sha256": "626765714db49a5660a1811c4ce2b852bf1d2eb30405aeecc085ddb458a6b0f8",
+      "bytes": 2320
+    },
+    {
+      "relativePath": "summaries/0045 - PRIX - Learning to Plan from Raw Pixels for End-to-End Autonomous Driving.md",
+      "sourcePath": "kbs/iros-2026-papers - PRIX - Learning to Plan from Raw Pixels for End-to-End Autonomous Driving.md",
+      "outputPath": "kbs/iros-2026-papers - PRIX - Learning to Plan from Raw Pixels for End-to-End Autonomous Driving.md",
+      "sha256": "88d44baf23460892d5a854da3148a3935d0d424aa13060d276b4737b0037d9ae",
+      "bytes": 2436
+    },
+    {
+      "relativePath": "summaries/0046 - SLAM&Render - A Benchmark for the Intersection Between Neural Rendering, Gaussian Splatting and SLAM.md",
+      "sourcePath": "kbs/iros-2026-papers - SLAM&Render - A Benchmark for the Intersection Between Neural Rendering, Gaussian Splatting and SLAM.md",
+      "outputPath": "kbs/iros-2026-papers - SLAM&Render - A Benchmark for the Intersection Between Neural Rendering, Gaussian Splatting and SLAM.md",
+      "sha256": "d7fd00a4c9f56934269d57aa0c8b242016cd9390a9438b6d871e99c38aea1602",
+      "bytes": 2876
+    },
+    {
+      "relativePath": "summaries/0047 - Refined Policy Distillation - From VLA Generalists to RL Experts.md",
+      "sourcePath": "kbs/iros-2026-papers - Refined Policy Distillation - From VLA Generalists to RL Experts.md",
+      "outputPath": "kbs/iros-2026-papers - Refined Policy Distillation - From VLA Generalists to RL Experts.md",
+      "sha256": "8fd444de2ee84b3f9f94e6258808361002ffc0330e3636a87b81e899dc792507",
+      "bytes": 2440
+    }
+  ],
+  "skipped": [
+    {
+      "relativePath": "AGENTS.md",
+      "sourcePath": "kbs/iros-2026-papers",
+      "reason": "excluded generated/state file"
+    }
+  ],
+  "totals": {
+    "copiedFiles": 294,
+    "skippedFiles": 1,
+    "copiedBytes": 339954
+  }
+}

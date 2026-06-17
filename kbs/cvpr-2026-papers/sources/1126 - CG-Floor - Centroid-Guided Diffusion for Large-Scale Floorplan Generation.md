@@ -1,0 +1,42 @@
+---
+doc_type: source
+venue: CVPR 2026
+paper_index: 1126
+---
+
+# 1126. CG-Floor: Centroid-Guided Diffusion for Large-Scale Floorplan Generation
+
+## Provenance
+
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Lian_CG-Floor_Centroid-Guided_Diffusion_for_Large-Scale_Floorplan_Generation_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Lian_CG-Floor_Centroid-Guided_Diffusion_for_Large-Scale_Floorplan_Generation_CVPR_2026_paper.pdf
+- Authors: Lian, Hongjin, Ma, Jian, Chen, Hongjie, Li, Jia, Hu, Ruizhen, Lai, Yu-Kun, Li, Kun
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/1126 - CG-Floor - Centroid-Guided Diffusion for Large-Scale Floorplan Generation]]
+
+## Concepts
+
+- [[concepts/diffusion-models|Diffusion Models]]
+- [[concepts/diffusion-transformers|Diffusion Transformers]]
+- [[concepts/text-to-image-generation|Text-to-Image Generation]]
+- [[concepts/video-generation|Video Generation]]
+
+## Abstract
+
+Large-scale floorplan generation is critical for virtual space planning and architectural
+simulation. Although existing methods have shown success in generating small-scale floorplans with
+simple room shapes, they struggle to handle complex room connections and irregular room shapes that
+arise in large-scale floorplans. In this paper, we propose CG-Floor, a centroid-guided hierarchical
+framework that explicitly decouples room position and shape generation to address these issues. We
+first introduce the size-aware semantic centroid heatmap, derived from predicted room centroids and
+sizes, which provides a structured representation to guide the effective generation of a
+coarse-to-fine floorplan generator while ensuring semantic alignment. Additionally, we train a
+vector quantized codebook of floorplans with complex room shapes to capture the diversity of room
+shapes and employ a latent diffusion transformer to generate large-scale floorplans featuring
+non-Manhattan room shapes. CG-Floor achieves state-of-the-art performance on the large-scale MSD
+dataset, and supports 3D floorplan conversion and editing, demonstrating the practicality of our
+approach. The code is available at https://cic.tju.edu.cn/faculty/likun/projects/CG-Floor.
+

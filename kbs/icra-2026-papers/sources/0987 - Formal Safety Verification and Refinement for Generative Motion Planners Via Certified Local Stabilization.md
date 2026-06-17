@@ -1,0 +1,41 @@
+---
+doc_type: source
+venue: ICRA 2026
+paper_index: 987
+---
+
+# 0987. Formal Safety Verification and Refinement for Generative Motion Planners Via Certified Local Stabilization
+
+## Provenance
+
+- arXiv: http://arxiv.org/abs/2509.19688v1
+- PDF: https://arxiv.org/pdf/2509.19688v1
+- Authors: Devesh Nath, Haoran Yin, Glen Chou
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/0987 - Formal Safety Verification and Refinement for Generative Motion Planners Via Certified Local Stabilization]]
+
+## Concepts
+
+- [[concepts/aware-motion|Aware Motion]]
+- [[concepts/closed-loop|Closed Loop]]
+- [[concepts/flow-matching|Flow Matching]]
+- [[concepts/neural-network|Neural Network]]
+
+## Abstract
+
+We present a method for formal safety verification of learning-based generative motion planners.
+Generative motion planners (GMPs) offer advantages over traditional planners, but verifying the
+safety and dynamic feasibility of their outputs is difficult since neural network verification (NNV)
+tools scale only to a few hundred neurons, while GMPs often contain millions. To preserve GMP
+expressiveness while enabling verification, our key insight is to imitate the GMP by stabilizing
+references sampled from the GMP with a small neural tracking controller and then applying NNV to the
+closed-loop dynamics. This yields reachable sets that rigorously certify closed-loop safety, while
+the controller enforces dynamic feasibility. Building on this, we construct a library of verified
+GMP references and deploy them online in a way that imitates the original GMP distribution whenever
+it is safe to do so, improving safety without retraining. We evaluate across diverse planners,
+including diffusion, flow matching, and vision-language models, improving safety in simulation (on
+ground robots and quadcopters) and on hardware (differential-drive robot).
+

@@ -1,0 +1,259 @@
+# Knowledge Base Index
+
+IROS 2026 arXiv-matched accepted papers, rebuilt with deterministic concept extraction over titles and abstracts.
+arXiv PDF URLs are preserved for provenance; PDFs were not bulk-downloaded for this KB.
+
+- Papers: 47
+- Concepts: 198
+- Source: https://export.arxiv.org/api/query?search_query=co:%22IROS%202026%22
+
+## Concepts
+
+- [[concepts/address-this|Address This]] (8 papers)
+- [[concepts/autonomous-driving-while|Autonomous Driving While]] (6 papers)
+- [[concepts/autonomous-driving-while-end|Autonomous Driving While End]] (6 papers)
+- [[concepts/accurate-time-control-while|Accurate Time Control While]] (5 papers)
+- [[concepts/adapting-robotic-agents-through|Adapting Robotic Agents Through]] (5 papers)
+- [[concepts/aerial-robot-that|Aerial Robot That]] (5 papers)
+- [[concepts/autonomous-driving|Autonomous Driving]] (5 papers)
+- [[concepts/high-level|High Level]] (5 papers)
+- [[concepts/multi-robot-systems|Multi Robot Systems]] (5 papers)
+- [[concepts/adaptive-force-control-contact|Adaptive Force Control Contact]] (4 papers)
+- [[concepts/aerial-robot-that-location|Aerial Robot That Location]] (4 papers)
+- [[concepts/contact-rich|Contact Rich]] (4 papers)
+- [[concepts/multi-robot|Multi Robot]] (4 papers)
+- [[concepts/abstraction-world-enable-search|Abstraction World Enable Search]] (3 papers)
+- [[concepts/adaptation-deep|Adaptation Deep]] (3 papers)
+- [[concepts/agents-through-online|Agents Through Online]] (3 papers)
+- [[concepts/aligned-routing-mixture-experts|Aligned Routing Mixture Experts]] (3 papers)
+- [[concepts/control-this|Control This]] (3 papers)
+- [[concepts/robot-systems|Robot Systems]] (3 papers)
+- [[concepts/task-level|Task Level]] (3 papers)
+- [[concepts/abstraction-continuous-motion|Abstraction Continuous Motion]] (2 papers)
+- [[concepts/abstraction-world|Abstraction World]] (2 papers)
+- [[concepts/abstraction-world-enable|Abstraction World Enable]] (2 papers)
+- [[concepts/accelerating-demonstrations-alters-contact|Accelerating Demonstrations Alters Contact]] (2 papers)
+- [[concepts/accurate-time-control|Accurate Time Control]] (2 papers)
+- [[concepts/acquire-how-they|Acquire How They]] (2 papers)
+- [[concepts/acquire-manipulation|Acquire Manipulation]] (2 papers)
+- [[concepts/acquire-manipulation-skills|Acquire Manipulation Skills]] (2 papers)
+- [[concepts/action-vla|Action VLA]] (2 papers)
+- [[concepts/active-robotic|Active Robotic]] (2 papers)
+- [[concepts/active-robotic-perception|Active Robotic Perception]] (2 papers)
+- [[concepts/active-robotic-perception-disease|Active Robotic Perception Disease]] (2 papers)
+- [[concepts/active-soft|Active Soft]] (2 papers)
+- [[concepts/adaptation-deep-reinforcement|Adaptation Deep Reinforcement]] (2 papers)
+- [[concepts/adapting-robotic-agents|Adapting Robotic Agents]] (2 papers)
+- [[concepts/adapting-unpredictable-environmental-conditions|Adapting Unpredictable Environmental Conditions]] (2 papers)
+- [[concepts/address-this-challenge-propose|Address This Challenge Propose]] (2 papers)
+- [[concepts/adopted-navigation|Adopted Navigation]] (2 papers)
+- [[concepts/adopted-navigation-dynamic|Adopted Navigation Dynamic]] (2 papers)
+- [[concepts/adopted-navigation-dynamic-environments|Adopted Navigation Dynamic Environments]] (2 papers)
+- [[concepts/adopted-representations-simultaneous|Adopted Representations Simultaneous]] (2 papers)
+- [[concepts/advanced-driven-robotics|Advanced Driven Robotics]] (2 papers)
+- [[concepts/advanced-driven-robotics-deploying|Advanced Driven Robotics Deploying]] (2 papers)
+- [[concepts/aerial-aquatic-robots-that|Aerial Aquatic Robots That]] (2 papers)
+- [[concepts/aerial-robot|Aerial Robot]] (2 papers)
+- [[concepts/agent-next-best-view|Agent Next Best View]] (2 papers)
+- [[concepts/agents-through-online-continual|Agents Through Online Continual]] (2 papers)
+- [[concepts/agile-vla|Agile VLA]] (2 papers)
+- [[concepts/aligned-routing-mixture|Aligned Routing Mixture]] (2 papers)
+- [[concepts/also-force-dependent-state|Also Force Dependent State]] (2 papers)
+- [[concepts/applied-underwater|Applied Underwater]] (2 papers)
+- [[concepts/applied-underwater-docking|Applied Underwater Docking]] (2 papers)
+- [[concepts/approach-quadruped-navigation-world|Approach Quadruped Navigation World]] (2 papers)
+- [[concepts/ability-cope|Ability Cope]] (1 papers)
+- [[concepts/ability-cope-unforeseen|Ability Cope Unforeseen]] (1 papers)
+- [[concepts/ability-cope-unforeseen-changes|Ability Cope Unforeseen Changes]] (1 papers)
+- [[concepts/ability-perform|Ability Perform]] (1 papers)
+- [[concepts/ability-perform-precise|Ability Perform Precise]] (1 papers)
+- [[concepts/ability-perform-precise-free|Ability Perform Precise Free]] (1 papers)
+- [[concepts/abrupt-scale|Abrupt Scale]] (1 papers)
+- [[concepts/abrupt-scale-collapse|Abrupt Scale Collapse]] (1 papers)
+- [[concepts/abrupt-scale-collapse-false|Abrupt Scale Collapse False]] (1 papers)
+- [[concepts/abstraction-continuous|Abstraction Continuous]] (1 papers)
+- [[concepts/accelerated-demonstrations|Accelerated Demonstrations]] (1 papers)
+- [[concepts/accelerated-demonstrations-incremental|Accelerated Demonstrations Incremental]] (1 papers)
+- [[concepts/accelerated-demonstrations-incremental-iterative|Accelerated Demonstrations Incremental Iterative]] (1 papers)
+- [[concepts/accelerated-demonstrations-repurposing|Accelerated Demonstrations Repurposing]] (1 papers)
+- [[concepts/accelerated-demonstrations-repurposing-iterative|Accelerated Demonstrations Repurposing Iterative]] (1 papers)
+- [[concepts/accelerated-scientific|Accelerated Scientific]] (1 papers)
+- [[concepts/accelerated-scientific-discovery|Accelerated Scientific Discovery]] (1 papers)
+- [[concepts/accelerated-scientific-discovery-driven|Accelerated Scientific Discovery Driven]] (1 papers)
+- [[concepts/accelerating-demonstrations|Accelerating Demonstrations]] (1 papers)
+- [[concepts/accelerating-demonstrations-alters|Accelerating Demonstrations Alters]] (1 papers)
+- [[concepts/accurate-rigid|Accurate Rigid]] (1 papers)
+- [[concepts/accurate-rigid-body|Accurate Rigid Body]] (1 papers)
+- [[concepts/accurate-rigid-body-dynamics|Accurate Rigid Body Dynamics]] (1 papers)
+- [[concepts/accurate-time|Accurate Time]] (1 papers)
+- [[concepts/acquire-how|Acquire How]] (1 papers)
+- [[concepts/acquire-how-they-should|Acquire How They Should]] (1 papers)
+- [[concepts/acquire-manipulation-skills-demonstrations|Acquire Manipulation Skills Demonstrations]] (1 papers)
+- [[concepts/act-disturbances|Act Disturbances]] (1 papers)
+- [[concepts/act-disturbances-adjacent|Act Disturbances Adjacent]] (1 papers)
+- [[concepts/act-disturbances-adjacent-robots|Act Disturbances Adjacent Robots]] (1 papers)
+- [[concepts/actions-depend|Actions Depend]] (1 papers)
+- [[concepts/actions-depend-internal|Actions Depend Internal]] (1 papers)
+- [[concepts/actions-depend-internal-intent|Actions Depend Internal Intent]] (1 papers)
+- [[concepts/activating-specialized|Activating Specialized]] (1 papers)
+- [[concepts/activating-specialized-subnetworks|Activating Specialized Subnetworks]] (1 papers)
+- [[concepts/activating-specialized-subnetworks-but|Activating Specialized Subnetworks But]] (1 papers)
+- [[concepts/active-soft-back|Active Soft Back]] (1 papers)
+- [[concepts/active-soft-back-support|Active Soft Back Support]] (1 papers)
+- [[concepts/actuation-asymmetric|Actuation Asymmetric]] (1 papers)
+- [[concepts/actuation-asymmetric-friction|Actuation Asymmetric Friction]] (1 papers)
+- [[concepts/actuation-asymmetric-friction-limits|Actuation Asymmetric Friction Limits]] (1 papers)
+- [[concepts/adaptation-different|Adaptation Different]] (1 papers)
+- [[concepts/adaptation-different-tasks|Adaptation Different Tasks]] (1 papers)
+- [[concepts/adaptation-different-tasks-environments|Adaptation Different Tasks Environments]] (1 papers)
+- [[concepts/adaptation-during|Adaptation During]] (1 papers)
+- [[concepts/adaptation-during-deployment|Adaptation During Deployment]] (1 papers)
+- [[concepts/adaptation-small|Adaptation Small]] (1 papers)
+- [[concepts/adaptation-small-scale|Adaptation Small Scale]] (1 papers)
+- [[concepts/adaptation-small-scale-lizard|Adaptation Small Scale Lizard]] (1 papers)
+- [[concepts/adapting-material|Adapting Material]] (1 papers)
+- [[concepts/adapting-material-stiffness|Adapting Material Stiffness]] (1 papers)
+- [[concepts/adapting-material-stiffness-field|Adapting Material Stiffness Field]] (1 papers)
+- [[concepts/adapting-robotic|Adapting Robotic]] (1 papers)
+- [[concepts/adapting-unpredictable|Adapting Unpredictable]] (1 papers)
+- [[concepts/adapting-unpredictable-environmental|Adapting Unpredictable Environmental]] (1 papers)
+- [[concepts/adaptive-force|Adaptive Force]] (1 papers)
+- [[concepts/adaptive-force-control|Adaptive Force Control]] (1 papers)
+- [[concepts/adaptive-grasping|Adaptive Grasping]] (1 papers)
+- [[concepts/adaptive-grasping-but|Adaptive Grasping But]] (1 papers)
+- [[concepts/adaptive-grasping-but-often|Adaptive Grasping But Often]] (1 papers)
+- [[concepts/address-challenge|Address Challenge]] (1 papers)
+- [[concepts/address-challenge-this|Address Challenge This]] (1 papers)
+- [[concepts/address-challenge-this-presents|Address Challenge This Presents]] (1 papers)
+- [[concepts/address-this-activating|Address This Activating]] (1 papers)
+- [[concepts/address-this-activating-specialized|Address This Activating Specialized]] (1 papers)
+- [[concepts/address-this-challenge|Address This Challenge]] (1 papers)
+- [[concepts/address-this-stitching|Address This Stitching]] (1 papers)
+- [[concepts/address-this-stitching-together|Address This Stitching Together]] (1 papers)
+- [[concepts/addresses-both|Addresses Both]] (1 papers)
+- [[concepts/addresses-both-failure|Addresses Both Failure]] (1 papers)
+- [[concepts/addresses-both-failure-modes|Addresses Both Failure Modes]] (1 papers)
+- [[concepts/adhere-safety|Adhere Safety]] (1 papers)
+- [[concepts/adhere-safety-kinematic|Adhere Safety Kinematic]] (1 papers)
+- [[concepts/adhere-safety-kinematic-constraints|Adhere Safety Kinematic Constraints]] (1 papers)
+- [[concepts/adjacent-robots|Adjacent Robots]] (1 papers)
+- [[concepts/adjacent-robots-wake|Adjacent Robots Wake]] (1 papers)
+- [[concepts/adjacent-robots-wake-effects|Adjacent Robots Wake Effects]] (1 papers)
+- [[concepts/adopted-representations|Adopted Representations]] (1 papers)
+- [[concepts/adopted-representations-simultaneous-localization|Adopted Representations Simultaneous Localization]] (1 papers)
+- [[concepts/adults-particularly|Adults Particularly]] (1 papers)
+- [[concepts/adults-particularly-susceptible|Adults Particularly Susceptible]] (1 papers)
+- [[concepts/adults-particularly-susceptible-falls|Adults Particularly Susceptible Falls]] (1 papers)
+- [[concepts/advanced-driven|Advanced Driven]] (1 papers)
+- [[concepts/aerial-aquatic|Aerial Aquatic]] (1 papers)
+- [[concepts/aerial-aquatic-robots|Aerial Aquatic Robots]] (1 papers)
+- [[concepts/affordance-anchoring|Affordance Anchoring]] (1 papers)
+- [[concepts/affordance-anchoring-deploying|Affordance Anchoring Deploying]] (1 papers)
+- [[concepts/agent-next|Agent Next]] (1 papers)
+- [[concepts/agent-next-best|Agent Next Best]] (1 papers)
+- [[concepts/agent-performance|Agent Performance]] (1 papers)
+- [[concepts/agent-performance-degraded|Agent Performance Degraded]] (1 papers)
+- [[concepts/agent-performance-degraded-heterogeneity|Agent Performance Degraded Heterogeneity]] (1 papers)
+- [[concepts/agent-represents|Agent Represents]] (1 papers)
+- [[concepts/agent-represents-arm|Agent Represents Arm]] (1 papers)
+- [[concepts/agent-represents-arm-environment|Agent Represents Arm Environment]] (1 papers)
+- [[concepts/agents-through|Agents Through]] (1 papers)
+- [[concepts/aliasing-parallel|Aliasing Parallel]] (1 papers)
+- [[concepts/aliasing-parallel-crop|Aliasing Parallel Crop]] (1 papers)
+- [[concepts/aliasing-parallel-crop-rows|Aliasing Parallel Crop Rows]] (1 papers)
+- [[concepts/aligned-routing|Aligned Routing]] (1 papers)
+- [[concepts/alignment-but|Alignment But]] (1 papers)
+- [[concepts/alignment-but-also|Alignment But Also]] (1 papers)
+- [[concepts/alignment-but-also-force|Alignment But Also Force]] (1 papers)
+- [[concepts/along-curved|Along Curved]] (1 papers)
+- [[concepts/along-curved-surfaces|Along Curved Surfaces]] (1 papers)
+- [[concepts/along-curved-surfaces-frequently|Along Curved Surfaces Frequently]] (1 papers)
+- [[concepts/also-force|Also Force]] (1 papers)
+- [[concepts/also-force-dependent|Also Force Dependent]] (1 papers)
+- [[concepts/alternative-manual|Alternative Manual]] (1 papers)
+- [[concepts/alternative-manual-reward|Alternative Manual Reward]] (1 papers)
+- [[concepts/alternative-manual-reward-engineering|Alternative Manual Reward Engineering]] (1 papers)
+- [[concepts/alternative-traditional|Alternative Traditional]] (1 papers)
+- [[concepts/alternative-traditional-control|Alternative Traditional Control]] (1 papers)
+- [[concepts/alternative-traditional-control-methods|Alternative Traditional Control Methods]] (1 papers)
+- [[concepts/alters-contact|Alters Contact]] (1 papers)
+- [[concepts/alters-contact-dynamics|Alters Contact Dynamics]] (1 papers)
+- [[concepts/alters-contact-dynamics-induces|Alters Contact Dynamics Induces]] (1 papers)
+- [[concepts/although-legged|Although Legged]] (1 papers)
+- [[concepts/although-legged-robots|Although Legged Robots]] (1 papers)
+- [[concepts/although-legged-robots-demonstrate|Although Legged Robots Demonstrate]] (1 papers)
+- [[concepts/anatomies-extended|Anatomies Extended]] (1 papers)
+- [[concepts/anatomies-extended-navigation|Anatomies Extended Navigation]] (1 papers)
+- [[concepts/anatomies-extended-navigation-horizons|Anatomies Extended Navigation Horizons]] (1 papers)
+- [[concepts/annotators-generated|Annotators Generated]] (1 papers)
+- [[concepts/annotators-generated-synthetic|Annotators Generated Synthetic]] (1 papers)
+- [[concepts/annotators-generated-synthetic-teachers|Annotators Generated Synthetic Teachers]] (1 papers)
+- [[concepts/annotators-inconsistency|Annotators Inconsistency]] (1 papers)
+- [[concepts/annotators-inconsistency-within|Annotators Inconsistency Within]] (1 papers)
+- [[concepts/anticipate-react|Anticipate React]] (1 papers)
+- [[concepts/application-deep|Application Deep]] (1 papers)
+- [[concepts/application-deep-reinforcement|Application Deep Reinforcement]] (1 papers)
+- [[concepts/approach-quadruped|Approach Quadruped]] (1 papers)
+- [[concepts/approach-quadruped-navigation|Approach Quadruped Navigation]] (1 papers)
+- [[concepts/architecture-segmented|Architecture Segmented]] (1 papers)
+- [[concepts/architecture-segmented-soft|Architecture Segmented Soft]] (1 papers)
+- [[concepts/automated-adaptation|Automated Adaptation]] (1 papers)
+- [[concepts/automated-adaptation-during|Automated Adaptation During]] (1 papers)
+- [[concepts/automated-adaptation-during-deployment|Automated Adaptation During Deployment]] (1 papers)
+- [[concepts/avoid-stepping|Avoid Stepping]] (1 papers)
+- [[concepts/avoid-stepping-low|Avoid Stepping Low]] (1 papers)
+- [[concepts/avoid-stepping-low-lying|Avoid Stepping Low Lying]] (1 papers)
+- [[concepts/being-adopted|Being Adopted]] (1 papers)
+- [[concepts/being-adopted-representations|Being Adopted Representations]] (1 papers)
+- [[concepts/being-adopted-representations-simultaneous|Being Adopted Representations Simultaneous]] (1 papers)
+- [[concepts/benchmark-intersection|Benchmark Intersection]] (1 papers)
+
+## Documents
+
+- [[summaries/0001 - What Is My Robot Thinking? Design Considerations for Transparent and Trustworthy Shared Autonomy]] - [[concepts/aerial-robot-that|Aerial Robot That]], [[concepts/aerial-robot-that-location|Aerial Robot That Location]], [[concepts/multi-robot-systems|Multi Robot Systems]]
+- [[summaries/0002 - Multi-Agent Next-Best-View Optimization for Risk-Averse Planning]] - [[concepts/agent-next-best-view|Agent Next Best View]], [[concepts/agent-next-best|Agent Next Best]], [[concepts/agent-next|Agent Next]]
+- [[summaries/0003 - CANMOT - Class-Aware Noise Modeling for Multi-Object Tracking in Autonomous Driving]] - [[concepts/autonomous-driving|Autonomous Driving]], [[concepts/autonomous-driving-while|Autonomous Driving While]], [[concepts/autonomous-driving-while-end|Autonomous Driving While End]]
+- [[summaries/0004 - Improved Postural Stability Using a Lightweight Semi-Active Soft Back Support Device Under Standing Perturbations]] - [[concepts/active-soft-back-support|Active Soft Back Support]], [[concepts/active-soft-back|Active Soft Back]], [[concepts/active-soft|Active Soft]]
+- [[summaries/0005 - Chance-Constrained MPPI under State and Dynamic Object Prediction Uncertainty and the Evaluation of Collision Risk Calibration]] - [[concepts/adopted-navigation-dynamic-environments|Adopted Navigation Dynamic Environments]], [[concepts/adopted-navigation-dynamic|Adopted Navigation Dynamic]], [[concepts/address-this|Address This]]
+- [[summaries/0006 - On the Generalization Capabilities, Design Choices and Limitations of Keypoint Imitation Learning]] - [[concepts/abstraction-world-enable|Abstraction World Enable]], [[concepts/abstraction-world-enable-search|Abstraction World Enable Search]], [[concepts/acquire-how-they|Acquire How They]]
+- [[summaries/0007 - PrefMoE - Robust Preference Modeling with Mixture-of-Experts Reward Learning]] - [[concepts/aligned-routing-mixture-experts|Aligned Routing Mixture Experts]], [[concepts/alternative-manual-reward-engineering|Alternative Manual Reward Engineering]], [[concepts/alternative-manual-reward|Alternative Manual Reward]]
+- [[summaries/0008 - Toward Safe Autonomous Robotic Endovascular Interventions using World Models]] - [[concepts/approach-quadruped-navigation-world|Approach Quadruped Navigation World]], [[concepts/autonomous-driving-while|Autonomous Driving While]], [[concepts/autonomous-driving-while-end|Autonomous Driving While End]]
+- [[summaries/0009 - Refinement of Accelerated Demonstrations via Incremental Iterative Reference Learning Control for Fast Contact-Rich Imitation Learning]] - [[concepts/accelerated-demonstrations|Accelerated Demonstrations]], [[concepts/contact-rich|Contact Rich]], [[concepts/accelerated-demonstrations-repurposing-iterative|Accelerated Demonstrations Repurposing Iterative]]
+- [[summaries/0010 - Multi-modal panoramic 3D outdoor datasets for place categorization]] - [[concepts/multi-robot|Multi Robot]], [[concepts/multi-robot-systems|Multi Robot Systems]]
+- [[summaries/0011 - RACF - A Resilient Autonomous Car Framework with Object Distance Correction]] - [[concepts/autonomous-driving|Autonomous Driving]], [[concepts/autonomous-driving-while|Autonomous Driving While]], [[concepts/autonomous-driving-while-end|Autonomous Driving While End]]
+- [[summaries/0012 - MR.ScaleMaster - Scale-Consistent Collaborative Mapping from Crowd-Sourced Monocular Videos]] - [[concepts/abrupt-scale-collapse|Abrupt Scale Collapse]], [[concepts/abrupt-scale-collapse-false|Abrupt Scale Collapse False]], [[concepts/addresses-both-failure-modes|Addresses Both Failure Modes]]
+- [[summaries/0013 - EvoGymCM - Harnessing Continuous Material Stiffness for Soft Robot Co-Design]] - [[concepts/adapting-material-stiffness-field|Adapting Material Stiffness Field]], [[concepts/adapting-material-stiffness|Adapting Material Stiffness]], [[concepts/adapting-material|Adapting Material]]
+- [[summaries/0014 - Part-Level 3D Gaussian Vehicle Generation with Joint and Hinge Axis Estimation]] - [[concepts/autonomous-driving|Autonomous Driving]], [[concepts/high-level|High Level]], [[concepts/task-level|Task Level]]
+- [[summaries/0015 - Drive-Through 3D Vehicle Exterior Reconstruction via Dynamic-Scene SfM and Distortion-Aware Gaussian Splatting]] - [[concepts/agents-through-online|Agents Through Online]], [[concepts/agents-through-online-continual|Agents Through Online Continual]], [[concepts/adapting-robotic-agents-through|Adapting Robotic Agents Through]]
+- [[summaries/0016 - HyDRA - Hybrid Domain-Aware Robust Architecture for Heterogeneous Collaborative Perception]] - [[concepts/address-this-challenge|Address This Challenge]], [[concepts/address-this|Address This]], [[concepts/active-robotic-perception|Active Robotic Perception]]
+- [[summaries/0017 - PHANTOM Hand]] - [[concepts/adaptive-grasping-but-often|Adaptive Grasping But Often]], [[concepts/adaptive-grasping-but|Adaptive Grasping But]], [[concepts/adaptive-grasping|Adaptive Grasping]]
+- [[summaries/0018 - Active Robotic Perception for Disease Detection and Mapping in Apple Trees]] - [[concepts/active-robotic-perception|Active Robotic Perception]], [[concepts/active-robotic|Active Robotic]], [[concepts/active-robotic-perception-disease|Active Robotic Perception Disease]]
+- [[summaries/0019 - Agile-VLA - Few-Shot Industrial Pose Rectification via Implicit Affordance Anchoring]] - [[concepts/affordance-anchoring|Affordance Anchoring]], [[concepts/agile-vla|Agile VLA]], [[concepts/affordance-anchoring-deploying|Affordance Anchoring Deploying]]
+- [[summaries/0020 - Wake Up to the Past - Using Memory to Model Fluid Wake Effects on Robots]] - [[concepts/adjacent-robots-wake-effects|Adjacent Robots Wake Effects]], [[concepts/adjacent-robots-wake|Adjacent Robots Wake]], [[concepts/act-disturbances-adjacent-robots|Act Disturbances Adjacent Robots]]
+- [[summaries/0021 - Real-Time Optical Communication Using Event-Based Vision with Moving Transmitters]] - [[concepts/multi-robot-systems|Multi Robot Systems]], [[concepts/accurate-time-control-while|Accurate Time Control While]], [[concepts/multi-robot|Multi Robot]]
+- [[summaries/0022 - Surface-Constrained Offline Warping with Contact-Aware Online Pose Projection for Safe Robotic Trajectory Execution]] - [[concepts/along-curved-surfaces-frequently|Along Curved Surfaces Frequently]], [[concepts/along-curved-surfaces|Along Curved Surfaces]], [[concepts/adapting-robotic-agents-through|Adapting Robotic Agents Through]]
+- [[summaries/0023 - CORAL - COntextual Reasoning And Local Planning in A Hierarchical VLM Framework for Underwater Monitoring]] - [[concepts/high-level|High Level]], [[concepts/applied-underwater|Applied Underwater]], [[concepts/applied-underwater-docking|Applied Underwater Docking]]
+- [[summaries/0024 - Physically Accurate Rigid-Body Dynamics in Particle-Based Simulation]] - [[concepts/accurate-rigid-body-dynamics|Accurate Rigid Body Dynamics]], [[concepts/accurate-rigid-body|Accurate Rigid Body]], [[concepts/accurate-rigid|Accurate Rigid]]
+- [[summaries/0025 - SAATT Nav - a Socially Aware Autonomous Transparent Transportation Navigation Framework for Wheelchairs]] - [[concepts/adopted-navigation-dynamic-environments|Adopted Navigation Dynamic Environments]], [[concepts/autonomous-driving-while|Autonomous Driving While]], [[concepts/autonomous-driving-while-end|Autonomous Driving While End]]
+- [[summaries/0026 - Bridging the Awareness Gap - Socially Mediated State Externalization for Transparent Distributed Home Robots]] - [[concepts/multi-robot-systems|Multi Robot Systems]], [[concepts/aerial-aquatic-robots-that|Aerial Aquatic Robots That]], [[concepts/control-this|Control This]]
+- [[summaries/0027 - Push, Press, Slide - Mode-Aware Planar Contact Manipulation via Reduced-Order Models]] - [[concepts/adaptive-force-control-contact|Adaptive Force Control Contact]], [[concepts/accelerating-demonstrations-alters-contact|Accelerating Demonstrations Alters Contact]], [[concepts/acquire-manipulation|Acquire Manipulation]]
+- [[summaries/0028 - Sim-to-reality adaptation for Deep Reinforcement Learning applied to an underwater docking application]] - [[concepts/application-deep-reinforcement|Application Deep Reinforcement]], [[concepts/adaptation-deep-reinforcement|Adaptation Deep Reinforcement]], [[concepts/application-deep|Application Deep]]
+- [[summaries/0029 - Learning Adaptive Force Control for Contact-Rich Sample Scraping with Heterogeneous Materials]] - [[concepts/adaptive-force-control|Adaptive Force Control]], [[concepts/adaptive-force|Adaptive Force]], [[concepts/contact-rich|Contact Rich]]
+- [[summaries/0030 - Semantic Landmark Particle Filter for Robot Localisation in Vineyards]] - [[concepts/aliasing-parallel-crop-rows|Aliasing Parallel Crop Rows]], [[concepts/aliasing-parallel-crop|Aliasing Parallel Crop]], [[concepts/aerial-robot-that|Aerial Robot That]]
+- [[summaries/0031 - Octopus-inspired Distributed Control for Soft Robotic Arms - A Graph Neural Network-Based Attention Policy with Environmental Interaction]] - [[concepts/architecture-segmented-soft|Architecture Segmented Soft]], [[concepts/accurate-time-control-while|Accurate Time Control While]], [[concepts/adapting-unpredictable-environmental-conditions|Adapting Unpredictable Environmental Conditions]]
+- [[summaries/0032 - MuxGel - Simultaneous Dual-Modal Visuo-Tactile Sensing via Spatially Multiplexing and Deep Reconstruction]] - [[concepts/address-this|Address This]], [[concepts/adaptation-deep|Adaptation Deep]], [[concepts/adaptation-deep-reinforcement|Adaptation Deep Reinforcement]]
+- [[summaries/0033 - CONTACT - CONtact-aware TACTile Learning for Robotic Disassembly]] - [[concepts/contact-rich|Contact Rich]], [[concepts/alignment-but-also|Alignment But Also]], [[concepts/adapting-robotic-agents-through|Adapting Robotic Agents Through]]
+- [[summaries/0034 - The Neural Compass - Probabilistic Relative Feature Fields for Robotic Search]] - [[concepts/adapting-robotic-agents|Adapting Robotic Agents]], [[concepts/adapting-robotic-agents-through|Adapting Robotic Agents Through]], [[concepts/address-this|Address This]]
+- [[summaries/0035 - An Open-Source Robotics Research Platform for Autonomous Laparoscopic Surgery]] - [[concepts/advanced-driven-robotics|Advanced Driven Robotics]], [[concepts/advanced-driven-robotics-deploying|Advanced Driven Robotics Deploying]], [[concepts/autonomous-driving|Autonomous Driving]]
+- [[summaries/0036 - LAR-MoE - Latent-Aligned Routing for Mixture of Experts in Robotic Imitation Learning]] - [[concepts/aligned-routing|Aligned Routing]], [[concepts/aligned-routing-mixture-experts|Aligned Routing Mixture Experts]], [[concepts/aligned-routing-mixture|Aligned Routing Mixture]]
+- [[summaries/0037 - LITHE - Bridging Best-Effort Python and Real-Time C++ for Hot-Swapping Robotic Control Laws on Commodity Linux]] - [[concepts/accurate-time-control-while|Accurate Time Control While]], [[concepts/accurate-time-control|Accurate Time Control]], [[concepts/control-this|Control This]]
+- [[summaries/0038 - Towards Scalable Probabilistic Human Motion Prediction with Gaussian Processes for Safe Human-Robot Collaboration]] - [[concepts/abstraction-continuous-motion|Abstraction Continuous Motion]], [[concepts/aerial-robot-that|Aerial Robot That]], [[concepts/aerial-robot-that-location|Aerial Robot That Location]]
+- [[summaries/0039 - Systematic Evaluation of Novel View Synthesis for Video Place Recognition]] - [[concepts/aerial-robot|Aerial Robot]], [[concepts/agent-next-best-view|Agent Next Best View]], [[concepts/aerial-robot-that-location|Aerial Robot That Location]]
+- [[summaries/0040 - Terrain characterization and locomotion adaptation in a small-scale lizard-inspired robot]] - [[concepts/adaptation-small-scale-lizard|Adaptation Small Scale Lizard]], [[concepts/adaptation-small-scale|Adaptation Small Scale]], [[concepts/adaptation-small|Adaptation Small]]
+- [[summaries/0041 - Task-Level Decisions to Gait Level Control - A Hierarchical Policy Approach for Quadruped Navigation]] - [[concepts/task-level|Task Level]], [[concepts/approach-quadruped-navigation-world|Approach Quadruped Navigation World]], [[concepts/approach-quadruped-navigation|Approach Quadruped Navigation]]
+- [[summaries/0042 - Self-adapting Robotic Agents through Online Continual Reinforcement Learning with World Model Feedback]] - [[concepts/adapting-robotic-agents-through|Adapting Robotic Agents Through]], [[concepts/agents-through-online-continual|Agents Through Online Continual]], [[concepts/adapting-robotic-agents|Adapting Robotic Agents]]
+- [[summaries/0043 - Watch Your Step - Learning Semantically-Guided Locomotion in Cluttered Environment]] - [[concepts/although-legged-robots-demonstrate|Although Legged Robots Demonstrate]], [[concepts/although-legged-robots|Although Legged Robots]], [[concepts/address-this|Address This]]
+- [[summaries/0044 - Using VLM Reasoning to Constrain Task and Motion Planning]] - [[concepts/abstraction-continuous-motion|Abstraction Continuous Motion]], [[concepts/task-level|Task Level]], [[concepts/high-level|High Level]]
+- [[summaries/0045 - PRIX - Learning to Plan from Raw Pixels for End-to-End Autonomous Driving]] - [[concepts/autonomous-driving|Autonomous Driving]], [[concepts/autonomous-driving-while-end|Autonomous Driving While End]], [[concepts/autonomous-driving-while|Autonomous Driving While]]
+- [[summaries/0046 - SLAM&Render - A Benchmark for the Intersection Between Neural Rendering, Gaussian Splatting and SLAM]] - [[concepts/benchmark-intersection|Benchmark Intersection]], [[concepts/being-adopted|Being Adopted]], [[concepts/adopted-representations-simultaneous-localization|Adopted Representations Simultaneous Localization]]
+- [[summaries/0047 - Refined Policy Distillation - From VLA Generalists to RL Experts]] - [[concepts/action-vla|Action VLA]], [[concepts/agile-vla|Agile VLA]], [[concepts/aligned-routing-mixture-experts|Aligned Routing Mixture Experts]]

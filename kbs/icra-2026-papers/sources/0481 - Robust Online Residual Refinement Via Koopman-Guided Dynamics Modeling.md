@@ -1,0 +1,44 @@
+---
+doc_type: source
+venue: ICRA 2026
+paper_index: 481
+---
+
+# 0481. Robust Online Residual Refinement Via Koopman-Guided Dynamics Modeling
+
+## Provenance
+
+- arXiv: http://arxiv.org/abs/2509.12562v1
+- PDF: https://arxiv.org/pdf/2509.12562v1
+- Authors: Zhefei Gong, Shangke Lyu, Pengxiang Ding, Wei Xiao, Donglin Wang
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/0481 - Robust Online Residual Refinement Via Koopman-Guided Dynamics Modeling]]
+
+## Concepts
+
+- [[concepts/address-this|Address This]]
+- [[concepts/closed-loop|Closed Loop]]
+- [[concepts/horizon-tasks|Horizon Tasks]]
+- [[concepts/long-horizon-tasks|Long Horizon Tasks]]
+
+## Abstract
+
+Imitation learning (IL) enables efficient skill acquisition from demonstrations but often struggles
+with long-horizon tasks and high-precision control due to compounding errors. Residual policy
+learning offers a promising, model-agnostic solution by refining a base policy through closed-loop
+corrections. However, existing approaches primarily focus on local corrections to the base policy,
+lacking a global understanding of state evolution, which limits robustness and generalization to
+unseen scenarios. To address this, we propose incorporating global dynamics modeling to guide
+residual policy updates. Specifically, we leverage Koopman operator theory to impose linear
+time-invariant structure in a learned latent space, enabling reliable state transitions and improved
+extrapolation for long-horizon prediction and unseen environments. We introduce KORR (Koopman-guided
+Online Residual Refinement), a simple yet effective framework that conditions residual corrections
+on Koopman-predicted latent states, enabling globally informed and stable action refinement. We
+evaluate KORR on long-horizon, fine-grained robotic furniture assembly tasks under various
+perturbations. Results demonstrate consistent gains in performance, robustness, and generalization
+over strong baselines. Our findings further highlight the potential of Koopman-based modeling to
+bridge modern learning methods with classical control theory.
+

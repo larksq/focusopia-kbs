@@ -1,0 +1,45 @@
+---
+doc_type: source
+venue: ICRA 2026
+paper_index: 37
+---
+
+# 0037. UrbanHuRo: A Two-Layer Human-Robot Collaboration Framework for the Joint Optimization of Heterogeneous Urban Services
+
+## Provenance
+
+- arXiv: http://arxiv.org/abs/2603.03701v1
+- PDF: https://arxiv.org/pdf/2603.03701v1
+- Authors: Tonmoy Dey, Lin Jiang, Zheng Dong, Guang Wang
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/0037 - UrbanHuRo - A Two-Layer Human-Robot Collaboration Framework for the Joint Optimization of Heterogeneous Urban Services]]
+
+## Concepts
+
+- [[concepts/challenging-due|Challenging Due]]
+- [[concepts/dynamic-environments|Dynamic Environments]]
+- [[concepts/most-existing|Most Existing]]
+- [[concepts/robot-collaboration|Robot Collaboration]]
+
+## Abstract
+
+In the vision of smart cities, technologies are being developed to enhance the efficiency of urban
+services and improve residents' quality of life. However, most existing research focuses on
+optimizing individual services in isolation, without adequately considering reciprocal interactions
+among heterogeneous urban services that could yield higher efficiency and improved resource
+utilization. For example, human couriers could collect traffic and air quality data along their
+delivery routes, while sensing robots could assist with on-demand delivery during peak hours,
+enhancing both sensing coverage and delivery efficiency. However, the joint optimization of
+different urban services is challenging due to potentially conflicting objectives and the need for
+real-time coordination in dynamic environments. In this paper, we propose UrbanHuRo, a two-layer
+human-robot collaboration framework for joint optimization of heterogeneous urban services,
+demonstrated through crowdsourced delivery and urban sensing. UrbanHuRo includes two key designs:
+(i) a scalable distributed MapReduce-based K-submodular maximization module for efficient order
+dispatch, and (ii) a deep submodular reward reinforcement learning algorithm for sensing route
+planning. Experimental evaluations on real-world datasets from a food delivery platform demonstrate
+that UrbanHuRo improves sensing coverage by 29.7% and courier income by 39.2% on average in most
+settings, while also significantly reducing the number of overdue orders.
+

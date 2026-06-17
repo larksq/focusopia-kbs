@@ -1,0 +1,67 @@
+---
+doc_type: concept
+paper_count: 55
+---
+
+# Medical Imaging
+
+Computational analysis and generation of clinical or biomedical images for diagnosis, reconstruction, planning, and reasoning.
+
+## Linked papers
+
+- [[summaries/0065 - Dual Ascent Diffusion for Inverse Problems]]
+- [[summaries/0284 - Learning Generalizable 3D Medical Image Representations from Mask-Guided Self-Supervision]]
+- [[summaries/0347 - Learning Diffeomorphism for Medical Image Registration with Time-Embedded Architectures Using Semigroup Regularization]]
+- [[summaries/0354 - Sparse Task Vector Mixup with Hypernetworks for Efficient Knowledge Transfer in Whole-Slide Image Prognosis]]
+- [[summaries/0590 - LUMINA - A Multi-Vendor Mammography Benchmark with Energy Harmonization Protocol]]
+- [[summaries/0615 - Rethinking Box Supervision - Bias-Free Weakly Supervised Medical Segmentation]]
+- [[summaries/0620 - Electromagnetic Inverse Scattering from a Single Transmitter]]
+- [[summaries/0623 - Every Error has Its Magnitude - Asymmetric Mistake Severity Training for Multiclass Multiple Instance Learning]]
+- [[summaries/0676 - Scaling Self-Supervised and Cross-Modal Pretraining for Volumetric CT Transformers]]
+- [[summaries/0766 - PGR-Net - Prior-Guided ROI Reasoning Network for Brain Tumor MRI Segmentation]]
+- [[summaries/0789 - Clinically-Grounded Counterfactual Reasoning for Medical Video Diagnosis]]
+- [[summaries/0885 - Efficient Unrolled Networks for Large-Scale 3D Inverse Problems]]
+- [[summaries/0894 - X-PCR - A Benchmark for Cross-modality Progressive Clinical Reasoning in Ophthalmic Diagnosis]]
+- [[summaries/0901 - InvCoSS - Inversion-driven Continual Self-supervised Learning in Medical Multi-modal Image Pre-training]]
+- [[summaries/0941 - SegMoTE - Token-Level Mixture of Experts for Medical Image Segmentation]]
+- [[summaries/1030 - Similarity-as-Evidence - Calibrating Overconfident VLMs for Interpretable and Label-Efficient Medical Active Learning]]
+- [[summaries/1102 - CARE - A Molecular-Guided Foundation Model with Adaptive Region Modeling for Whole Slide Image Analysis]]
+- [[summaries/1191 - DK-DDIL - Adaptive Knowledge Retention for Dynamic Domain-Incremental Learning in Medical Imaging]]
+- [[summaries/1286 - Beyond the Static-World - Lifelong Learning for All-in-One Medical Image Restoration]]
+- [[summaries/1398 - GeoSemba - Reconstructing State Space Model for Cross Paradigm Representation in Medical Image Segmentation]]
+- [[summaries/1629 - Contrastive Cross-Bag Augmentation for Multiple Instance Learning-based Whole Slide Image Classification]]
+- [[summaries/1786 - Few-for-Many Personalized Federated Learning]]
+- [[summaries/1973 - Cell-Type Prototype-Informed Neural Network for Gene Expression Estimation from Pathology Images]]
+- [[summaries/1993 - Dual-level Adapter Boosting Prompt-free Curvilinear Structure Segmentation]]
+- [[summaries/2001 - Masked-Diffusion Autoencoders for 3D Medical Vision Representation Learning]]
+- [[summaries/2267 - VesMamba - 3D Pulmonary Vessel Segmentation from CT images via Mamba with Structural Perception and Scale-aware Filtering]]
+- [[summaries/2366 - URICA - A Uniformity Region Affine Identifier Capture Algorithm for Arbitrary Region Retrieval in Pathology Images]]
+- [[summaries/2516 - Solving a Nonlinear Blind Inverse Problem for Tagged MRI with Physics and Deep Generative Priors]]
+- [[summaries/2531 - OmniFM - Toward Modality-Robust and Task-Agnostic Federated Learning for Heterogeneous Medical Imaging]]
+- [[summaries/2578 - Multimodal Causality-Driven Representation Learning for Generalizable Medical Image Segmentation]]
+- [[summaries/2590 - X-WIN - Building Chest Radiograph World Model via Predictive Sensing]]
+- [[summaries/2645 - KAMP - Knowledge-Anchored Multimodal Pretraining Framework for Medical Image Representation]]
+- [[summaries/2732 - Any2Any 3D Diffusion Models with Knowledge Transfer - A Radiotherapy Planning Study]]
+- [[summaries/2829 - Virtual Full-stack Scanning of Brain MRI via Imputing Any Quantised Code]]
+- [[summaries/2844 - Dual-Level Hypergraph Generation for Addressing Feature Scarcity in Whole-Slide Image Classification]]
+- [[summaries/2864 - LATA - Laplacian-Assisted Transductive Adaptation for Conformal Uncertainty in Medical VLMs]]
+- [[summaries/2889 - D2T2 - Multimodal Automated Planning for Brachytherapy]]
+- [[summaries/2938 - A Supervised Multi-task Framework for Joint cryo-ET Restoration Enabled by Generative Physical Simulation]]
+- [[summaries/2990 - Adaptive Anisotropic Gaussian Splatting for Multi-contrast MRI Arbitrary-Scale Super-Resolution with Anatomy Guidance]]
+- [[summaries/2993 - PMRNet - Physics-informed Multi-scale Refinement Network for Medical Image Segmentation]]
+- [[summaries/2994 - HalluGen - Synthesizing Realistic and Controllable Hallucinations for Evaluating Image Restoration]]
+- [[summaries/3045 - MedLIME - A Distribution-Aligned and Evidence-Supported Framework for Medical Saliency Explanations]]
+- [[summaries/3228 - CG-Reasoner - Centroid-Guided Positional Reasoning Segmentation for Medical Imaging with a Robust Visual-Text Consistency Metric]]
+- [[summaries/3260 - TopoCL - Topological Contrastive Learning for Medical Imaging]]
+- [[summaries/3293 - Learning complete and explainable visual representations from itemized text supervision]]
+- [[summaries/3305 - Diffusion MRI Transformer with a Diffusion Space Rotary Positional Embedding (D-RoPE)]]
+- [[summaries/3359 - Turning Pre-Trained Vision Transformers into End-to-End Histopathology Whole Slide Image Models for Survival Prediction]]
+- [[summaries/3444 - Keep It Frozen - Domain-Routed Conditional Residual Modulation for Multi-Domain Vision Transformers]]
+- [[summaries/3534 - Advancing Cancer Prognosis with Hierarchical Fusion of Genomic, Proteomic and Pathology Imaging Data from a Systems Biology Perspective]]
+- [[summaries/3775 - MedKCO - Medical Vision-Language Pretraining via Knowledge-Driven Cognitive Orchestration]]
+- [[summaries/3867 - CRFT - Consistent-Recurrent Feature Flow Transformer for Cross-Modal Image Registration]]
+- [[summaries/3884 - Breaking the Continuum - Discrete Distribution Learning for Structural MRI Reconstruction]]
+- [[summaries/3901 - Spectral Conformal Risk Control - Distribution-Free Tail Guarantees via Bayesian Quadrature]]
+- [[summaries/3952 - PETAR - Localized Findings Generation with Mask-Aware Vision-Language Modeling for PET Automated Reporting]]
+- [[summaries/3987 - Splat-Based Metal Artifact Reduction in Cone-Beam CT via Compact Attenuation Modeling]]
+

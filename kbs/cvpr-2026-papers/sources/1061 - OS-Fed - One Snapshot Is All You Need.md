@@ -1,0 +1,41 @@
+---
+doc_type: source
+venue: CVPR 2026
+paper_index: 1061
+---
+
+# 1061. OS-Fed: One Snapshot Is All You Need
+
+## Provenance
+
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Qian_OS-Fed_One_Snapshot_Is_All_You_Need_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Qian_OS-Fed_One_Snapshot_Is_All_You_Need_CVPR_2026_paper.pdf
+- Authors: Qian, Xuwei, Zhang, Jinghui, Tan, Yuchuan, Huang, Wenbo, Wu, Zhen, Zhou, Shen, Gao, LiSha, Ding, Ding, Dong, Fang
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/1061 - OS-Fed - One Snapshot Is All You Need]]
+
+## Concepts
+
+- [[concepts/federated-learning|Federated Learning]]
+- [[concepts/privacy-preserving-machine-learning|Privacy-Preserving Machine Learning]]
+
+## Abstract
+
+Reducing communication overhead in federated learning (FL) is challenging but crucial for
+large-scale distributed privacy-preserving machine learning. Unfortunately, directly compressing
+model updates often leads to sub-optimal convergence due to information loss, while increasing local
+computation can cause model divergence. Hence, this paper proposes a drastically different approach
+that adheres to the maxim that "a picture is worth a thousand words". We observe that the entire
+gradient information from local training can be effectively reconstructed from a compact, image-like
+representation. Based on this observation, we propose a novel approach, OS-Fed, which performs
+One-Shot Federated Learning by transmitting only a single, compact snapshot (comprising an image and
+a set of learnable labels) per round. To realize this approach, OS-Fed presents new snapshot
+synthesis techniques to (1) target the accumulated update of a trajectory segment to tackle gradient
+noise, (2) design a multi-grid snapshot that decouples conflicting gradient directions, and (3)
+incorporate error compensation to maintain training stability under extreme compression. Extensive
+experiments on CV and NLP benchmarks show that OS-Fed reduces communication costs by 1.5-16xcompared
+to state-of-the-art algorithms , resulting in 18-45% faster convergence.
+

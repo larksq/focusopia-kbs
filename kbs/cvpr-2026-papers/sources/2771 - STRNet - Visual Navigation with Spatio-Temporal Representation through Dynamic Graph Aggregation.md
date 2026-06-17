@@ -1,0 +1,42 @@
+---
+doc_type: source
+venue: CVPR 2026
+paper_index: 2771
+---
+
+# 2771. STRNet: Visual Navigation with Spatio-Temporal Representation through Dynamic Graph Aggregation
+
+## Provenance
+
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Ren_STRNet_Visual_Navigation_with_Spatio-Temporal_Representation_through_Dynamic_Graph_Aggregation_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Ren_STRNet_Visual_Navigation_with_Spatio-Temporal_Representation_through_Dynamic_Graph_Aggregation_CVPR_2026_paper.pdf
+- Authors: Ren, Hao, Bi, Zetong, Zeng, Yiming, Wan, Zhaoliang, Qi, Lu, Cheng, Hui
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/2771 - STRNet - Visual Navigation with Spatio-Temporal Representation through Dynamic Graph Aggregation]]
+
+## Concepts
+
+- [[concepts/3d-spatial-reasoning|3D Spatial Reasoning]]
+- [[concepts/embodied-ai|Embodied AI]]
+- [[concepts/embodied-navigation|Embodied Navigation]]
+- [[concepts/federated-learning|Federated Learning]]
+
+## Abstract
+
+Visual navigation requires the robot to reach a specified goal such as an image, based on a sequence
+of first-person visual observations. While recent learning-based approaches have made significant
+progress, they often focus on improving policy heads or decision strategies while relying on
+simplistic feature encoders and temporal pooling to represent visual input. This leads to the loss
+of fine-grained spatial and temporal structure, ultimately limiting accurate action prediction and
+progress estimation. In this paper, we propose a unified spatio-temporal representation framework
+that enhances visual encoding for robotic navigation. Our approach extracts features from both image
+sequences and goal observations, and fuses them using the designed spatio-temporal fusion module.
+This module performs spatial graph reasoning within each frame and models temporal dynamics using a
+hybrid temporal shift module combined with multi-resolution difference-aware convolution.
+Experimental results demonstrate that our approach consistently improves navigation performance and
+offers a generalizable visual backbone for goal-conditioned control. Code is available at
+https://github.com/hren20/STRNet.
+

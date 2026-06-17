@@ -1,0 +1,50 @@
+---
+doc_type: short
+full_text: sources/1143 - X-AVDT - Audio-Visual Cross-Attention for Robust Deepfake Detection.md
+---
+
+# 1143. X-AVDT: Audio-Visual Cross-Attention for Robust Deepfake Detection
+
+**Source type:** CVPR 2026 accepted paper
+**Paper title:** X-AVDT: Audio-Visual Cross-Attention for Robust Deepfake Detection
+**Venue:** CVPR 2026
+**Source links:**
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Kim_X-AVDT_Audio-Visual_Cross-Attention_for_Robust_Deepfake_Detection_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_X-AVDT_Audio-Visual_Cross-Attention_for_Robust_Deepfake_Detection_CVPR_2026_paper.pdf
+
+## Abstract-backed summary
+
+The surge of highly realistic synthetic videos produced by contemporary generative systems has
+significantly increased the risk of malicious use, challenging both humans and existing detectors.
+Against this backdrop, we take a generator-side view and observe that internal cross-attention
+mechanisms in these models encode fine-grained speech-motion alignment, offering useful
+correspondence cues for forgery detection. Building on this insight, we propose X-AVDT, a robust and
+generalizable deepfake detector that probes generator-internal audio-visual signals accessed via
+DDIM inversion to expose these cues. X-AVDT extracts two complementary signals: (i) a video
+composite capturing inversion-induced discrepancies, and (ii) audio-visual cross-attention feature
+reflecting modality alignment enforced during generation. To enable faithful, cross-generator
+evaluation, we further introduce MMDF, a new multi-modal deepfake dataset spanning diverse
+manipulation types and rapidly evolving synthesis paradigms, including GANs, diffusion, and
+flow-matching. Extensive experiments demonstrate that X-AVDT achieves leading performance on MMDF
+and generalizes strongly to external benchmarks and unseen generators, outperforming existing
+methods with accuracy improved by +13.1%. Our findings highlight the importance of leveraging
+internal audio-visual consistency cues for robustness to future generators in deepfake detection.
+The code and dataset will soon be available.
+
+## Key concepts
+
+- [[concepts/audio-visual-learning|Audio-Visual Learning]]
+- [[concepts/audio-visual-understanding|Audio-Visual Understanding]]
+- [[concepts/deepfake-detection|Deepfake Detection]]
+- [[concepts/synthetic-media-detection|Synthetic Media Detection]]
+
+## Source note
+
+- [[sources/1143 - X-AVDT - Audio-Visual Cross-Attention for Robust Deepfake Detection]]
+
+## Notes
+
+- The paper is an accepted CVPR 2026 contribution.
+- The local PDF was not downloaded; the CVF PDF URL is preserved for provenance.
+- Authors: Kim, Youngseo, Yun, Kwan, Hong, Seokhyeon, Cha, Sihun, Koo, Colette Suhjung, Noh, Junyong
+

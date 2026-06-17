@@ -1,0 +1,42 @@
+---
+doc_type: source
+venue: CVPR 2026
+paper_index: 1947
+---
+
+# 1947. Test-Time Alignment of Text-to-Image Diffusion Models via Null-Text Embedding Optimisation
+
+## Provenance
+
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Test-Time_Alignment_of_Text-to-Image_Diffusion_Models_via_Null-Text_Embedding_Optimisation_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_Test-Time_Alignment_of_Text-to-Image_Diffusion_Models_via_Null-Text_Embedding_Optimisation_CVPR_2026_paper.pdf
+- Authors: Kim, Taehoon, Gouk, Henry, Hospedales, Timothy
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/1947 - Test-Time Alignment of Text-to-Image Diffusion Models via Null-Text Embedding Optimisation]]
+
+## Concepts
+
+- [[concepts/diffusion-models|Diffusion Models]]
+- [[concepts/preference-learning|Preference Learning]]
+- [[concepts/test-time-adaptation|Test-Time Adaptation]]
+- [[concepts/text-to-image-generation|Text-to-Image Generation]]
+
+## Abstract
+
+Test-time alignment (TTA) aims to adapt models to specific rewards during inference. However,
+existing methods tend to either under-optimise or over-optimise (reward hack) the target reward
+function. We propose Null-Text Test-Time Alignment (Null-TTA), which aligns diffusion models by
+optimising the unconditional embedding in classifier-free guidance, rather than manipulating latent
+or noise variables. Due to the structured semantic nature of the text embedding space, this ensures
+alignment occurs on a semantically coherent manifold and prevents reward hacking (exploiting
+non-semantic noise patterns to improve the reward). Since the unconditional embedding in
+classifier-free guidance serves as the anchor for the model's generative distribution, Null-TTA
+directly steers model's generative distribution towards the target reward rather than just adjusting
+the samples, even without updating model parameters. Thanks to these desirable properties, we show
+that Null-TTA achieves state-of-the-art target test-time alignment while maintaining strong
+cross-reward generalisation. This establishes semantic-space optimisation as an effective and
+principled novel paradigm for TTA.
+

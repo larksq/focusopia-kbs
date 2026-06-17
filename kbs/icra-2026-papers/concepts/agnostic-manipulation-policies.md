@@ -1,0 +1,65 @@
+---
+doc_type: concept
+paper_count: 53
+---
+
+# Agnostic Manipulation Policies
+
+Agnostic Manipulation Policies is a recurring technical theme among ICRA 2026 arXiv-matched accepted papers, identified from paper titles, abstracts, keywords, and arXiv categories.
+
+## Linked papers
+
+- [[summaries/0092 - From Demonstrations to Safe Deployment - Path-Consistent Safety Filtering for Diffusion Policies]]
+- [[summaries/0095 - DexKnot - Generalizable Visuomotor Policy Learning for Dexterous Bag-Knotting Manipulation]]
+- [[summaries/0105 - FUNCanon - Learning Pose-Aware Action Primitives Via Functional Object Canonicalization for Generalizable Robotic Manipulation]]
+- [[summaries/0120 - MetricNet - Recovering Metric Scale in Generative Navigation Policies]]
+- [[summaries/0122 - AVR - Active Vision-Driven Precise Robot Manipulation with Viewpoint and Focal Length Optimization]]
+- [[summaries/0275 - HeRO - Hierarchical 3D Semantic Representation for Pose-Aware Object Manipulation]]
+- [[summaries/0305 - CloSE - A Geometric Shape-Agnostic Cloth State Representation]]
+- [[summaries/0310 - Residual Off-Policy RL for Finetuning Behavior Cloning Policies]]
+- [[summaries/0329 - EgoMI - Learning Active Vision and Whole-Body Manipulation from Egocentric Human Demonstrations]]
+- [[summaries/0358 - Humanoid Everyday - A Comprehensive Robotic Dataset for Open-World Humanoid Manipulation]]
+- [[summaries/0365 - 3D Dynamics-Aware Manipulation - Endowing Manipulation Policies with 3D Foresight]]
+- [[summaries/0404 - Augmented Reality for RObots (ARRO) - Pointing Visuomotor Policies towards Visual Robustness]]
+- [[summaries/0410 - ETac - A Lightweight and Efficient Tactile Simulation Framework for Learning Dexterous Manipulation]]
+- [[summaries/0456 - Seeing the Bigger Picture - 3D Latent Mapping for Mobile Manipulation Policy Learning]]
+- [[summaries/0461 - MotionTrans - Human VR Data Enable Motion-Level Learning for Robotic Manipulation Policies]]
+- [[summaries/0465 - KAN We Flow? Advancing Robotic Manipulation with 3D Flow Matching Via KAN & RWKV]]
+- [[summaries/0480 - Imagine2Act - Leveraging Object-Action Motion Consistency from Imagined Goals for Robotic Manipulation]]
+- [[summaries/0529 - UMI-On-Air - Embodiment-Aware Guidance for Embodiment-Agnostic Visuomotor Policies]]
+- [[summaries/0540 - Viewpoint-Agnostic Manipulation Policies with Strategic Vantage Selection]]
+- [[summaries/0547 - VO-DP - Semantic-Geometric Adaptive Diffusion Policy for Vision-Only Robotic Manipulation]]
+- [[summaries/0551 - MonoDuo - Using One Robot Arm to Learn Bimanual Policies]]
+- [[summaries/0560 - PEEK - Guiding and Minimal Image Representations for Zero-Shot Generalization of Robot Manipulation Policies]]
+- [[summaries/0570 - Moving On, Even When You�re Broken - Fail-Active Trajectory Generation Via Diffusion Policies Conditioned on Embodiment and Task]]
+- [[summaries/0615 - Deformable Cluster Manipulation Via Whole-Arm Policy Learning]]
+- [[summaries/0647 - BFA - Best-Feature-Aware Fusion for Multi-View Fine-Grained Manipulation]]
+- [[summaries/0657 - Feasibility-Guided Planning Over Multi-Specialized Locomotion Policies]]
+- [[summaries/0680 - Best of Sim and Real - Decoupled Visuomotor Manipulation Via Learning Control in Simulation and Perception in Real]]
+- [[summaries/0700 - RM-RL - Role-Model Reinforcement Learning for Precise Robot Manipulation]]
+- [[summaries/0728 - Platform-Agnostic Reinforcement Learning Framework for Safe Exploration of Cluttered Environments with Graph Attention]]
+- [[summaries/0742 - Learning Dexterous Manipulation with Quantized Hand State]]
+- [[summaries/0761 - How Well Do Diffusion Policies Learn Kinematic Constraint Manifolds?]]
+- [[summaries/0770 - Sim2real Image Translation Enables Viewpoint-Robust Policies from Fixed-Camera Datasets]]
+- [[summaries/0791 - Beyond the Patch - Exploring Vulnerabilities of Visuomotor Policies Via Viewpoint-Consistent 3D Adversarial Object]]
+- [[summaries/0801 - SoftMimicGen - A Data Generation System for Scalable Robot Learning in Deformable Object Manipulation]]
+- [[summaries/0807 - Flow with the Force Field - Learning 3D Compliant Flow Matching Policies from Force and Demonstration-Guided Simulation Data]]
+- [[summaries/0850 - SymSkill - Symbol and Skill Co-Invention for Data-Efficient and Reactive Long-Horizon Manipulation]]
+- [[summaries/0853 - Hybrid Diffusion Policies with Projective Geometric Algebra for Efficient Robot Manipulation Learning]]
+- [[summaries/0855 - EMMA - Scaling Mobile Manipulation Via Egocentric Human Data]]
+- [[summaries/0967 - Generative Adversarial Imitation Learning for Robot Swarms - Learning from Human Demonstrations and Trained Policies]]
+- [[summaries/0981 - Built Different - Tactile Perception to Overcome Cross-Embodiment Capability Differences in Collaborative Manipulation]]
+- [[summaries/0985 - In-The-Wild Compliant Manipulation with UMI-FT]]
+- [[summaries/0997 - SPARR - Simulation-Based Policies with Asymmetric Real-World Residuals for Assembly]]
+- [[summaries/1006 - PPGuide - Steering Diffusion Policies with Performance Predictive Guidance]]
+- [[summaries/1015 - Phys2Real - Fusing VLM Priors with Interactive Online Adaptation for Uncertainty-Aware Sim-To-Real Manipulation]]
+- [[summaries/1038 - RoboEval - Where Robotic Manipulation Meets Structured and Scalable Evaluation]]
+- [[summaries/1070 - A Taxonomy for Evaluating Generalist Robot Manipulation Policies]]
+- [[summaries/1116 - FAR-Dex - Few-Shot Data Augmentation and Adaptive Residual Policy Refinement for Dexterous Manipulation]]
+- [[summaries/1135 - Improving Robotic Manipulation Robustness Via NICE Scene Surgery]]
+- [[summaries/1142 - Enhancing Vision-Based Policies with Omni-View and Cross-Modality Knowledge Distillation for Mobile Robots]]
+- [[summaries/1207 - VistaBot - View-Robust Robot Manipulation Via Spatiotemporal-Aware View Synthesis]]
+- [[summaries/1215 - Learning Dexterous Manipulation Skills from Imperfect Simulations]]
+- [[summaries/1217 - X-Diffusion - Training Diffusion Policies on Cross-Embodiment Human Demonstrations]]
+- [[summaries/1282 - 3D Printable Soft Liquid Metal Sensors for Delicate Manipulation Tasks]]
+

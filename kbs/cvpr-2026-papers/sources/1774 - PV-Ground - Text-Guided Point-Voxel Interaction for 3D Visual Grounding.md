@@ -1,0 +1,44 @@
+---
+doc_type: source
+venue: CVPR 2026
+paper_index: 1774
+---
+
+# 1774. PV-Ground: Text-Guided Point-Voxel Interaction for 3D Visual Grounding
+
+## Provenance
+
+- CVF OpenAccess: https://openaccess.thecvf.com/content/CVPR2026/html/Shang_PV-Ground_Text-Guided_Point-Voxel_Interaction_for_3D_Visual_Grounding_CVPR_2026_paper.html
+- PDF: https://openaccess.thecvf.com/content/CVPR2026/papers/Shang_PV-Ground_Text-Guided_Point-Voxel_Interaction_for_3D_Visual_Grounding_CVPR_2026_paper.pdf
+- Authors: Shang, Junpeng, Shao, Feifei, Xiao, Jun, Li, Lin, Wang, Hongwei, Ma, Dongfang
+- Local PDF: not downloaded
+
+## Linked summary
+
+- [[summaries/1774 - PV-Ground - Text-Guided Point-Voxel Interaction for 3D Visual Grounding]]
+
+## Concepts
+
+- [[concepts/3d-visual-grounding|3D Visual Grounding]]
+- [[concepts/human-object-interaction|Human-Object Interaction]]
+- [[concepts/vision-language-models|Vision-Language Models]]
+- [[concepts/visual-grounding|Visual Grounding]]
+
+## Abstract
+
+3D visual grounding (VG) aims to localize target objects in 3D scenes based on free-form textual
+descriptions. Existing 3D VG models predominantly employ point-based backbones for point cloud
+feature extraction. Such methods require aggressive downsampling of the input point cloud, which
+sacrifices the fine-grained spatial details crucial for precise localization. This paper proposes
+PV-Ground, a novel 3D VG architecture based on effective text-guided point-voxel feature
+interaction. Our method leverages the complementary strengths of both voxels and keypoints: it
+employs a voxel-based feature extraction backbone to preserve high-resolution spatial details, while
+utilizing compact keypoints to aggregate these features for efficient, deep interaction with the
+textual query. Furthermore, we propose a text-guided keypoint sampling module to adaptively
+concentrate the keypoint distribution around the text-described object, enabling task-specific
+feature aggregation and significantly boosts model performance. Extensive qualitative and
+quantitative experiments demonstrate the superiority of our proposed method. Our method achieves a
+performance improvement of 5.1% on the ScanRefer dataset and 5.6% on the ReferIt3D dataset, while
+also achieves over 4% improvement in the segmentation task. The code will be made publicly
+available.
+

@@ -1,0 +1,45 @@
+---
+doc_type: short
+full_text: sources/0196 - FP3 - A 3D Foundation Policy for Robotic Manipulation.md
+---
+
+# 0196. FP3: A 3D Foundation Policy for Robotic Manipulation
+
+**Source type:** ICRA 2026 accepted arXiv paper
+**Paper title:** FP3: A 3D Foundation Policy for Robotic Manipulation
+**Venue:** ICRA 2026
+**Source links:**
+- arXiv: http://arxiv.org/abs/2503.08950v1
+- PDF: https://arxiv.org/pdf/2503.08950v1
+
+## Abstract-backed summary
+
+Following its success in natural language processing and computer vision, foundation models that are
+pre-trained on large-scale multi-task datasets have also shown great potential in robotics. However,
+most existing robot foundation models rely solely on 2D image observations, ignoring 3D geometric
+information, which is essential for robots to perceive and reason about the 3D world. In this paper,
+we introduce FP3, a first large-scale 3D foundation policy model for robotic manipulation. FP3
+builds on a scalable diffusion transformer architecture and is pre-trained on 60k trajectories with
+point cloud observations. With the model design and diverse pre-training data, FP3 can be
+efficiently fine-tuned for downstream tasks while exhibiting strong generalization capabilities.
+Experiments on real robots demonstrate that with only 80 demonstrations, FP3 is able to learn a new
+task with over 90% success rates in novel environments with unseen objects, significantly surpassing
+existing robot foundation models.
+
+## Key concepts
+
+- [[concepts/contact-rich-manipulation-tasks|Contact Rich Manipulation Tasks]]
+- [[concepts/diffusion-policy|Diffusion Policy]]
+- [[concepts/manipulation-tasks|Manipulation Tasks]]
+- [[concepts/robotic-manipulation|Robotic Manipulation]]
+
+## Source note
+
+- [[sources/0196 - FP3 - A 3D Foundation Policy for Robotic Manipulation]]
+
+## Notes
+
+- The paper is an accepted ICRA 2026 contribution.
+- arXiv PDF URLs are preserved for provenance; PDFs were not bulk-downloaded for this KB. Official PaperCept accepted papers without an arXiv title match were skipped.
+- Authors: Rujia Yang, Geng Chen, Chuan Wen, Yang Gao
+
