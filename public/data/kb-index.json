@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-06-17T12:10:28.017Z",
+  "generatedAt": "2026-06-18T05:51:45.760Z",
   "repo": {
     "owner": "larksq",
     "name": "focusopia-kbs",
@@ -9,10 +9,10 @@
   },
   "totals": {
     "kbs": 5,
-    "notes": 13242,
-    "bytes": 46725598,
-    "graphNodes": 13242,
-    "graphEdges": 55180
+    "notes": 13418,
+    "bytes": 45424947,
+    "graphNodes": 13418,
+    "graphEdges": 55805
   },
   "kbs": [
     {
@@ -131,47 +131,47 @@
       "slug": "iclr-2026-papers",
       "title": "ICLR 2026 Papers",
       "path": "kbs/iclr-2026-papers",
-      "noteCount": 22,
-      "bytes": 2189235,
+      "noteCount": 198,
+      "bytes": 888584,
       "folders": [
         {
           "name": "raw",
-          "noteCount": 5
+          "noteCount": 1
         },
         {
           "name": "wiki",
-          "noteCount": 2
+          "noteCount": 3
         },
         {
           "name": "wiki/concepts",
-          "noteCount": 6
+          "noteCount": 100
         },
         {
           "name": "wiki/sources",
-          "noteCount": 5
+          "noteCount": 47
         },
         {
           "name": "wiki/summaries",
-          "noteCount": 4
+          "noteCount": 47
         }
       ],
       "graph": {
         "graphDir": "iclr-2026-papers",
-        "nodes": 22,
-        "edges": 0,
-        "communities": 22,
-        "htmlWritten": false,
+        "nodes": 198,
+        "edges": 625,
+        "communities": 57,
+        "htmlWritten": true,
         "godNodes": [
-          "`ICLR 2026 accepted papers lightweight source library shard 0001` - 0 edges",
-          "`ICLR 2026 accepted papers lightweight source library shard 0002` - 0 edges",
-          "`ICLR 2026 accepted papers lightweight source library shard 0003` - 0 edges",
-          "`ICLR 2026 accepted papers lightweight source library shard 0004` - 0 edges",
-          "`ICLR 2026 accepted papers lightweight source library shard 0005` - 0 edges",
-          "`Benchmarks and Evaluation for AI Systems` - 0 edges",
-          "`Generative Models` - 0 edges",
-          "`LLM Reasoning, Alignment, and Safety` - 0 edges",
-          "`Mechanistic Interpretability` - 0 edges",
-          "`Reinforcement Learning for Adaptation and Control` - 0 edges"
+          "`Knowledge Base Index` - 147 edges",
+          "`Loss Design` - 48 edges",
+          "`Dataset Benchmarking` - 25 edges",
+          "`Stochastic Optimization` - 24 edges",
+          "`Interpretability` - 22 edges",
+          "`Multi-Modal Learning` - 22 edges",
+          "`Adaptive Compute` - 20 edges",
+          "`Accuracy-Cost Trade-Offs` - 19 edges",
+          "`Transfer Learning` - 16 edges",
+          "`Retrieval-Augmented Generation` - 14 edges"
         ],
         "reportPath": "graphify/iclr-2026-papers/GRAPH_REPORT.md",
         "graphPath": "graphify/iclr-2026-papers/graph.json"

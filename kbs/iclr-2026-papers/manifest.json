@@ -1,180 +1,1398 @@
 {
   "schemaVersion": "focusopia/graphify-kb-corpus/v1",
-  "generatedAt": "2026-05-12T03:09:43.196Z",
+  "generatedAt": "2026-06-18T05:51:25.720Z",
   "mode": "apply",
   "sourceVaultPath": "kbs/iclr-2026-papers",
+  "corpusSourcePath": "kbs/iclr-2026-papers",
+  "canonicalScope": "vault",
   "outputRoot": "kbs/iclr-2026-papers",
   "copied": [
     {
-      "relativePath": "raw/iclr-2026-papers-lite__shard-0001.md",
+      "relativePath": "raw/0048 - EMFuse - Energy-based Model Fusion for Decision Making.md",
       "sourcePath": "kbs/iclr-2026-papers",
       "outputPath": "kbs/iclr-2026-papers",
-      "sha256": "d91dd5ca6c08a5fad55c55db95a5f866a5a35a3f6f4d4b04daa258556f90df23",
-      "bytes": 204167
+      "sha256": "382cdd0aba33e4ca3b39c7c0ea10252619e75a8333f045437d9048635ae9ab4c",
+      "bytes": 2673
     },
     {
-      "relativePath": "raw/iclr-2026-papers-lite__shard-0002.md",
+      "relativePath": "wiki/AGENTS.md",
       "sourcePath": "kbs/iclr-2026-papers",
       "outputPath": "kbs/iclr-2026-papers",
-      "sha256": "7de4be354f2a2e959e96d4577166fde96f10108074c7d85c989ab5a3ee09a791",
-      "bytes": 206592
+      "sha256": "e3c5d70beeabdda3311ab1453c7e7a3e10fb8f6363dcd11576382a77b900be30",
+      "bytes": 1713
     },
     {
-      "relativePath": "raw/iclr-2026-papers-lite__shard-0003.md",
+      "relativePath": "wiki/concepts/4d-reconstruction.md",
       "sourcePath": "kbs/iclr-2026-papers",
       "outputPath": "kbs/iclr-2026-papers",
-      "sha256": "8f8a2d152658920cfb32a97ab89c19b7fe03760d383fda217db14846cb0a1dae",
-      "bytes": 208141
+      "sha256": "a425b1bdd047685732b86df230c66f345073eda72aef6616edaad5792f338c75",
+      "bytes": 3387
     },
     {
-      "relativePath": "raw/iclr-2026-papers-lite__shard-0004.md",
+      "relativePath": "wiki/concepts/accuracy-cost-tradeoffs.md",
       "sourcePath": "kbs/iclr-2026-papers",
       "outputPath": "kbs/iclr-2026-papers",
-      "sha256": "30f8d9cc2444e9a24507f8700a9287762bd9c6f46f1b9d46c7b2b8ef7f3ed22f",
-      "bytes": 204475
+      "sha256": "fb387beba60aa6e6e7537c5f3d80ef628ffedf9ea8c8063e9579d3be9874d23e",
+      "bytes": 11311
     },
     {
-      "relativePath": "raw/iclr-2026-papers-lite__shard-0005.md",
+      "relativePath": "wiki/concepts/adaptive-compute.md",
       "sourcePath": "kbs/iclr-2026-papers",
       "outputPath": "kbs/iclr-2026-papers",
-      "sha256": "ce3a4c7e6f49b9c9370e8e0450897f3f929489452ac0957d88d35fdb709979ae",
-      "bytes": 201684
+      "sha256": "5c154977a81b5d0e29118f947abc257a589c352f66990806f1e478a37f436208",
+      "bytes": 20981
     },
     {
-      "relativePath": "wiki/concepts/benchmarks-and-evaluation.md",
+      "relativePath": "wiki/concepts/alignment-auditing.md",
       "sourcePath": "kbs/iclr-2026-papers",
       "outputPath": "kbs/iclr-2026-papers",
-      "sha256": "96eabaeb99ae29b1d7881175214eb2fbbed3df72932f0d2edebdf81656898f29",
-      "bytes": 20853
+      "sha256": "754f11db4aced9698243d99a2464756780da97d9b8531404a529f9076445b3db",
+      "bytes": 4779
     },
     {
-      "relativePath": "wiki/concepts/generative-models.md",
+      "relativePath": "wiki/concepts/behavior-foundation-models.md",
       "sourcePath": "kbs/iclr-2026-papers",
       "outputPath": "kbs/iclr-2026-papers",
-      "sha256": "b7608659c8a34c25411dbec9374a0e2cb913a88fa3897099b1da57fbd2f59f64",
-      "bytes": 16400
+      "sha256": "fd8b0af9daa5e32afa1b29157da1fea7e8fd0ea104a38731fe7598bdcbe83bca",
+      "bytes": 3230
     },
     {
-      "relativePath": "wiki/concepts/llm-reasoning-and-alignment.md",
+      "relativePath": "wiki/concepts/benchmark-stress-testing.md",
       "sourcePath": "kbs/iclr-2026-papers",
       "outputPath": "kbs/iclr-2026-papers",
-      "sha256": "ca624e1a8f487934e15432ae342e0370c4446e9e1145fae7549241ac2812562a",
-      "bytes": 25431
+      "sha256": "6f3812e56caa3178077c8738670798b19b0e35bb86039a6f052429269be54811",
+      "bytes": 3252
     },
     {
-      "relativePath": "wiki/concepts/mechanistic-interpretability.md",
+      "relativePath": "wiki/concepts/bidirectional-complementary-attention.md",
       "sourcePath": "kbs/iclr-2026-papers",
       "outputPath": "kbs/iclr-2026-papers",
-      "sha256": "d68dce2fd09c7a6aa194dacad3769a537118dcd4df0a23779ff736ef45c4ba13",
-      "bytes": 12455
+      "sha256": "ca6ff368d7d4d9167962fd41f6b3e60eee379031cfe2fa4e01e0c124958df18f",
+      "bytes": 3676
     },
     {
-      "relativePath": "wiki/concepts/reinforcement-learning-for-adaptation.md",
+      "relativePath": "wiki/concepts/brain-alignment.md",
       "sourcePath": "kbs/iclr-2026-papers",
       "outputPath": "kbs/iclr-2026-papers",
-      "sha256": "7409cfae43c566d6795387aa050e5f76b3c17bedd4c385e56c629c3696c27fb1",
-      "bytes": 18901
+      "sha256": "eeb1b366eadaf3075db3752b3c16ada1bc3f46bded5250bd1063ed1d5a4e59e4",
+      "bytes": 3051
     },
     {
-      "relativePath": "wiki/concepts/scientific-ml.md",
+      "relativePath": "wiki/concepts/cluster-aware-contrastive-learning.md",
       "sourcePath": "kbs/iclr-2026-papers",
       "outputPath": "kbs/iclr-2026-papers",
-      "sha256": "0bf5a2eea7c41ce9f7739ff2d5308d30a0cc1e160ff2b16373012df5d0e66293",
-      "bytes": 15639
+      "sha256": "170c9d9b52462df889a5af23124fffcb04dbbb3ae848514ae671af2779ca77f9",
+      "bytes": 3057
+    },
+    {
+      "relativePath": "wiki/concepts/communication-compression.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "87585aedd72b102a9d02e4f4ae036476b7859183cac724404ef3a0774efc52a2",
+      "bytes": 2574
+    },
+    {
+      "relativePath": "wiki/concepts/continuous-set-representations.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "4480853355d3c0d5710694a7f6b309d14b006a93e73f2140f6ce09ead5ca0b48",
+      "bytes": 3536
+    },
+    {
+      "relativePath": "wiki/concepts/cross-lingual-alignment.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "4455ce59b1544cfc2f1768d44c946f374dafceffce1269b8df85c18f24920260",
+      "bytes": 4115
+    },
+    {
+      "relativePath": "wiki/concepts/cross-lingual-information-retrieval.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "3b16a5cacbfd370dcf9aa132b0f0abd92ebca71a974478bdd8088d0a142df7c2",
+      "bytes": 3455
+    },
+    {
+      "relativePath": "wiki/concepts/data-provenance.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "be72d6d76cebb65954e6de5a785de7e86d69082e651d6148ae14187bd761eed6",
+      "bytes": 3491
+    },
+    {
+      "relativePath": "wiki/concepts/data-selection.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "6812287d8e215b7805e4a76fcbca3dbaef70c37ee8c3c45c8f63135e6ee57c90",
+      "bytes": 13150
+    },
+    {
+      "relativePath": "wiki/concepts/dataset-benchmarking.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "1c7ec1b4d486bffe432f359069273c3a06b84bdee68d29a74d5e14a01f45c6a2",
+      "bytes": 32122
+    },
+    {
+      "relativePath": "wiki/concepts/differentiable-ranking.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "3bafb742a7136bebdf83f9fed858aa123b2876567b0524c681868707c015aa94",
+      "bytes": 3091
+    },
+    {
+      "relativePath": "wiki/concepts/discrete-diffusion.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "211aa0fd3619037be8b4648cb23904b110ac9f3cf85708fb71024b6a319cc439",
+      "bytes": 6062
+    },
+    {
+      "relativePath": "wiki/concepts/diversity-optimization.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "f0d649adbaa128cf57065f02c41a087876825517f77637c54bca260e60091377",
+      "bytes": 3339
+    },
+    {
+      "relativePath": "wiki/concepts/dueling-oracle.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "f62308087238978609d0627ef4a06d0b7a4c1c7eaec9382c50d2f5bdc6cdd5c5",
+      "bytes": 3048
+    },
+    {
+      "relativePath": "wiki/concepts/dynamics-shift.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "e3c26b5880fb0c5c22a8f6744d76e31854a77e452a453ddacd81ae5bce46704b",
+      "bytes": 3112
+    },
+    {
+      "relativePath": "wiki/concepts/early-exit.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "a7f933ce119c9c1b639c6ed58655bcb6e5a2c97485688210bcd3087a0ffc6ef5",
+      "bytes": 2901
+    },
+    {
+      "relativePath": "wiki/concepts/entropy-in-optimization.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "5d2cfc23f3598a5dbe3db0a64ccb9e12a33e9d70fc3665d9ee46be6318336677",
+      "bytes": 2972
+    },
+    {
+      "relativePath": "wiki/concepts/ethical-data-sourcing.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "9bf73bef4a3c724b08a93354e1b20d6d130189617340645d919042c5d78b436f",
+      "bytes": 3382
+    },
+    {
+      "relativePath": "wiki/concepts/evidence-localization.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "92c6bb7f99249baadc06df8d9fad88437433f80e0332aa13a47cd87a399b2965",
+      "bytes": 4565
+    },
+    {
+      "relativePath": "wiki/concepts/evidential-deep-learning.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "a118964a81293680d523c837d94e355cba8600f096f4b60f11425bd1c20d0305",
+      "bytes": 2980
+    },
+    {
+      "relativePath": "wiki/concepts/exploration-vs-exploitation.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "f9fcd0478be30be105b4862d734e36dabc3eacb49c0b25ebd4d560512e41dab3",
+      "bytes": 4800
+    },
+    {
+      "relativePath": "wiki/concepts/extreme-value-theory.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "133eb4ab3e024b09a43ff0447a0236d03528860841f5f918547935e3835461f7",
+      "bytes": 3320
+    },
+    {
+      "relativePath": "wiki/concepts/fairness-in-machine-learning.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "79383ec958a4d3f2df75469f6d90dae49c1178c8c885f8a776de55487d4fcbe3",
+      "bytes": 4567
+    },
+    {
+      "relativePath": "wiki/concepts/fake-news-generation.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "be062b35036c4636a64e88f6d36c249ba8dd13d5ba8353db64410f798a6297bc",
+      "bytes": 3123
+    },
+    {
+      "relativePath": "wiki/concepts/federated-learning.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "c13b61ac2d2e1d2eddcfca885461199dff38abaa2e9f01cfc036463dbc29a392",
+      "bytes": 3255
+    },
+    {
+      "relativePath": "wiki/concepts/fraud-forensics-benchmarks.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "cf49ec3d28cd6cce991e941662312a4b253f1664fe0d65f312ecfc77100b6de6",
+      "bytes": 3157
+    },
+    {
+      "relativePath": "wiki/concepts/gaussian-mixture-models.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "800af5016608d0320a478332a2647b07fa4a494e9e861595ec119b823243c7e9",
+      "bytes": 3436
+    },
+    {
+      "relativePath": "wiki/concepts/gaussian-splatting.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "6e452e9dd873904098e54b2aa80ebd92348af76c3cae4b349c99684f39c07bc7",
+      "bytes": 5314
+    },
+    {
+      "relativePath": "wiki/concepts/generation-understanding-tradeoff.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "8eb7667e5c8aa0786caa29586c7e1690de3348ba0850d8d6f01c8a9fb8f8fbaf",
+      "bytes": 3272
+    },
+    {
+      "relativePath": "wiki/concepts/graph-diffusion.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "b4f44d6b6eafa5819bb00f05c1935fc949ab49ba8fa3e12a3e488c8df7f09438",
+      "bytes": 2440
+    },
+    {
+      "relativePath": "wiki/concepts/hierarchical-reinforcement-learning.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "9ce25c3f5d75a81cffb54ef09f1c812211c5ccdad262cd2549aa5b67ef70c58e",
+      "bytes": 4540
+    },
+    {
+      "relativePath": "wiki/concepts/high-probability-bounds.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "5324e4ef788ea704cfd73100da783cc05bf498db56fbe173990c50ef2c1c7ac6",
+      "bytes": 3439
+    },
+    {
+      "relativePath": "wiki/concepts/honesty-finetuning.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "134dfdfc3c2ebc104922e9f4c48321c26562876b60c445e0027ea1d4a61bbbdb",
+      "bytes": 3370
+    },
+    {
+      "relativePath": "wiki/concepts/hyperbolic-embedding.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "be97db171365581befb3a8e633a921a6d8ab7822859084bb1b72359ea0db1575",
+      "bytes": 2916
+    },
+    {
+      "relativePath": "wiki/concepts/implicit-neural-representations.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "880b9dd9fcaf7992ee909cff70f5fa5c10e198399141abe97fe51cc59249a3c0",
+      "bytes": 8220
+    },
+    {
+      "relativePath": "wiki/concepts/initialization-bias.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "89737dd80a353b0a636b1d1fd4f4b387be8d1cd3b977c1c3663e08f242b4749b",
+      "bytes": 3424
+    },
+    {
+      "relativePath": "wiki/concepts/instruction-tuning.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "e707282f3c46a9b83414041288f802f733eef52cb2a0887a2325237a3a3ad6c2",
+      "bytes": 5569
+    },
+    {
+      "relativePath": "wiki/concepts/interpretability.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "e09452f170c68b37c0e0e680d94d9c3a2b077925139675329de0a643275886a5",
+      "bytes": 18397
+    },
+    {
+      "relativePath": "wiki/concepts/invertible-representations.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "07481a339137e34005b5551ed1e48ace0087244cafb26273f4f0257d53d131cb",
+      "bytes": 3037
+    },
+    {
+      "relativePath": "wiki/concepts/jailbreak-attacks.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "a117f938c920a4e8836221fd717ae7a1d9f519e66928db5b72c2bb9c5f9fd7da",
+      "bytes": 3172
+    },
+    {
+      "relativePath": "wiki/concepts/kan-based-attention-gating.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "7e2a5f674113b2ed093be711c2b21ae19d94156bbd0cdb69520ee28f0af87aaa",
+      "bytes": 2618
+    },
+    {
+      "relativePath": "wiki/concepts/label-correlation.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "426b6ab7b0c97ef089a5492193cd4aeef275c835410923a23aaf5aad469743df",
+      "bytes": 4409
+    },
+    {
+      "relativePath": "wiki/concepts/label-noise.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "38c5eb2914b3b875891064d79a54755fb6fd1b48f0427860f2ad6c752d188496",
+      "bytes": 3443
+    },
+    {
+      "relativePath": "wiki/concepts/late-injection.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "f37e7fd6a8f88de910ac40f700f36d6a525a4b333ad0c01c8c422df9e2bc3977",
+      "bytes": 2447
+    },
+    {
+      "relativePath": "wiki/concepts/local-intrinsic-dimension-estimation.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "c71238c7b46f1607cb7e0051c6f956747954516d50087d27febbb2e7fcf9b7d2",
+      "bytes": 3709
+    },
+    {
+      "relativePath": "wiki/concepts/long-context-retrieval.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "76e6808cf903f7f56efeb6c23ff50b3e452950114bd3fbe8ba050997fabb1891",
+      "bytes": 3731
+    },
+    {
+      "relativePath": "wiki/concepts/loss-correction.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "efb9f18e60741bb6b1ae2f273a30477cd194aaf4a70a55de4be2151ea8f0f76c",
+      "bytes": 4170
+    },
+    {
+      "relativePath": "wiki/concepts/loss-design.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "57c83a068774c00c5c1bab6be65b504cf7da01aaea746dc342da14aa07daebbd",
+      "bytes": 39786
+    },
+    {
+      "relativePath": "wiki/concepts/misinformation-benchmarking.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "c3fb0a3dfbf5c49068d0c6c24ae21e658224e54c174d3479d06224468f6aed51",
+      "bytes": 2979
+    },
+    {
+      "relativePath": "wiki/concepts/modality-aware-attention.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "4c761aa1d823975fa6551d817ec580373e3baeee976c5d7bc6e2a4c512a68e66",
+      "bytes": 3403
+    },
+    {
+      "relativePath": "wiki/concepts/model-decomposition.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "0ac68bbe71e88851a48e2c1cfe161044e3d73d0a53d6bbe64aafae1335bc948f",
+      "bytes": 4460
+    },
+    {
+      "relativePath": "wiki/concepts/motion-transfer.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "647e4123b44fdcca14d1075949badf02cbcb6d71d232fd777828f44c980e3b57",
+      "bytes": 3035
+    },
+    {
+      "relativePath": "wiki/concepts/multi-modal-learning.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "a5ab09088555bbf2d611205e92649b0e2737ad984bd72534a8eb2b5cea926db9",
+      "bytes": 31654
+    },
+    {
+      "relativePath": "wiki/concepts/multi-step-retrieval.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "89d6e4792db78a4aae0ad57b4f394ef7bdb7a23b753de7e15db05e2e75fc2120",
+      "bytes": 12516
+    },
+    {
+      "relativePath": "wiki/concepts/multilingual-embedding.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "9551c4a1b984f61dbe79a9a9a0d572652cac0ed7de503eb4171d9de8d52f41e3",
+      "bytes": 5026
+    },
+    {
+      "relativePath": "wiki/concepts/neural-correlates-of-language.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "fda74457caa025bd54635fe14a2abda645a1c61e2413a72de8b51965ddf34da1",
+      "bytes": 3764
+    },
+    {
+      "relativePath": "wiki/concepts/neural-symbolic-ai.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "d317c864f9eff8882d9893f547303dfea6afc8dbc429f89d05ac78b8f8173a6c",
+      "bytes": 4503
+    },
+    {
+      "relativePath": "wiki/concepts/non-autoregressive-learning.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "6de5fa605c30470ef73ad8cb99d0e6116b85965e39363780f02cb329eaff7c4d",
+      "bytes": 4197
+    },
+    {
+      "relativePath": "wiki/concepts/offline-reinforcement-learning.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "28fefcf56ef3081540f8ced287c78e16a93a53575ba6ff46737351d5cdc909e3",
+      "bytes": 4430
+    },
+    {
+      "relativePath": "wiki/concepts/orthogonal-parameter-merging.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "175e2a66f33bbac5216825842b451b8fa2aea55fdf0a3f3c5a00f5608fd3a990",
+      "bytes": 2281
+    },
+    {
+      "relativePath": "wiki/concepts/parameter-efficient-fine-tuning.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "541d59a9ed84eaa5606393e5b645c745bddc6173ce543f6ba4ed0bcccf803a60",
+      "bytes": 3901
+    },
+    {
+      "relativePath": "wiki/concepts/parametric-rag.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "8621854559849fe89ec27639f658911773899c06206d899899406185dad812ff",
+      "bytes": 2992
+    },
+    {
+      "relativePath": "wiki/concepts/personalization.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "f731db8cdca9b03a15d9949d7097791649645db0bad1850ac08c14d4d8c9c494",
+      "bytes": 3056
+    },
+    {
+      "relativePath": "wiki/concepts/physics-based-simulation.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "f2f095d56b5110eb5870798ec2bec0c499e12c171504f7d610d18ef1995fcd79",
+      "bytes": 6034
+    },
+    {
+      "relativePath": "wiki/concepts/preference-based-optimization.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "82cc81d05992e4ffc1dbed834f287b388c90cc2ec66b7f179af4acbf2899820d",
+      "bytes": 6658
+    },
+    {
+      "relativePath": "wiki/concepts/proactive-agents.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "ff4a32a1f32a103ea2d1f636d7c1460b73fb787e9f7f485283b0a790134b76e3",
+      "bytes": 3654
+    },
+    {
+      "relativePath": "wiki/concepts/prompt-chaining.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "f0e511f7310ee865908e9c28969a1f1d0e1003f3dc4dda5089fc40d472a0c673",
+      "bytes": 4845
+    },
+    {
+      "relativePath": "wiki/concepts/prompt-conditioned-robotics.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "ddeb33abb3b0d007ec955b1af540a2ba60972e7ef473b0ad9fd75df8d021dd3e",
+      "bytes": 3489
+    },
+    {
+      "relativePath": "wiki/concepts/reason-reflect-refine.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "fa9f74114c271177f03d6a0c57958d741248b50e81e7920e14300698ac5ce394",
+      "bytes": 2448
+    },
+    {
+      "relativePath": "wiki/concepts/rectified-flow.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "3358a4ea0d9628188be6133be6295f5cafbb38d6f1371d2e5745b92ce06e0d6c",
+      "bytes": 3004
+    },
+    {
+      "relativePath": "wiki/concepts/retrieval-augmented-generation.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "37634b234a1873e686ca16577b030959d790b8039dd1d48bc799e921f472b08b",
+      "bytes": 14672
+    },
+    {
+      "relativePath": "wiki/concepts/risk-equivalence.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "c59c688c8e88628f0a0833261193b50bace1102d1580975e80c0c6e431db740a",
+      "bytes": 3557
+    },
+    {
+      "relativePath": "wiki/concepts/scan-oriented-reasoning.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "119e3348f045ff95f07dea33c1b45781d5f708db9511b211c144b0eccc300180",
+      "bytes": 4057
+    },
+    {
+      "relativePath": "wiki/concepts/skill-discovery.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "aeceb2fcf81b452cec26fd574fb35ba99ecc0ebc982fdd8971fc689bc39579ab",
+      "bytes": 3056
+    },
+    {
+      "relativePath": "wiki/concepts/spatial-kernel-analysis.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "ccc414a2d00a108132053a23d43da1d1383801f9f04aec79ba04bbff3d7f101b",
+      "bytes": 3148
+    },
+    {
+      "relativePath": "wiki/concepts/spatiotemporal-representation.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "a2e8b28fc7e89805be0980ba06e9932bd00a7fba3f52d192bd0cb9b81324bf34",
+      "bytes": 6595
+    },
+    {
+      "relativePath": "wiki/concepts/spectral-conditioning.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "bb91b00e79f742a257554bfae3dacca2c04c7640ae29ad15a75deb1b90fc6d8a",
+      "bytes": 3411
+    },
+    {
+      "relativePath": "wiki/concepts/statistical-independence.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "ebe2b551404d4b89a854749d2c751dcb3f8d3a8231649040c5362ae27cbf3270",
+      "bytes": 3239
+    },
+    {
+      "relativePath": "wiki/concepts/stochastic-optimization.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "ed4bce1410f85eefdca5d2ff61066db1e348d1f3894bbe3d2a5f351b9414b952",
+      "bytes": 14831
+    },
+    {
+      "relativePath": "wiki/concepts/streaming-reasoning.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "8703d5380b0d1433e22961a0155b2353146737621a7c60f3d697917e306dd3e8",
+      "bytes": 2802
+    },
+    {
+      "relativePath": "wiki/concepts/submodular-optimization.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "6b884ab77ea7f0aff19575acec173cc5d0586706231dab7296f6f32de861c0f9",
+      "bytes": 3144
+    },
+    {
+      "relativePath": "wiki/concepts/task-conditioned-control.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "5d275ca4898dbbc76e574ef1897408b0ed084bbd5a040162dc419170446afc2e",
+      "bytes": 8742
+    },
+    {
+      "relativePath": "wiki/concepts/task-weighting.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "f9d240996b6b4df9890e096493642c66ef018a1aea36dc8920f3a4517c73272f",
+      "bytes": 5960
+    },
+    {
+      "relativePath": "wiki/concepts/temporal-disentanglement.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "b58cf557799888b529420916ea60dc984c9d94931ea680b2c54821cd62b9441a",
+      "bytes": 2388
+    },
+    {
+      "relativePath": "wiki/concepts/text-to-motion.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "7e641a90d838b2d54aa290aa3fc36bd340b6f562f4381c7cda616a8118817899",
+      "bytes": 2896
+    },
+    {
+      "relativePath": "wiki/concepts/time-series-super-resolution.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "3ede53a7301cf0ba19c8f3386c268b4ed1bb1e5b7f4ff5bbef0fcc0679a5248c",
+      "bytes": 4016
+    },
+    {
+      "relativePath": "wiki/concepts/transfer-learning.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "272816de964d9406f5e76085d838cb8aa90a5f9e38cf693e18ce78fe5f85d618",
+      "bytes": 7109
+    },
+    {
+      "relativePath": "wiki/concepts/transformer-theory.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "86d8ac58acde02bc9f3391cb987d3e040a016c04bb12504176547dde5bddaf15",
+      "bytes": 6550
+    },
+    {
+      "relativePath": "wiki/concepts/uncertainty-quantification.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "9f1c4f476b1ae0507df845d0fdb4db97875b32047a6dd4ea73ffd365ad3de2da",
+      "bytes": 9639
+    },
+    {
+      "relativePath": "wiki/concepts/unsupervised-learning.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "bdba47ff468e53a43769ce977eeb6bf121cb66f5f02d5cb7e7861938700f2438",
+      "bytes": 3701
+    },
+    {
+      "relativePath": "wiki/concepts/variable-cardinality-prediction.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "41bbbbc46bf94a0b06a703915a58d0032a73b05aecf6ce8ba9f02ee0ab3a5c79",
+      "bytes": 5703
+    },
+    {
+      "relativePath": "wiki/concepts/vision-benchmarking.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "d5cbd3973a9cfbbfd669b9704ed25e680b07dd8b6540a5b5145c9436e7b27a01",
+      "bytes": 8130
+    },
+    {
+      "relativePath": "wiki/concepts/vision-token-pruning.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "7e1652dfabd71ef12354f479ebcbaf797546cbd2a688af22becbc3a4d018ee85",
+      "bytes": 4380
+    },
+    {
+      "relativePath": "wiki/concepts/visual-fraud-reasoning.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "a2724980dc54c5b9e6e142f2beb497a420019f147e6b58a0a21d1f1eee49e002",
+      "bytes": 2991
     },
     {
       "relativePath": "wiki/index.md",
       "sourcePath": "kbs/iclr-2026-papers",
       "outputPath": "kbs/iclr-2026-papers",
-      "sha256": "c92f61ec0ab11322d2dfaffbdcca66ed7b5d7009cc088e2b1c15b3332d3a426b",
-      "bytes": 1377
+      "sha256": "e5571092f77ae2a44bb98a026df59c31021a5a366226a1b9f738a14841150939",
+      "bytes": 21023
     },
     {
       "relativePath": "wiki/log.md",
       "sourcePath": "kbs/iclr-2026-papers",
       "outputPath": "kbs/iclr-2026-papers",
-      "sha256": "2ce033af7a551232a8f371a6f17ba078d6bc30a72116fd7625d81ec181171980",
-      "bytes": 306
+      "sha256": "7b8a19cc4892b3a3af7008ecc864669b1e91e7730eff7b07e0aedcad80c5326b",
+      "bytes": 5887
     },
     {
-      "relativePath": "wiki/sources/iclr-2026-papers-lite__shard-0001.md",
+      "relativePath": "wiki/sources/0001 - Task Tokens - A Flexible Approach to Adapting Behavior Foundation Models.md",
       "sourcePath": "kbs/iclr-2026-papers",
       "outputPath": "kbs/iclr-2026-papers",
-      "sha256": "d91dd5ca6c08a5fad55c55db95a5f866a5a35a3f6f4d4b04daa258556f90df23",
-      "bytes": 204167
+      "sha256": "016aeb4e5c27bda7c2466cdb7dbc81002218092b76cfd86e9957cf178eef08f4",
+      "bytes": 2600
     },
     {
-      "relativePath": "wiki/sources/iclr-2026-papers-lite__shard-0002.md",
+      "relativePath": "wiki/sources/0002 - Decomposing LLM Computation with Jets.md",
       "sourcePath": "kbs/iclr-2026-papers",
       "outputPath": "kbs/iclr-2026-papers",
-      "sha256": "7de4be354f2a2e959e96d4577166fde96f10108074c7d85c989ab5a3ee09a791",
-      "bytes": 206592
+      "sha256": "9d7de06c0d212e915bf1306a074f8cb07e77d7bfa6e5831aa8844f5c02deb8f7",
+      "bytes": 2094
     },
     {
-      "relativePath": "wiki/sources/iclr-2026-papers-lite__shard-0003.md",
+      "relativePath": "wiki/sources/0003 - Neuron-Aware Data Selection in Instruction Tuning for Large Language Models.md",
       "sourcePath": "kbs/iclr-2026-papers",
       "outputPath": "kbs/iclr-2026-papers",
-      "sha256": "8f8a2d152658920cfb32a97ab89c19b7fe03760d383fda217db14846cb0a1dae",
-      "bytes": 208141
+      "sha256": "29dcbc615b69535c3bae5eb8582ca47d1f94ea59742ada8b24b1d86b7a838c08",
+      "bytes": 2915
     },
     {
-      "relativePath": "wiki/sources/iclr-2026-papers-lite__shard-0004.md",
+      "relativePath": "wiki/sources/0004 - Quadratic Direct Forecast for Training Multi-Step Time-Series Forecast Models.md",
       "sourcePath": "kbs/iclr-2026-papers",
       "outputPath": "kbs/iclr-2026-papers",
-      "sha256": "30f8d9cc2444e9a24507f8700a9287762bd9c6f46f1b9d46c7b2b8ef7f3ed22f",
-      "bytes": 204475
+      "sha256": "c5deb2571dea442ceafe2512568f913d8362409a3b80f16e8efb22ae63fe5344",
+      "bytes": 2238
     },
     {
-      "relativePath": "wiki/sources/iclr-2026-papers-lite__shard-0005.md",
+      "relativePath": "wiki/sources/0005 - Submodular Function Minimization with Dueling Oracle.md",
       "sourcePath": "kbs/iclr-2026-papers",
       "outputPath": "kbs/iclr-2026-papers",
-      "sha256": "ce3a4c7e6f49b9c9370e8e0450897f3f929489452ac0957d88d35fdb709979ae",
-      "bytes": 201684
+      "sha256": "b9fc897d2d86e57962ad3c44fc7fd31cbf31b61a1580f67ed4c381c4b19bbc51",
+      "bytes": 1973
     },
     {
-      "relativePath": "wiki/summaries/iclr-2026-papers-lite__shard-0001.md",
+      "relativePath": "wiki/sources/0006 - Improving Semantic Proximity in Information Retrieval through Cross-Lingual Alignment.md",
       "sourcePath": "kbs/iclr-2026-papers",
       "outputPath": "kbs/iclr-2026-papers",
-      "sha256": "fc4c3d7c121875865566bb1d4c592b055e4f2f6b3c9a943aa7ac5a2ad92cf543",
-      "bytes": 7607
+      "sha256": "de2d848bf288ef3d0d9b3544115240a909fd392209c5f89df9bba1773dfee207",
+      "bytes": 2731
     },
     {
-      "relativePath": "wiki/summaries/iclr-2026-papers-lite__shard-0002.md",
+      "relativePath": "wiki/sources/0007 - Test-Time Accuracy-Cost Control in Neural Simulators via Recurrent-Depth.md",
       "sourcePath": "kbs/iclr-2026-papers",
       "outputPath": "kbs/iclr-2026-papers",
-      "sha256": "595516ccc3b1bbe3e28e670dcf2c20bf5ad60cdf40076cdf0b11f0e89c85845c",
-      "bytes": 8376
+      "sha256": "464faafe2dd33149dba142127ed9fa51f192e9a2f1ed83699947db3f6ae642e5",
+      "bytes": 2488
     },
     {
-      "relativePath": "wiki/summaries/iclr-2026-papers-lite__shard-0003.md",
+      "relativePath": "wiki/sources/0008 - CORDS - Continuous Representations of Discrete Structures.md",
       "sourcePath": "kbs/iclr-2026-papers",
       "outputPath": "kbs/iclr-2026-papers",
-      "sha256": "0866f775bacf328c0e18ccde8bfea081beaef35d1fd741261d2e6e18883cbe0e",
-      "bytes": 6403
+      "sha256": "08d7a0737b219702ff4f646c4f85473866586e005988f9c87e6383a1083644c2",
+      "bytes": 2355
     },
     {
-      "relativePath": "wiki/summaries/iclr-2026-papers-lite__shard-0004.md",
+      "relativePath": "wiki/sources/0009 - MedAraBench - Large-scale Arabic Medical Question Answering Dataset and Benchmark.md",
       "sourcePath": "kbs/iclr-2026-papers",
       "outputPath": "kbs/iclr-2026-papers",
-      "sha256": "65115f4fb4f05240f1b4176c9ef5f3c401b70bd7741a3b8530cbf9bec4187d05",
-      "bytes": 5369
+      "sha256": "ad51d8593c6832a66323cdc3c99929ce569c021a3eab7df64f5db718077d27f5",
+      "bytes": 2608
+    },
+    {
+      "relativePath": "wiki/sources/0010 - Fracture-GS - Dynamic Fracture Simulation with Physics-Integrated Gaussian Splatting.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "e0de2b3f3c14589faaeaf5c9af1230ab5a1238a8976d06fdde5bb6cc5e26cbe7",
+      "bytes": 2496
+    },
+    {
+      "relativePath": "wiki/sources/0011 - High Probability Bounds for Non-Convex Stochastic Optimization with Momentum.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "54bf83846bc596bc24b4767a4a908cb1d488d32340c8e24aad3e528b95b2b7a5",
+      "bytes": 1919
+    },
+    {
+      "relativePath": "wiki/sources/0012 - PoinnCARE - Hyperbolic Multi-Modal Learning for Enzyme Classification.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "180e1cf45679652e72fb89b320483372a7d0604b69f72a21112787775b24c6eb",
+      "bytes": 1925
+    },
+    {
+      "relativePath": "wiki/sources/0013 - FingerTip 20K - A Benchmark for Proactive and Personalized Mobile LLM Agents.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "d6fcd020dd0ea70fea63e99a571f045ecc6ac1c630966c71e95317a07b0e0cbd",
+      "bytes": 2682
+    },
+    {
+      "relativePath": "wiki/sources/0014 - Characterizing and Optimizing the Spatial Kernel of Multi Resolution Hash Encodings.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "e1e5864c414f4e6871731803e612ef17629c8e07b14ea8d9b8336836350917ce",
+      "bytes": 3055
+    },
+    {
+      "relativePath": "wiki/sources/0015 - EVEREST - A Transformer for Probabilistic Rare-Event Anomaly Detection with Evidential and Tail-Aware Uncertainty.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "6036c84877a960a6b018859ea85d01baa4fa2026f1f6c8e6122ef57d3ab75e70",
+      "bytes": 2999
+    },
+    {
+      "relativePath": "wiki/sources/0016 - How Well Does GPT-4o Understand Vision? Evaluating Multimodal Foundation Models on Standard Computer Vision Tasks.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "e2a8f0839de4096dfb1a406352bc6d8a3f125a741feccc58008071fd179e2dd3",
+      "bytes": 2785
+    },
+    {
+      "relativePath": "wiki/sources/0017 - Common Corpus - The Largest Collection of Ethical Data for LLM Pre-Training.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "d1e8489968a1bc8cd6e1dd9a2391c5d470d08e350efa90136323f3905d4225a9",
+      "bytes": 2562
+    },
+    {
+      "relativePath": "wiki/sources/0018 - Unlocking the Potential of Weighting Methods in Federated Learning Through Communication Compression.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "624209d7d1c4033a834d7bae491ae4a6f3299d5425bcf288deee7aaaa74aae07",
+      "bytes": 1646
+    },
+    {
+      "relativePath": "wiki/sources/0019 - Masked Skill Token Training for Hierarchical Off-Dynamics Transfer.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "c941eaed095c123616dde576bd351c271b78376235ef14f15329bb4ffb928d7c",
+      "bytes": 2124
+    },
+    {
+      "relativePath": "wiki/sources/0020 - Spilling the Beans - Teaching LLMs to Self-Report Their Hidden Objectives.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "f7a239e7b2a6f382ccb558db7773ec6701237bad70c257fa03c2bbc934b1f607",
+      "bytes": 2721
+    },
+    {
+      "relativePath": "wiki/sources/0021 - Fairness via Independence - A General Regularization Framework for Machine Learning.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "eba3ac2580323c50c0b21d46f1f64b4f84b8b0b80aaa77f7a654ab50db5b54f2",
+      "bytes": 2825
+    },
+    {
+      "relativePath": "wiki/sources/0022 - Transformers as Unsupervised Learning Algorithms - A study on Gaussian Mixtures.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "22c37e290ceebca3bb48756f02448528de65187a8096dcf4fe47719d8ab43ef1",
+      "bytes": 2558
+    },
+    {
+      "relativePath": "wiki/sources/0023 - Q-RAG - Long Context Multi‑Step Retrieval via Value‑Based Embedder Training.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "9009322acba9ca94bc5ef1d5c5e6f3099f6602e5555f657d7888b754ba7416cf",
+      "bytes": 1988
+    },
+    {
+      "relativePath": "wiki/sources/0024 - THEMIS - Towards Holistic Evaluation of MLLMs for Scientific Paper Fraud Forensics.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "08224ef31c32421bd9bef7e026a449c802f5c31a970bd959eef3f17138dcde4d",
+      "bytes": 2979
+    },
+    {
+      "relativePath": "wiki/sources/0025 - Towards Text-Mask Consistency in Medical Image Segmentation.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "432dcc5c1218ea4c9a830d9219590e55986eb0c3aafe2f2f65c3ad4e91f1fc30",
+      "bytes": 2334
+    },
+    {
+      "relativePath": "wiki/sources/0026 - SCRAPL - Scattering Transform with Random Paths for Machine Learning.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "e9bdc5702d2a00519569dde70e0fcf7041074be416c5b8a711ab2313c74f65d6",
+      "bytes": 2528
+    },
+    {
+      "relativePath": "wiki/sources/0027 - From Text to Talk - Audio-Language Model Needs Non-Autoregressive Joint Training.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "e94110348e7148c1815df5a1ec8ad723dbfacae198c602869d9f3a92d2abbc51",
+      "bytes": 2453
+    },
+    {
+      "relativePath": "wiki/sources/0028 - Not Search, But Scan - Benchmarking MLLMs on Scan-Oriented Academic Paper Reasoning.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "47c2d28eecd87d9f896d093b933eac412cc29750327059ef5042c3191a15a315",
+      "bytes": 2816
+    },
+    {
+      "relativePath": "wiki/sources/0029 - FrugalRAG - Less is More in RL Finetuning for Multi-hop Question Answering.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "f708caa8478e59ba7a7435cba4dcceb79cde34ef30b87ac024251a21bd57e790",
+      "bytes": 2420
+    },
+    {
+      "relativePath": "wiki/sources/0030 - Any-step Generation via N-th Order Recursive Consistent Velocity Field Estimation.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "ca2e9c61e259bba61b0b8d3e16e97a5a45615f6a711163dca0ef04e6cdea4102",
+      "bytes": 2435
+    },
+    {
+      "relativePath": "wiki/sources/0031 - From Broad Exploration to Stable Synthesis - Entropy-Guided Optimization for Autoregressive Image Generation.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "786f7e99dc851e1a6a40d4b6eb7390badf5a1fb2a7907ce984423d05012f3b10",
+      "bytes": 2156
+    },
+    {
+      "relativePath": "wiki/sources/0032 - Stopping Computation for Converged Tokens in Masked Diffusion-LM Decoding.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "af2d07c7f85e0645ed5ac77bb8ea0eeb56f44dcfcf50875d2593506984e9eb28",
+      "bytes": 2254
+    },
+    {
+      "relativePath": "wiki/sources/0033 - Do LLM Agents Know How to Ground, Recover, and Assess? Evaluating Epistemic Competence in Information-Seeking Agents.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "92744ed8d68e652d65b3d72f6efd21fb04d751f78ddd101cdfce336407e87f69",
+      "bytes": 2465
+    },
+    {
+      "relativePath": "wiki/sources/0034 - JailNewsBench - Multi-Lingual and Regional Benchmark for Fake News Generation under Jailbreak Attacks.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "593b2cbc193d4b5ac57fd98d4c939450d83760fc8e3f1f7283cd86de9050042d",
+      "bytes": 2479
+    },
+    {
+      "relativePath": "wiki/sources/0035 - SRT - Super-Resolution for Time Series via Disentangled Rectified Flow.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "7e603808100263119ff2b90737fd94a1e4e706f37bd55817cccfcd89ead0bdc0",
+      "bytes": 2497
+    },
+    {
+      "relativePath": "wiki/sources/0036 - Conditioned Initialization for Attention.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "6916dda3490ef573b4fa7ac252e0268110db7222e542eed14b6c1810a93edf86",
+      "bytes": 2270
+    },
+    {
+      "relativePath": "wiki/sources/0037 - StreamingThinker - Large Language Models Can Think While Reading.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "e44ee43175a6033112346707187d5beeec8f5f8121e8db54e1866b17c34b7872",
+      "bytes": 2625
+    },
+    {
+      "relativePath": "wiki/sources/0038 - DeepCompress - A Dual Reward Strategy for Dynamically Exploring and Compressing Reasoning Chains.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "4d2120bde3a9f26342ec3a8766d135924c00a2cbaf2290dd332447ef63d5177c",
+      "bytes": 2510
+    },
+    {
+      "relativePath": "wiki/sources/0039 - Implicit 4D Gaussian Splatting for Fast Motion with Large Inter-Frame Displacements.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "81b34fb7773941710f0fcecea018baaf7e0d98931aee0e51ee843d484791fed3",
+      "bytes": 2296
+    },
+    {
+      "relativePath": "wiki/sources/0040 - HiDrop - Hierarchical Vision Token Reduction in MLLMs via Late Injection, Concave Pyramid Pruning, and Early Exit.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "87bf3d66a305d66a3f8b43e1a8ec9ddfe1318ca958682d01e495e92e8e3c81f7",
+      "bytes": 2555
+    },
+    {
+      "relativePath": "wiki/sources/0041 - Why We Need New Benchmarks for Local Intrinsic Dimension Estimation.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "766b801a80d38ee6652b78a68ed780d33e48d56cb09217bb1183de4467b3d705",
+      "bytes": 2212
+    },
+    {
+      "relativePath": "wiki/sources/0042 - MergePRAG - Orthogonal Merging of Passage-experts for Multi-hop Parametric RAG.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "419ad41832dc32c5cd92ec5235da9596cf0084927852d4ba200d48ae5383b48b",
+      "bytes": 2539
+    },
+    {
+      "relativePath": "wiki/sources/0043 - Gradient-Based Diversity Optimization with Differentiable Top-$k$ Objective.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "a5c70eed864c4e1534a866fb9b3024b76a919c4960b9f6fbb203141645fc44cc",
+      "bytes": 2439
+    },
+    {
+      "relativePath": "wiki/sources/0044 - Understanding vs. Generation - Navigating Optimization Dilemma in Multimodal Models.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "8d0c2a0a9fcbd709b3e0d7b027a9672c8544df2b29604a365437aa52dfcee867",
+      "bytes": 1866
+    },
+    {
+      "relativePath": "wiki/sources/0045 - When Language Models Lose Their Mind - The Consequences of Brain Misalignment.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "27c31bf2aed4c3d6ee9b76534a20bdf3870b25eaf3762aef253b7db35e9e5b48",
+      "bytes": 2102
+    },
+    {
+      "relativePath": "wiki/sources/0046 - Resurfacing the Instance-only Dependent Label Noise Model through Loss Correction.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "5b40c4e4e7a58bc3a22788129f2c00773a8b15ac486e4e7d9538f466d1c89a18",
+      "bytes": 2073
+    },
+    {
+      "relativePath": "wiki/sources/0047 - Animating the Uncaptured - Humanoid Mesh Animation with Video Diffusion Models.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "733ddd3bea012f05ed478f59fa0c2357ae04864ca9556bcb4d076f43daa95398",
+      "bytes": 1919
+    },
+    {
+      "relativePath": "wiki/summaries/0001 - Task Tokens - A Flexible Approach to Adapting Behavior Foundation Models.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "dbceb384acd2f44f342169461ad715d7bf50750aab23f80010bb68fdaec762d2",
+      "bytes": 3353
+    },
+    {
+      "relativePath": "wiki/summaries/0002 - Decomposing LLM Computation with Jets.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "de505822f2ea7a680e0b7961b5f7ae03728906508682713c77f0287a610b2476",
+      "bytes": 3692
+    },
+    {
+      "relativePath": "wiki/summaries/0003 - Neuron-Aware Data Selection in Instruction Tuning for Large Language Models.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "cb4e99278f12fd215d3512801be08a67e0b25a3b91d230aaa9397169d018f982",
+      "bytes": 3347
+    },
+    {
+      "relativePath": "wiki/summaries/0004 - Quadratic Direct Forecast for Training Multi-Step Time-Series Forecast Models.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "5c6726329e37c890030cf5c43a00330850b25e1471f38249706dce7b5e3d214e",
+      "bytes": 3261
+    },
+    {
+      "relativePath": "wiki/summaries/0005 - Submodular Function Minimization with Dueling Oracle.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "346bda67b929067061dedeba45637ed76a39c3e226fb984461d37c30e85d97ef",
+      "bytes": 3137
+    },
+    {
+      "relativePath": "wiki/summaries/0006 - Improving Semantic Proximity in Information Retrieval through Cross-Lingual Alignment.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "9d14db0a5cefb42f475c1dcba51dd01851d88e958d1e3338ac1bb8b1d9f60d0b",
+      "bytes": 3416
+    },
+    {
+      "relativePath": "wiki/summaries/0007 - Test-Time Accuracy-Cost Control in Neural Simulators via Recurrent-Depth.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "051bf674c8d94dfb623f4513d6707a0aa12baa99cbff686ff857931e8430c4e6",
+      "bytes": 4510
+    },
+    {
+      "relativePath": "wiki/summaries/0008 - CORDS - Continuous Representations of Discrete Structures.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "94b1b54b687621a2938070328c86b782fd0ab17f9333e3bcdb351ac89b9a31f6",
+      "bytes": 3513
+    },
+    {
+      "relativePath": "wiki/summaries/0009 - MedAraBench - Large-scale Arabic Medical Question Answering Dataset and Benchmark.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "e8deffc7e4a65ae67c586ff7887ecc05daf129588c9ce8eabc6bb574f867cbf5",
+      "bytes": 3751
+    },
+    {
+      "relativePath": "wiki/summaries/0010 - Fracture-GS - Dynamic Fracture Simulation with Physics-Integrated Gaussian Splatting.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "6f9512c99ebfe152217a7e394533419a8ee43af590713d4530a9b94a27049eba",
+      "bytes": 3869
+    },
+    {
+      "relativePath": "wiki/summaries/0011 - High Probability Bounds for Non-Convex Stochastic Optimization with Momentum.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "df9a21e4984ceea2974093f7261e17f04850e86fd38425049d46d9b4380fdc96",
+      "bytes": 3708
+    },
+    {
+      "relativePath": "wiki/summaries/0012 - PoinnCARE - Hyperbolic Multi-Modal Learning for Enzyme Classification.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "b88cfe045d6cfe477c3ae502b87e9203d2662c2f3e4c31079a9b78bcba22df39",
+      "bytes": 3821
+    },
+    {
+      "relativePath": "wiki/summaries/0013 - FingerTip 20K - A Benchmark for Proactive and Personalized Mobile LLM Agents.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "51bcc776947ca4142b91b93ec2b9ccac6fa678263eb7df5e8da397d8118f8fa4",
+      "bytes": 3447
+    },
+    {
+      "relativePath": "wiki/summaries/0014 - Characterizing and Optimizing the Spatial Kernel of Multi Resolution Hash Encodings.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "fe4dfc9e66add16225e0764e5cf0b036fe4afd295f5c2dc5b2de86a66ab510f3",
+      "bytes": 4970
+    },
+    {
+      "relativePath": "wiki/summaries/0015 - EVEREST - A Transformer for Probabilistic Rare-Event Anomaly Detection with Evidential and Tail-Aware Uncertainty.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "1ef1970a798ebcebb9cd9c1a88f4747b68ee674c22723d55bd41bafff1ad5c5d",
+      "bytes": 4448
+    },
+    {
+      "relativePath": "wiki/summaries/0016 - How Well Does GPT-4o Understand Vision? Evaluating Multimodal Foundation Models on Standard Computer Vision Tasks.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "d419207ab7fe5d6f677b2e8843261d614ec7353d968f205ad7df04675eed56b6",
+      "bytes": 4518
+    },
+    {
+      "relativePath": "wiki/summaries/0017 - Common Corpus - The Largest Collection of Ethical Data for LLM Pre-Training.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "21030158469d50d45f97fd63669236a5fa1353486eb136cc253240dc32a3b828",
+      "bytes": 2975
+    },
+    {
+      "relativePath": "wiki/summaries/0018 - Unlocking the Potential of Weighting Methods in Federated Learning Through Communication Compression.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "9ea25335438c159fcf9b606e43a2c32553d76d42652eeda58d6c3f374255169d",
+      "bytes": 3092
+    },
+    {
+      "relativePath": "wiki/summaries/0019 - Masked Skill Token Training for Hierarchical Off-Dynamics Transfer.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "44a50d7317eb093d5777382dabfc1d4b70116afcfafbde73406116578c5af6be",
+      "bytes": 4837
+    },
+    {
+      "relativePath": "wiki/summaries/0020 - Spilling the Beans - Teaching LLMs to Self-Report Their Hidden Objectives.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "c3bb83ae78f130213de111cfb5209a3afb76375e5d946dcbe506f199eb823beb",
+      "bytes": 3452
+    },
+    {
+      "relativePath": "wiki/summaries/0021 - Fairness via Independence - A General Regularization Framework for Machine Learning.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "ee6e89246f977a4dbe50dac20b04bc84741189064b0cb76fbe78040039b3f102",
+      "bytes": 2954
+    },
+    {
+      "relativePath": "wiki/summaries/0022 - Transformers as Unsupervised Learning Algorithms - A study on Gaussian Mixtures.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "493ad89d0085886f3f36454daedc9f56e1e1b3b0b0e00418e704808c3b537c73",
+      "bytes": 3938
+    },
+    {
+      "relativePath": "wiki/summaries/0023 - Q-RAG - Long Context Multi‑Step Retrieval via Value‑Based Embedder Training.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "2bd97145319e98f91e6b552fcc79ad8311ac5bac37db0617d27c71aed257f4fe",
+      "bytes": 3080
+    },
+    {
+      "relativePath": "wiki/summaries/0024 - THEMIS - Towards Holistic Evaluation of MLLMs for Scientific Paper Fraud Forensics.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "80c5ca4a6f1680cba4bb1721aec8c3edbecdb39747c1db19c6814beb0bdd26e6",
+      "bytes": 3762
+    },
+    {
+      "relativePath": "wiki/summaries/0025 - Towards Text-Mask Consistency in Medical Image Segmentation.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "0faa8cd09bcdc8470cebfe7408c85177109138d61be13027b9bb96401f7c33bf",
+      "bytes": 3176
+    },
+    {
+      "relativePath": "wiki/summaries/0026 - SCRAPL - Scattering Transform with Random Paths for Machine Learning.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "7fc610b0500094ef72814c63dc746800c1dcd104a7970edc783e433a91055835",
+      "bytes": 5472
+    },
+    {
+      "relativePath": "wiki/summaries/0027 - From Text to Talk - Audio-Language Model Needs Non-Autoregressive Joint Training.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "f6ddbf840141ddd8489daf7be742738d8ef2d8cca835b248f674a90a919cc5ed",
+      "bytes": 3658
+    },
+    {
+      "relativePath": "wiki/summaries/0028 - Not Search, But Scan - Benchmarking MLLMs on Scan-Oriented Academic Paper Reasoning.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "a0b1f66bce9b6a309c495cfabe23aa4c63d7e1524249a342b750b726e035e11b",
+      "bytes": 3591
+    },
+    {
+      "relativePath": "wiki/summaries/0029 - FrugalRAG - Less is More in RL Finetuning for Multi-hop Question Answering.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "21efea4289e80fc3c553274e8adb862fb83abc1dcb34fa5763e092c546f0144d",
+      "bytes": 3605
+    },
+    {
+      "relativePath": "wiki/summaries/0030 - Any-step Generation via N-th Order Recursive Consistent Velocity Field Estimation.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "dde27b0181bdd15b2f89b805fc5e73513e7f102b4a7ceff0892f8967b3289db8",
+      "bytes": 5058
+    },
+    {
+      "relativePath": "wiki/summaries/0031 - From Broad Exploration to Stable Synthesis - Entropy-Guided Optimization for Autoregressive Image Generation.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "e5489a40bdb305171fa2fbe959b1ef894eda46810f8b69bbb9b4e593fb780311",
+      "bytes": 3289
+    },
+    {
+      "relativePath": "wiki/summaries/0032 - Stopping Computation for Converged Tokens in Masked Diffusion-LM Decoding.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "602cad8aa93d389f6c4219e02183c290c7ce4fd0cb54d30d0c2bc33df91a3054",
+      "bytes": 3875
+    },
+    {
+      "relativePath": "wiki/summaries/0033 - Do LLM Agents Know How to Ground, Recover, and Assess? Evaluating Epistemic Competence in Information-Seeking Agents.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "542bfbdc2e8f3b6f3008a2da7483eeb40459287ef1bae181b20ec470eaa124ba",
+      "bytes": 4637
+    },
+    {
+      "relativePath": "wiki/summaries/0034 - JailNewsBench - Multi-Lingual and Regional Benchmark for Fake News Generation under Jailbreak Attacks.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "40e82bc0e8db9b4bc28c765ad0723e2eb5083e53150823e6dded10394f2534c4",
+      "bytes": 3486
+    },
+    {
+      "relativePath": "wiki/summaries/0035 - SRT - Super-Resolution for Time Series via Disentangled Rectified Flow.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "7b9faf88713ab55daab4f721ff809d28b7a86b45785890245282301ccd088a10",
+      "bytes": 3571
+    },
+    {
+      "relativePath": "wiki/summaries/0036 - Conditioned Initialization for Attention.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "fe54437abac8c637e9a4fc890e875590da96849310d93edced2480d58a48d524",
+      "bytes": 3212
+    },
+    {
+      "relativePath": "wiki/summaries/0037 - StreamingThinker - Large Language Models Can Think While Reading.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "8196b8dadc88b6ace83cd22297db4797c6524d1684ae182200075da74f1eeb2a",
+      "bytes": 3593
+    },
+    {
+      "relativePath": "wiki/summaries/0038 - DeepCompress - A Dual Reward Strategy for Dynamically Exploring and Compressing Reasoning Chains.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "b7f2dd590d511b2ae0dc02174033db79d5615bef9c83a144e04a98a05029123d",
+      "bytes": 4420
+    },
+    {
+      "relativePath": "wiki/summaries/0039 - Implicit 4D Gaussian Splatting for Fast Motion with Large Inter-Frame Displacements.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "a91f942d48a9bbb280af19e26dd83489a83833d2f07546160a602d4ecd359532",
+      "bytes": 3474
+    },
+    {
+      "relativePath": "wiki/summaries/0040 - HiDrop - Hierarchical Vision Token Reduction in MLLMs via Late Injection, Concave Pyramid Pruning, and Early Exit.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "a4ccd92c11b59b5f0cdfaa4e645589054d255ad0d50711cc1a57e7a5b5f2925d",
+      "bytes": 3918
+    },
+    {
+      "relativePath": "wiki/summaries/0041 - Why We Need New Benchmarks for Local Intrinsic Dimension Estimation.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "8c24e43d61847284e9ac81cd9092201bc69c1d82aa9bc7eca089230319f6f02f",
+      "bytes": 3669
+    },
+    {
+      "relativePath": "wiki/summaries/0042 - MergePRAG - Orthogonal Merging of Passage-experts for Multi-hop Parametric RAG.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "d5875c9957e3426c7aecce8c48463c66e3900a10a2c7eb877726bb947be11c06",
+      "bytes": 3075
+    },
+    {
+      "relativePath": "wiki/summaries/0043 - Gradient-Based Diversity Optimization with Differentiable Top-$k$ Objective.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "48e5df8475a3ab8f0c637385558a9123d05b7ed49282371778d7137dc2f8d810",
+      "bytes": 3087
+    },
+    {
+      "relativePath": "wiki/summaries/0044 - Understanding vs. Generation - Navigating Optimization Dilemma in Multimodal Models.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "dfec67bc4d5529def2e596cdb8acd16826c07e41bc75bd0ffa6241ac73ed5bc7",
+      "bytes": 3338
+    },
+    {
+      "relativePath": "wiki/summaries/0045 - When Language Models Lose Their Mind - The Consequences of Brain Misalignment.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "d678a7ea0b7c37512500f82d040385684ecbd99efa9635aaf9b4293a61f0b975",
+      "bytes": 3114
+    },
+    {
+      "relativePath": "wiki/summaries/0046 - Resurfacing the Instance-only Dependent Label Noise Model through Loss Correction.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "42649d36d7f3d0c372a5cc34d8238481a3ebec296132813e7841dc03f6e54301",
+      "bytes": 4729
+    },
+    {
+      "relativePath": "wiki/summaries/0047 - Animating the Uncaptured - Humanoid Mesh Animation with Video Diffusion Models.md",
+      "sourcePath": "kbs/iclr-2026-papers",
+      "outputPath": "kbs/iclr-2026-papers",
+      "sha256": "5a612088907cfd00960fde4d5d1e7ff77347f8487c530b76f898210ae1f9b57a",
+      "bytes": 3135
     }
   ],
-  "skipped": [
-    {
-      "relativePath": ".openkb",
-      "sourcePath": "kbs/iclr-2026-papers",
-      "reason": "excluded generated/state directory"
-    },
-    {
-      "relativePath": "wiki/AGENTS.md",
-      "sourcePath": "kbs/iclr-2026-papers",
-      "reason": "excluded generated/state file"
-    }
-  ],
-  "totals": {
-    "copiedFiles": 22,
-    "skippedFiles": 2,
-    "copiedBytes": 2189235
-  }
+  "skipped": []
 }

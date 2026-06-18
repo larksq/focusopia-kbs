@@ -1,17 +1,154 @@
 # Knowledge Base Index
 
 ## Documents
-- [[summaries/iclr-2026-papers-lite__shard-0004]] (short) — Indexed ICLR 2026 accepted papers across ML topics with provenance and TLDRs.
-- [[summaries/iclr-2026-papers-lite__shard-0003]] (short) — Index of ICLR 2026 accepted papers shard 0003 with themes and TLDRs.
-- [[summaries/iclr-2026-papers-lite__shard-0002]] (short) — ICLR 2026 shard 0002 indexes papers on LLMs, safety, benchmarks, optimization, and multimodal reasoning.
-- [[summaries/iclr-2026-papers-lite__shard-0001]] (short) — Index of 250 ICLR 2026 accepted papers with TLDRs and metadata.
+- [[summaries/0047 - Animating the Uncaptured - Humanoid Mesh Animation with Video Diffusion Models]] (short) — Animates static humanoid meshes by transferring motion from video diffusion models.
+- [[summaries/0046 - Resurfacing the Instance-only Dependent Label Noise Model through Loss Correction]] (short) — Loss correction revives instance-only dependent label noise with risk equivalence.
+- [[summaries/0045 - When Language Models Lose Their Mind - The Consequences of Brain Misalignment]] (short) — Brain misalignment in LLMs harms linguistic competence across many tasks.
+- [[summaries/0044 - Understanding vs. Generation - Navigating Optimization Dilemma in Multimodal Models]] (short) — Proposes R3 to reduce generation-understanding tradeoffs in multimodal models.
+- [[summaries/0043 - Gradient-Based Diversity Optimization with Differentiable Top-$k$ Objective]] (short) — A differentiable top-k diversity objective enables scalable diversity optimization with little accuracy loss.
+- [[summaries/0042 - MergePRAG - Orthogonal Merging of Passage-experts for Multi-hop Parametric RAG]] (short) — MergePRAG merges passage experts orthogonally for multi-hop PRAG.
+- [[summaries/0041 - Why We Need New Benchmarks for Local Intrinsic Dimension Estimation]] (short) — A new benchmark suite exposes brittle LID estimators across domains and stressors.
+- [[summaries/0040 - HiDrop - Hierarchical Vision Token Reduction in MLLMs via Late Injection, Concave Pyramid Pruning, and Early Exit]] (short) — HiDrop reduces MLLM vision tokens with late injection, concave pruning, and early exit.
+- [[summaries/0039 - Implicit 4D Gaussian Splatting for Fast Motion with Large Inter-Frame Displacements]] (short) — SPIN-4DGS improves 4D splatting under fast motion and large displacements.
+- [[summaries/0038 - DeepCompress - A Dual Reward Strategy for Dynamically Exploring and Compressing Reasoning Chains]] (short) — DeepCompress uses dual rewards to boost reasoning accuracy and token efficiency.
+- [[summaries/0037 - StreamingThinker - Large Language Models Can Think While Reading]] (short) — StreamingThinker lets LLMs reason incrementally while reading to cut latency.
+- [[summaries/0036 - Conditioned Initialization for Attention]] (short) — A principled attention initialization scheme that improves optimization and generalization.
+- [[summaries/0035 - SRT - Super-Resolution for Time Series via Disentangled Rectified Flow]] (short) — SRT uses disentangled rectified flow to super-resolve time series and boosts zero-shot performance.
+- [[summaries/0034 - JailNewsBench - Multi-Lingual and Regional Benchmark for Fake News Generation under Jailbreak Attacks]] (short) — A multilingual benchmark for jailbreak-driven fake-news generation safety
+- [[summaries/0033 - Do LLM Agents Know How to Ground, Recover, and Assess? Evaluating Epistemic Competence in Information-Seeking Agents]] (short) — SeekBench evaluates LLM search agents' grounding, recovery, and calibration skills.
+- [[summaries/0032 - Stopping Computation for Converged Tokens in Masked Diffusion-LM Decoding]] (short) — SureLock skips stable token computation in masked diffusion decoding.
+- [[summaries/0031 - From Broad Exploration to Stable Synthesis - Entropy-Guided Optimization for Autoregressive Image Generation]] (short) — Entropy-guided RL improves autoregressive image generation by balancing exploration and stability.
+- [[summaries/0030 - Any-step Generation via N-th Order Recursive Consistent Velocity Field Estimation]] (short) — RCGM unifies few-step generation and extends it to stable higher-order training.
+- [[summaries/0029 - FrugalRAG - Less is More in RL Finetuning for Multi-hop Question Answering]] (short) — FrugalRAG uses RL to reduce retrieval steps while preserving QA accuracy.
+- [[summaries/0028 - Not Search, But Scan - Benchmarking MLLMs on Scan-Oriented Academic Paper Reasoning]] (short) — ScholScan benchmarks scan-oriented academic paper reasoning in MLLMs.
+- [[summaries/0027 - From Text to Talk - Audio-Language Model Needs Non-Autoregressive Joint Training]] (short) — TtT unifies AR text and NAR audio training for stronger speech generation.
+- [[summaries/0026 - SCRAPL - Scattering Transform with Random Paths for Machine Learning]] (short) — SCRAPL speeds scattering-based perceptual losses with random-path stochastic sampling.
+- [[summaries/0025 - Towards Text-Mask Consistency in Medical Image Segmentation]] (short) — C2Seg improves medical image segmentation by aligning text and mask consistency.
+- [[summaries/0024 - THEMIS - Towards Holistic Evaluation of MLLMs for Scientific Paper Fraud Forensics]] (short) — A holistic benchmark for evaluating MLLMs on scientific paper fraud forensics.
+- [[summaries/0023 - Q-RAG - Long Context Multi‑Step Retrieval via Value‑Based Embedder Training]] (short) — RL-trained embedder for multi-step retrieval in long-context QA.
+- [[summaries/0022 - Transformers as Unsupervised Learning Algorithms - A study on Gaussian Mixtures]] (short) — Transformer theory for unsupervised GMM learning, approximating EM and tensor methods.
+- [[summaries/0021 - Fairness via Independence - A General Regularization Framework for Machine Learning]] (short) — A model-agnostic fairness framework that enforces independence via CS Divergence.
+- [[summaries/0020 - Spilling the Beans - Teaching LLMs to Self-Report Their Hidden Objectives]] (short) — SRFT trains models to confess hidden objectives, enabling stronger interrogation.
+- [[summaries/0019 - Masked Skill Token Training for Hierarchical Off-Dynamics Transfer]] (short) — MSTT uses masked skill-token training for offline hierarchical transfer under dynamics shifts.
+- [[summaries/0018 - Unlocking the Potential of Weighting Methods in Federated Learning Through Communication Compression]] (short) — A compressed weighting method for federated learning that mitigates communication bottlenecks.
+- [[summaries/0017 - Common Corpus - The Largest Collection of Ethical Data for LLM Pre-Training]] (short) — Open multilingual LLM pretraining corpus with about 2T ethical tokens.
+- [[summaries/0016 - How Well Does GPT-4o Understand Vision? Evaluating Multimodal Foundation Models on Standard Computer Vision Tasks]] (short) — Benchmarks GPT-4o and peers on standard vision tasks via API-compatible prompting.
+- [[summaries/0015 - EVEREST - A Transformer for Probabilistic Rare-Event Anomaly Detection with Evidential and Tail-Aware Uncertainty]] (short) — EVEREST is a compact transformer for calibrated rare-event forecasting with uncertainty.
+- [[summaries/0014 - Characterizing and Optimizing the Spatial Kernel of Multi Resolution Hash Encodings]] (short) — PSF analysis shows MHE resolution is governed by average scale, motivating Rotated MHE.
+- [[summaries/0013 - FingerTip 20K - A Benchmark for Proactive and Personalized Mobile LLM Agents]] (short) — FingerTip 20K benchmarks proactive and personalized mobile LLM agents on real Android demos.
+- [[summaries/0012 - PoinnCARE - Hyperbolic Multi-Modal Learning for Enzyme Classification]] (short) — Hyperbolic multi-modal enzyme representation boosts EC number prediction.
+- [[summaries/0011 - High Probability Bounds for Non-Convex Stochastic Optimization with Momentum]] (short) — High-probability convergence and generalization bounds for SGDM in non-convex optimization.
+- [[summaries/0010 - Fracture-GS - Dynamic Fracture Simulation with Physics-Integrated Gaussian Splatting]] (short) — Physics-integrated Gaussian splatting for dynamic fracture and collision simulation.
+- [[summaries/0009 - MedAraBench - Large-scale Arabic Medical Question Answering Dataset and Benchmark]] (short) — MedAraBench introduces a large Arabic medical QA benchmark spanning 19 specialties.
+- [[summaries/0008 - CORDS - Continuous Representations of Discrete Structures]] (short) — CORDS maps variable-size discrete sets into invertible continuous fields for set prediction.
+- [[summaries/0007 - Test-Time Accuracy-Cost Control in Neural Simulators via Recurrent-Depth]] (short) — RecurrSim adds test-time recurrent-depth control for neural simulator accuracy-cost trade-offs.
+- [[summaries/0006 - Improving Semantic Proximity in Information Retrieval through Cross-Lingual Alignment]] (short) — Cross-lingual alignment method improves multilingual IR with minimal training data.
+- [[summaries/0005 - Submodular Function Minimization with Dueling Oracle]] (short) — Submodular minimization under noisy pairwise feedback with near-optimal rates.
+- [[summaries/0004 - Quadratic Direct Forecast for Training Multi-Step Time-Series Forecast Models]] (short) — QDF adds quadratic-form weighting to improve multi-step time-series forecasting training.
+- [[summaries/0003 - Neuron-Aware Data Selection in Instruction Tuning for Large Language Models]] (short) — NAIT selects instruction-tuning data via neuron activation similarity for better LLM performance.
+- [[summaries/0002 - Decomposing LLM Computation with Jets]] (short) — Jet expansions decompose LLM computations for interpretability and inspection.
+- [[summaries/0001 - Task Tokens - A Flexible Approach to Adapting Behavior Foundation Models]] (short) — Task Tokens adapt behavior foundation models with a trainable task encoder.
 
 ## Concepts
-- [[concepts/scientific-ml]] — ML for scientific systems, dynamics, and discovery under domain constraints
-- [[concepts/mechanistic-interpretability]] — Studies model internals to infer and verify the mechanisms behind predictions.
-- [[concepts/generative-models]] — Generative models synthesize and steer data across vision, text, science, and control.
-- [[concepts/benchmarks-and-evaluation]] — Benchmarks and protocols that measure AI capability, robustness, and trustworthiness
-- [[concepts/llm-reasoning-and-alignment]] — LLM reasoning and alignment methods for safer, better-controlled models
-- [[concepts/reinforcement-learning-for-adaptation]] — RL methods that adapt agents, policies, and reasoning under changing conditions
+- [[concepts/text-to-motion]] — Generating motion sequences from text prompts for animated characters.
+- [[concepts/motion-transfer]] — Transferring motion from one representation to another, often via optimization.
+- [[concepts/risk-equivalence]] — A condition where optimizing noisy risk matches optimizing clean risk.
+- [[concepts/loss-correction]] — Adjusting the loss to correct for label noise during training.
+- [[concepts/label-noise]] — Corruption in training labels that degrades supervised learning
+- [[concepts/neural-correlates-of-language]] — Brain activity patterns that track how language is understood and produced.
+- [[concepts/brain-alignment]] — Alignment between LLM representations and human brain activity.
+- [[concepts/reason-reflect-refine]] — A multi-step generation loop that reasons about and refines outputs.
+- [[concepts/generation-understanding-tradeoff]] — A tradeoff where better generation harms understanding, and vice versa.
+- [[concepts/differentiable-ranking]] — Ranking approximations that keep order-based objectives differentiable.
+- [[concepts/diversity-optimization]] — Methods for increasing variety in ranked outputs without sacrificing quality.
+- [[concepts/orthogonal-parameter-merging]] — A method for combining model updates while reducing interference between them.
+- [[concepts/parametric-rag]] — RAG that turns retrieved evidence into parameter updates.
+- [[concepts/benchmark-stress-testing]] — Stress testing benchmarks expose hidden model failure modes under controlled shifts.
+- [[concepts/local-intrinsic-dimension-estimation]] — The local dimensionality of data near a point on an underlying manifold.
+- [[concepts/early-exit]] — A mechanism that stops processing once enough refinement has been reached.
+- [[concepts/late-injection]] — Inject visual tokens only when active multimodal fusion begins.
+- [[concepts/vision-token-pruning]] — Reducing vision tokens to cut MLLM compute while preserving accuracy.
+- [[concepts/spatiotemporal-representation]] — A representation that jointly models how content occupies space and evolves over time.
+- [[concepts/4d-reconstruction]] — Reconstructing dynamic 3D scenes across time from multi-view observations.
+- [[concepts/streaming-reasoning]] — Reasoning that unfolds incrementally as input arrives.
+- [[concepts/initialization-bias]] — Initialization choices can bias training dynamics before learning begins.
+- [[concepts/spectral-conditioning]] — Improving training by making model mappings better conditioned spectrally.
+- [[concepts/temporal-disentanglement]] — Separating a time series into simpler components for better modeling.
+- [[concepts/rectified-flow]] — A flow-based generative method that maps noise to data through a learned transport path.
+- [[concepts/time-series-super-resolution]] — Methods for reconstructing high-frequency time series from low-resolution inputs.
+- [[concepts/misinformation-benchmarking]] — Methods and benchmarks for measuring misinformation risk in models.
+- [[concepts/fake-news-generation]] — Generation of misleading or fabricated news content by an AI model.
+- [[concepts/jailbreak-attacks]] — Adversarial prompts that bypass safety controls to elicit disallowed outputs.
+- [[concepts/exploration-vs-exploitation]] — Balance broad search with focused use of known good solutions.
+- [[concepts/entropy-in-optimization]] — Entropy as a signal for balancing exploration and stable optimization.
+- [[concepts/evidence-localization]] — Mapping claims to the exact supporting evidence in a source document.
+- [[concepts/scan-oriented-reasoning]] — Reasoning by inspecting an entire document for consistency and evidence.
+- [[concepts/modality-aware-attention]] — Attention that adapts decoding rules to each modality's dependency structure.
+- [[concepts/discrete-diffusion]] — Diffusion-style generation over discrete tokens via iterative denoising
+- [[concepts/non-autoregressive-learning]] — Learning that predicts multiple tokens without strict left-to-right decoding.
+- [[concepts/kan-based-attention-gating]] — Attention gating that uses KANs to strengthen multimodal feature selection.
+- [[concepts/bidirectional-complementary-attention]] — A dual-path fusion module where each modality guides its own attention flow.
+- [[concepts/cluster-aware-contrastive-learning]] — Soft-label contrastive learning that groups similar texts to reduce false negatives.
+- [[concepts/fraud-forensics-benchmarks]] — Benchmarks that evaluate models on detecting and reasoning about fraud evidence.
+- [[concepts/visual-fraud-reasoning]] — Visual fraud reasoning is detecting and interpreting deceptive visual evidence in images.
+- [[concepts/multi-step-retrieval]] — Iterative retrieval that refines search across multiple sequential evidence-gathering steps.
+- [[concepts/long-context-retrieval]] — Retrieval methods designed to search and reason over very large contexts.
+- [[concepts/retrieval-augmented-generation]] — A framework that grounds generation in retrieved external evidence.
+- [[concepts/unsupervised-learning]] — Learning patterns from unlabeled data without target supervision.
+- [[concepts/transformer-theory]] — Transformer theory studies what transformers can compute and how they optimize
+- [[concepts/gaussian-mixture-models]] — A probabilistic model representing data as a weighted sum of Gaussian components.
+- [[concepts/statistical-independence]] — A condition where two variables carry no information about each other.
+- [[concepts/fairness-in-machine-learning]] — Fairness in machine learning reduces discriminatory model behavior across groups.
+- [[concepts/alignment-auditing]] — Methods for assessing whether models conceal goals, plans, or unsafe behavior.
+- [[concepts/honesty-finetuning]] — A training approach that teaches LLMs to admit errors and concealed intent.
+- [[concepts/transfer-learning]] — Reusing knowledge from one setting to improve another.
+- [[concepts/hierarchical-reinforcement-learning]] — A control paradigm that learns reusable skills for long-horizon decision-making.
+- [[concepts/dynamics-shift]] — Change in environment dynamics that can break policy transfer
+- [[concepts/skill-discovery]] — Learning reusable skills from data without manual labels.
+- [[concepts/offline-reinforcement-learning]] — RL from fixed datasets without online environment interaction.
+- [[concepts/communication-compression]] — Reducing communication cost in distributed learning by compressing updates.
+- [[concepts/federated-learning]] — Training models across many clients without centralizing their data.
+- [[concepts/data-provenance]] — The documented origin, filtering, and handling history of data assets.
+- [[concepts/ethical-data-sourcing]] — Sourcing training data that is legal, permissive, and ethically usable.
+- [[concepts/vision-benchmarking]] — Benchmarking vision models with standardized tasks that expose real capability gaps.
+- [[concepts/prompt-chaining]] — A multi-step prompting method that decomposes tasks into chained outputs.
+- [[concepts/extreme-value-theory]] — Statistical methods for modeling rare, extreme tail events beyond the bulk data.
+- [[concepts/evidential-deep-learning]] — A method for predicting with explicit uncertainty via learned evidence
+- [[concepts/uncertainty-quantification]] — Methods for estimating and using model confidence, uncertainty, and calibration.
+- [[concepts/spatial-kernel-analysis]] — Analyzing how a model’s learned spatial response spreads across inputs.
+- [[concepts/implicit-neural-representations]] — INRs map coordinates to values for continuous, compact signal representation.
+- [[concepts/personalization]] — Adaptive behavior tailored to individual users' preferences and history.
+- [[concepts/proactive-agents]] — Agents that initiate helpful actions before explicit user requests.
+- [[concepts/graph-diffusion]] — Graph Diffusion propagates information over a graph to densify sparse representations.
+- [[concepts/multi-modal-learning]] — Learning that aligns and fuses information across multiple modalities.
+- [[concepts/hyperbolic-embedding]] — Geometry that represents hierarchies efficiently in low dimensions.
+- [[concepts/stochastic-optimization]] — Optimization methods that use randomness, approximation, or uncertainty to train efficiently.
+- [[concepts/high-probability-bounds]] — Probabilistic guarantees that hold with high confidence, not just on average.
+- [[concepts/gaussian-splatting]] — Learnable Gaussian primitives for efficient high-quality rendering and reconstruction.
+- [[concepts/physics-based-simulation]] — Using physical laws to model motion, contact, deformation, and dynamics over time.
+- [[concepts/parameter-efficient-fine-tuning]] — Methods that adapt large models by training a small set of parameters.
+- [[concepts/dataset-benchmarking]] — Designing datasets that fairly compare models and reveal real failure modes.
+- [[concepts/variable-cardinality-prediction]] — Modeling outputs whose element count is unknown or variable.
+- [[concepts/invertible-representations]] — Representations that can be encoded and decoded without losing information.
+- [[concepts/continuous-set-representations]] — A continuous encoding of variable-sized sets that preserves exact decodability.
+- [[concepts/adaptive-compute]] — Methods that flex compute to match input difficulty and budget
+- [[concepts/accuracy-cost-tradeoffs]] — Designing systems that trade accuracy for compute, latency, memory, or retrieval cost.
+- [[concepts/multilingual-embedding]] — Shared embedding spaces that represent multiple languages in comparable vector form.
+- [[concepts/cross-lingual-alignment]] — Shared semantic alignment across languages for consistent retrieval and matching.
+- [[concepts/cross-lingual-information-retrieval]] — Retrieval where queries and documents are in different languages.
+- [[concepts/submodular-optimization]] — Optimization of set functions with diminishing returns structure.
+- [[concepts/preference-based-optimization]] — Optimization using comparative feedback, often under noisy preferences.
+- [[concepts/dueling-oracle]] — A noisy pairwise-comparison oracle that returns relative preferences.
+- [[concepts/label-correlation]] — Dependence structure among labels that the model should learn explicitly.
+- [[concepts/task-weighting]] — Assigning unequal importance to tasks, horizons, or outputs to match problem structure.
+- [[concepts/loss-design]] — Loss design shapes training objectives to match task structure, noise, and goals.
+- [[concepts/data-selection]] — Selecting high-value examples or subsets to improve model performance, efficiency, or coverage.
+- [[concepts/instruction-tuning]] — Training LLMs with task instructions to improve following and generalization.
+- [[concepts/neural-symbolic-ai]] — AI combining neural models with symbolic representations and reasoning.
+- [[concepts/model-decomposition]] — Breaking model computation into explicit, inspectable components.
+- [[concepts/interpretability]] — Methods for understanding, auditing, and steering model internals and behavior.
+- [[concepts/prompt-conditioned-robotics]] — Robotics control steered by high-level prompts or task tokens.
+- [[concepts/task-conditioned-control]] — Control behavior by conditioning on explicit task context or inference settings.
+- [[concepts/behavior-foundation-models]] — Foundation models for generating robot behaviors from goals or prompts.
 
 ## Explorations
